@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "strengthBudgetMinutes": 45,
+  "workSecondsPerSet": 45,
+  "transitionSeconds": 60,
+  "warmupSetSeconds": 90,
+  "timingNoteKo": "예상 시간은 세트당 약 45초 수행(한쪽씩 하는 운동은 2배) + 휴식 + 운동 사이 이동 1분 + 워밍업 세트 1분 30초로 계산한 앱의 추정치입니다. 근력 45분을 넘으면 보조 운동부터 1세트씩 줄입니다.",
+  "prescriptionNoteKo": "감량 중에도 근력 운동을 계속하면 제지방량(근육 등)을 늘리고 체지방 감소를 도울 수 있습니다(ACSM, Donnelly 2009). 근비대 권장 범위(ACSM 2009: 6–12RM 중심, 여러 세트, 세트 사이 1–2분 휴식)에 맞춰 복합 운동은 6–10회를 2회 정도 여유가 남는 무게로 하고 최대 2분 쉽니다. 보조 운동은 10–15회, 60–90초 휴식입니다. 주 6일 밀기·당기기·하체를 순환하면 주요 근육군마다 주 2회 운동하게 됩니다(ACSM, Garber 2011: 근육군별 주 2–3일). 마지막 반복까지 자세가 무너지지 않는 무게를 고르세요.",
+  "splits": [
+    {
+      "split": "push",
+      "cardioRotation": ["bike_hiit_60s", "treadmill_hiit"],
+      "slots": [
+        {"id": "horizontal_press", "nameKo": "수평 프레스 (가슴)", "role": "compound", "priority": 10,
+         "prescription": {"sets": 3, "minSets": 3, "repsMin": 6, "repsMax": 10, "restSec": 120, "targetRIR": 2, "warmupSets": 2},
+         "fallbackExerciseId": "push_up"},
+        {"id": "vertical_press", "nameKo": "수직 프레스 (어깨)", "role": "compound", "priority": 9,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 6, "repsMax": 10, "restSec": 120, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "pike_push_up"},
+        {"id": "incline_press", "nameKo": "보조 프레스 (윗가슴)", "role": "compound", "priority": 7,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 8, "repsMax": 12, "restSec": 90, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "decline_push_up"},
+        {"id": "lateral_raise", "nameKo": "측면 어깨", "role": "accessory", "priority": 5,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 12, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "pike_push_up"},
+        {"id": "triceps", "nameKo": "삼두", "role": "accessory", "priority": 4,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 10, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "diamond_push_up"},
+        {"id": "push_finisher", "nameKo": "맨몸 마무리", "role": "finisher", "priority": 3,
+         "prescription": {"sets": 2, "minSets": 2, "repsMin": 8, "repsMax": 20, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "push_up"}
+      ]
+    },
+    {
+      "split": "pull",
+      "cardioRotation": ["incline_walk", "bike_hiit_60s"],
+      "slots": [
+        {"id": "vertical_pull", "nameKo": "수직 당기기 (광배)", "role": "compound", "priority": 10,
+         "prescription": {"sets": 3, "minSets": 3, "repsMin": 6, "repsMax": 10, "restSec": 120, "targetRIR": 2, "warmupSets": 2},
+         "fallbackExerciseId": "prone_y_raise"},
+        {"id": "horizontal_row", "nameKo": "수평 당기기 (등 중앙)", "role": "compound", "priority": 9,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 6, "repsMax": 10, "restSec": 120, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "prone_y_raise"},
+        {"id": "secondary_pull", "nameKo": "보조 당기기", "role": "compound", "priority": 7,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 8, "repsMax": 12, "restSec": 90, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "prone_y_raise"},
+        {"id": "rear_delt", "nameKo": "후면 어깨", "role": "accessory", "priority": 5,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 12, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "prone_y_raise"},
+        {"id": "biceps", "nameKo": "이두", "role": "accessory", "priority": 4,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 10, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "prone_y_raise"},
+        {"id": "pull_core", "nameKo": "코어 마무리", "role": "finisher", "priority": 3,
+         "prescription": {"sets": 2, "minSets": 2, "repsMin": 8, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "dead_bug"}
+      ]
+    },
+    {
+      "split": "legs",
+      "cardioRotation": ["incline_walk", "bike_sit_3x20"],
+      "slots": [
+        {"id": "squat", "nameKo": "스쿼트 패턴 (대퇴사두·둔근)", "role": "compound", "priority": 10,
+         "prescription": {"sets": 3, "minSets": 3, "repsMin": 6, "repsMax": 10, "restSec": 120, "targetRIR": 2, "warmupSets": 2},
+         "fallbackExerciseId": "bodyweight_squat"},
+        {"id": "hinge", "nameKo": "힙 힌지 (햄스트링·둔근)", "role": "compound", "priority": 9,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 6, "repsMax": 10, "restSec": 120, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "glute_bridge"},
+        {"id": "single_leg", "nameKo": "한 다리 운동", "role": "compound", "priority": 7,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 8, "repsMax": 12, "restSec": 90, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "reverse_lunge_bw"},
+        {"id": "hamstring_glute", "nameKo": "햄스트링·둔근 보조", "role": "accessory", "priority": 5,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 10, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "glute_bridge"},
+        {"id": "calves", "nameKo": "종아리", "role": "accessory", "priority": 4,
+         "prescription": {"sets": 3, "minSets": 2, "repsMin": 10, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "bw_calf_raise"},
+        {"id": "legs_core", "nameKo": "코어 마무리", "role": "finisher", "priority": 3,
+         "prescription": {"sets": 2, "minSets": 2, "repsMin": 8, "repsMax": 15, "restSec": 60, "targetRIR": 2, "warmupSets": 0},
+         "fallbackExerciseId": "front_plank"}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "ACSM Position Stand: Progression Models in Resistance Training for Healthy Adults (Med Sci Sports Exerc 2009;41:687–708)", "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/", "note": "근비대: 1–12RM 중 6–12RM 중심, 여러 세트, 세트 사이 1–2분 휴식"},
+    {"name": "ACSM Position Stand: Quantity and Quality of Exercise (Garber et al., Med Sci Sports Exerc 2011;43:1334–1359)", "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/", "note": "주요 근육군별 근력 운동 주 2–3일"},
+    {"name": "ACSM Position Stand: Physical Activity for Weight Loss (Donnelly et al., Med Sci Sports Exerc 2009;41:459–471)", "url": "https://pubmed.ncbi.nlm.nih.gov/19127177/", "note": "근력 운동은 감량 자체를 늘리진 않지만 제지방량 증가·지방 감소와 연관"},
+    {"name": "Helms ER et al. Application of the Repetitions in Reserve-Based RPE Scale for Resistance Training. Strength Cond J 2016;38(4):42–49", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961270/", "note": "여유 반복 수(RIR)로 세트 강도를 조절하는 방법"}
+  ]
+}

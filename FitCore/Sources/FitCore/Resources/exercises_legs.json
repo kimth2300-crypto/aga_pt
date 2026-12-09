@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "id": "goblet_squat", "nameKo": "고블릿 스쿼트", "nameEn": "Goblet Squat",
+      "split": "legs", "slot": "squat", "mechanics": "compound",
+      "equipment": ["dumbbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "내전근", "en": "Adductors"}, {"ko": "코어", "en": "Core"}],
+      "feelItKo": "허벅지 앞과 엉덩이. 앞에 든 덤벨이 상체를 세우도록 도와줍니다.",
+      "setupKo": ["발을 어깨너비로 서서 덤벨을 세로로 세워 가슴 앞에 듭니다.", "팔꿈치를 갈비뼈 가까이 붙입니다."],
+      "stepsKo": ["등을 곧게 편 채 엉덩이를 뒤·아래로 보내며 앉습니다.", "엉덩이가 무릎보다 낮아질 때까지 내려갑니다(가능한 범위).", "두 발로 바닥을 밀어 일어섭니다."],
+      "grip": {"typeKo": "덤벨 윗쪽 원판을 두 손바닥으로 받쳐 잔(goblet)처럼 듦", "thumbKo": "엄지를 서로 걸어 덤벨 손잡이를 감쌉니다.", "widthKo": "두 손 모음, 가슴 앞", "wristKo": "손목을 곧게, 덤벨을 몸에 붙임", "fingersKo": "손가락으로 원판 가장자리를 받쳐 덤벨이 미끄러지지 않게 합니다."},
+      "breathingKo": "앉기 전 들이쉬어 복부를 고정하고, 일어서며 내쉽니다.",
+      "mistakesKo": ["무릎이 안쪽으로 모임", "뒤꿈치가 들림", "등이 둥글게 말림"],
+      "safetyKo": ["무릎 통증 시 깊이를 줄이세요."],
+      "painTags": ["knee", "lower_back"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Goblet Squat", "url": "https://www.youtube.com/watch?v=MeIiIdhvXT4", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Goblet Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Goblet Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/", "note": "어깨너비, 덤벨 세로로 가슴 앞, 팔꿈치 갈비뼈, 엉덩이가 무릎 아래까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "leg_press", "nameKo": "레그 프레스", "nameEn": "Leg Press",
+      "split": "legs", "slot": "squat", "mechanics": "compound",
+      "equipment": ["leg_press"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "허벅지 앞과 엉덩이. 뒤꿈치로 밀면 엉덩이 쪽이 더 느껴집니다.",
+      "setupKo": ["등과 꼬리뼈를 등받이에 붙이고 앉습니다.", "발을 발판에 두고 발끝은 앞을 향하게, 무릎이 약 90도가 되도록 좌석과 발 위치를 맞춥니다.", "손잡이를 가볍게 잡고 복부에 힘을 줍니다."],
+      "stepsKo": ["숨을 내쉬며 뒤꿈치를 발판에 붙인 채 발판을 밀어냅니다.", "무릎이 편안히 펴지는 지점까지 밉니다(무릎을 딱 잠그지 않기).", "천천히 무릎 90도까지 되돌립니다. 엉덩이가 뜨거나 허리가 말리지 않게 합니다."],
+      "grip": {"typeKo": "좌석 옆 손잡이를 가볍게 잡음", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "발은 골반~어깨너비", "wristKo": "손목에 힘을 줄 필요 없음", "fingersKo": "손잡이는 몸을 고정하는 용도 — 세게 당기지 않습니다."},
+      "breathingKo": "밀 때 내쉬고, 되돌릴 때 들이쉽니다.",
+      "mistakesKo": ["무릎을 완전히 잠금(과신전)", "엉덩이가 좌석에서 뜸", "허리가 둥글게 말림"],
+      "safetyKo": ["무릎을 잠그지 마세요(ACE). 안전 레버를 확인하세요."],
+      "painTags": ["knee", "lower_back"], "loadIncrementKg": 5,
+      "media": [
+        {"kind": "video", "title": "How To: Leg Press (Cybex)", "url": "https://www.youtube.com/watch?v=oujca3_Shgw", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Seated Leg Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Seated Leg Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/", "note": "무릎 90도 시작, 뒤꿈치 고정, 무릎 잠금 금지"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "smith_squat", "nameKo": "스미스 머신 스쿼트", "nameEn": "Smith Machine Squat",
+      "split": "legs", "slot": "squat", "mechanics": "compound",
+      "equipment": ["smith_machine"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}, {"ko": "척추기립근", "en": "Erector spinae"}],
+      "feelItKo": "허벅지 앞과 엉덩이. 바 궤도가 고정돼 균형 부담이 적습니다.",
+      "setupKo": ["바를 어깨 높이 아래에 두고 바 아래로 들어가 등 윗부분(승모근 위)에 얹습니다.", "안전 스토퍼를 가장 낮은 앉는 깊이 바로 아래에 설정합니다.", "발은 어깨너비보다 약간 넓게, 바보다 약간 앞에 둡니다."],
+      "stepsKo": ["걸쇠를 풀고 가슴을 들어 등을 곧게 유지합니다.", "엉덩이를 뒤·아래로 보내며 앉습니다.", "발로 바닥을 밀어 일어섭니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비보다 넓게", "wristKo": "손목을 곧게, 바를 손이 아닌 등으로 받침", "fingersKo": "바를 쥐고 견갑골을 모아 바가 얹힐 자리를 만듭니다."},
+      "breathingKo": "앉기 전 들이쉬고, 일어서며 내쉽니다.",
+      "mistakesKo": ["무릎이 안쪽으로 모임", "등이 말림", "스토퍼 미설정"],
+      "safetyKo": ["안전 스토퍼를 반드시 설정하세요."],
+      "painTags": ["knee", "lower_back"], "loadIncrementKg": 5,
+      "media": [
+        {"kind": "video", "title": "How To: Smith Machine- Squat", "url": "https://www.youtube.com/watch?v=AHnX-aimA4E", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Back Squat (같은 동작 패턴)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/", "note": "스미스 머신은 바 궤도가 고정된 변형"},
+        {"name": "ScottHermanFitness 시연 영상", "url": "https://www.youtube.com/watch?v=AHnX-aimA4E", "note": null}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bb_back_squat", "nameKo": "바벨 백 스쿼트", "nameEn": "Barbell Back Squat",
+      "split": "legs", "slot": "squat", "mechanics": "compound",
+      "equipment": ["barbell", "squat_rack"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}, {"ko": "척추기립근·코어", "en": "Erector spinae, core"}],
+      "feelItKo": "허벅지 앞·엉덩이·몸통 전체.",
+      "setupKo": ["랙에 바를 어깨 바로 아래 높이로 겁니다.", "바 아래로 들어가 목 뒤 등 윗부분에 얹고, 어깨너비보다 넓게 잡습니다.", "가슴을 들고 견갑골을 모아 등을 곧게 한 뒤 바를 들고 뒤로 물러섭니다. 발은 어깨너비보다 약간 넓게."],
+      "stepsKo": ["엉덩이를 뒤로 보내며 등을 곧게, 가슴을 든 채 앉습니다.", "엉덩이가 무릎보다 낮아질 때까지 내려갑니다(가능한 범위).", "발로 바닥을 누르고 엉덩이를 앞으로 밀어 일어섭니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비보다 넓게", "wristKo": "손목을 곧게, 바는 등으로 받침", "fingersKo": "바를 꽉 쥐어 상체를 단단하게 합니다."},
+      "breathingKo": "앉기 전 크게 들이쉬어 복부를 고정하고, 일어서며 내쉽니다.",
+      "mistakesKo": ["무릎이 안쪽으로 모임", "등이 말림", "뒤꿈치 들림"],
+      "safetyKo": ["스쿼트 랙과 안전바가 있을 때만 배정됩니다(설정 → 보유 장비)."],
+      "painTags": ["knee", "lower_back"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Deep Barbell Back Squat", "url": "https://www.youtube.com/watch?v=SW_C1A-rejs", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Back Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Back Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/", "note": "랙 높이, 넓은 그립, 견갑골 모으기, 엉덩이가 무릎 아래까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "bb_romanian_deadlift", "nameKo": "바벨 루마니안 데드리프트", "nameEn": "Barbell Romanian Deadlift",
+      "split": "legs", "slot": "hinge", "mechanics": "compound",
+      "equipment": ["barbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "척추기립근", "en": "Erector spinae"}, {"ko": "악력", "en": "Grip"}],
+      "feelItKo": "허벅지 뒤쪽이 길게 당기는 느낌. 허리가 먼저 느껴지면 등이 말린 것입니다.",
+      "setupKo": ["바를 두 손으로 들어 허벅지 앞에 둡니다.", "무릎을 살짝 굽히고 등을 곧게 폅니다."],
+      "stepsKo": ["엉덩이를 뒤로 밀며 바를 허벅지를 따라 바닥 쪽으로 내립니다.", "허벅지 뒤가 당기는 지점까지 내려갑니다.", "뒤꿈치로 바닥을 밀고 무릎을 뒤로 당기듯 일어섭니다. 바는 몸에 붙인 채."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비", "wristKo": "손목을 곧게, 팔은 늘어뜨림", "fingersKo": "바를 꽉 쥐어 어깨가 앞으로 끌려가지 않게 합니다."},
+      "breathingKo": "내려가기 전 들이쉬고, 일어서며 내쉽니다.",
+      "mistakesKo": ["등이 둥글게 말림", "바가 몸에서 멀어짐", "무릎을 과하게 굽혀 스쿼트처럼 됨"],
+      "safetyKo": ["허리 통증이 있으면 가벼운 덤벨로 바꾸거나 중단하세요."],
+      "painTags": ["lower_back"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Romanian Deadlift (Barbell)", "url": "https://www.youtube.com/watch?v=JCXUYuzwNrM", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Romanian Deadlift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Romanian Deadlift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/", "note": "무릎 살짝 굽힘, 엉덩이 뒤로, 허벅지 뒤 긴장까지, 바를 몸 가까이"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_romanian_deadlift", "nameKo": "덤벨 루마니안 데드리프트", "nameEn": "Dumbbell Romanian Deadlift",
+      "split": "legs", "slot": "hinge", "mechanics": "compound",
+      "equipment": ["dumbbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "척추기립근", "en": "Erector spinae"}],
+      "feelItKo": "허벅지 뒤쪽이 길게 당기는 느낌.",
+      "setupKo": ["덤벨을 양손에 들고 허벅지 앞에 둡니다.", "무릎을 살짝 굽히고 등을 곧게 폅니다."],
+      "stepsKo": ["엉덩이를 뒤로 밀며 덤벨을 허벅지·정강이를 따라 내립니다.", "허벅지 뒤가 당기는 지점까지 내려갑니다.", "뒤꿈치로 바닥을 밀며 엉덩이를 앞으로 보내 일어섭니다."],
+      "grip": {"typeKo": "오버핸드 그립 (손바닥이 몸 쪽)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 허벅지 앞", "wristKo": "손목을 곧게", "fingersKo": "덤벨을 꽉 쥡니다."},
+      "breathingKo": "내려가기 전 들이쉬고, 일어서며 내쉽니다.",
+      "mistakesKo": ["등이 말림", "덤벨이 몸에서 멀어짐"],
+      "safetyKo": [],
+      "painTags": ["lower_back"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Romanian Deadlift", "url": "https://www.youtube.com/watch?v=FQKfr1YDhEk", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Romanian Deadlift (같은 원칙)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Romanian Deadlift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/", "note": "덤벨 변형"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bb_deadlift", "nameKo": "바벨 데드리프트", "nameEn": "Barbell Deadlift",
+      "split": "legs", "slot": "hinge", "mechanics": "compound",
+      "equipment": ["barbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}, {"ko": "햄스트링", "en": "Hamstrings"}],
+      "secondaryMuscles": [{"ko": "척추기립근", "en": "Erector spinae"}, {"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "승모근·악력", "en": "Trapezius, grip"}],
+      "feelItKo": "ACE: 제대로 하면 허리가 아니라 엉덩이와 허벅지 뒤가 일을 합니다.",
+      "setupKo": ["바 뒤에 발을 어깨너비로, 발끝을 약간 바깥으로 두고 정강이가 바에 거의 닿게 섭니다.", "등을 곧게 편 채 엉덩이를 살짝 뒤로 빼고 가슴을 들어 바를 잡습니다."],
+      "stepsKo": ["바를 꽉 쥐고 엉덩이를 내리며 발로 바닥을 누릅니다.", "등을 평평하게 유지한 채 엉덩이를 앞으로 밀어 일어섭니다.", "어깨를 뒤로, 다리를 편 채 곧게 선 자세로 마칩니다.", "체중을 엉덩이 뒤로 보내며 등을 곧게 유지하고 무릎을 굽혀 내립니다."],
+      "grip": {"typeKo": "ACE 원문: 한 손은 위, 한 손은 아래(얼터네이트 그립). 가벼운 무게는 양손 오버핸드도 가능", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "다리 바로 바깥, 어깨너비", "wristKo": "손목을 곧게, 팔은 곧게 늘어뜨림(팔로 당기지 않기)", "fingersKo": "바를 강하게 쥡니다(ACE: squeeze the bar)."},
+      "breathingKo": "들기 전 크게 들이쉬어 복부를 고정하고, 선 자세에서 내쉽니다.",
+      "mistakesKo": ["등이 둥글게 말림", "바가 몸에서 멀어짐", "허리를 과하게 젖히며 마무리"],
+      "safetyKo": ["주 6일 계획에서는 피로가 큰 운동이므로 RIR 2를 꼭 지키세요. 허리 통증 시 중단하세요."],
+      "painTags": ["lower_back"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "Barbell Conventional Deadlift Form Tutorial | Different From The RDL!", "url": "https://www.youtube.com/watch?v=yo2RV3G8gLw", "provider": "YouTube · Lift With Michelle", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Deadlift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Deadlift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/", "note": "발 어깨너비·발끝 약간 바깥, 얼터네이트 그립, 평평한 등, 엉덩이·허벅지 뒤로 들기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "cable_pull_through", "nameKo": "케이블 풀스루", "nameEn": "Cable Pull-Through",
+      "split": "legs", "slot": "hinge", "mechanics": "compound",
+      "equipment": ["cable"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}, {"ko": "햄스트링", "en": "Hamstrings"}],
+      "secondaryMuscles": [{"ko": "코어", "en": "Core"}],
+      "feelItKo": "엉덩이. 척추에 무게를 얹지 않고 힙 힌지를 연습할 수 있습니다.",
+      "setupKo": ["풀리를 가장 낮은 위치에 두고 로프를 답니다.", "기계를 등지고 서서 다리 사이로 로프를 잡고 두세 걸음 앞으로 나옵니다.", "발은 어깨너비, 무릎 살짝 굽힘."],
+      "stepsKo": ["등을 곧게 편 채 엉덩이를 뒤로 밀어 상체를 숙입니다(로프가 다리 사이로 지나감).", "엉덩이를 조이며 앞으로 밀어 곧게 섭니다. 팔은 당기지 않고 늘어뜨린 채."],
+      "grip": {"typeKo": "로프 양 끝을 중립 그립", "thumbKo": "엄지로 로프를 감쌉니다.", "widthKo": "다리 사이", "wristKo": "손목을 곧게, 팔은 줄처럼 늘어뜨림", "fingersKo": "로프를 쥐기만 하고 팔로 당기지 않습니다."},
+      "breathingKo": "숙일 때 들이쉬고, 일어설 때 내쉽니다.",
+      "mistakesKo": ["팔로 로프를 당기기", "스쿼트처럼 무릎을 많이 굽힘", "허리를 젖히며 마무리"],
+      "safetyKo": [],
+      "painTags": ["lower_back"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How to: Cable Pull Through", "url": "https://www.youtube.com/watch?v=e5Ley1rvH1I", "provider": "YouTube · Core Blend Training", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Hip Hinge (힌지 동작 기본)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/33/hip-hinge/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Hip Hinge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/33/hip-hinge/", "note": "엉덩이를 뒤로 보내는 힌지, 둔근으로 일어서기"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "bulgarian_split_squat", "nameKo": "불가리안 스플릿 스쿼트", "nameEn": "Bulgarian Split Squat",
+      "split": "legs", "slot": "single_leg", "mechanics": "compound",
+      "equipment": ["dumbbell", "bench"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "중둔근 (균형)", "en": "Gluteus medius"}, {"ko": "내전근", "en": "Adductors"}],
+      "feelItKo": "앞다리 허벅지 앞과 엉덩이.",
+      "setupKo": ["무릎 높이 벤치 앞에 서서 한 발을 앞으로, 뒷발 발등을 벤치에 올립니다.", "덤벨 하나를 세로로 가슴 앞에 들고 팔꿈치를 갈비뼈에 붙입니다."],
+      "stepsKo": ["등을 곧게 편 채 뒷무릎을 바닥 쪽으로 내립니다.", "뒷무릎이 바닥에 닿기 전, 앞발로 바닥을 누르고 앞무릎을 뒤로 당기며 뒷발등으로 벤치를 눌러 일어섭니다.", "한쪽을 다 하면 반대쪽."],
+      "grip": {"typeKo": "덤벨 하나를 세로로 가슴 앞에 (ACE). 양손에 하나씩 옆에 들어도 됩니다.", "thumbKo": "엄지를 서로 걸어 손잡이를 감쌉니다.", "widthKo": "가슴 앞", "wristKo": "손목을 곧게", "fingersKo": "원판 가장자리를 받칩니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 일어설 때 내쉽니다.",
+      "mistakesKo": ["앞무릎이 안쪽으로 모임", "앞발이 벤치에 너무 가까움", "상체가 크게 흔들림"],
+      "safetyKo": ["균형이 어려우면 덤벨 없이 먼저 연습하세요."],
+      "painTags": ["knee", "hip"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Bulgarian Split Squat", "url": "https://www.youtube.com/watch?v=2C-uNgKwPLE", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Bulgarian Split Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/366/bulgarian-split-squat/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Bulgarian Split Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/366/bulgarian-split-squat/", "note": "무릎 높이 벤치, 덤벨 세로 가슴 앞, 뒷무릎이 닿기 전 일어서기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_reverse_lunge", "nameKo": "덤벨 리버스 런지", "nameEn": "Dumbbell Reverse Lunge",
+      "split": "legs", "slot": "single_leg", "mechanics": "compound",
+      "equipment": ["dumbbell"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}, {"ko": "대퇴사두근", "en": "Quadriceps"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "앞다리 엉덩이와 허벅지. 뒤로 발을 빼므로 앞 런지보다 무릎 부담이 적습니다.",
+      "setupKo": ["덤벨을 양손에 들고 발을 골반너비로 섭니다."],
+      "stepsKo": ["한 발을 천천히 뒤로 뻗습니다.", "뒷발이 닿으면 앞다리 엉덩이 쪽으로 앉으며 뒷무릎을 바닥 쪽으로 내립니다. 가슴은 세웁니다.", "앞발로 바닥을 누르고 앞무릎을 뒤로 당기며 뒷다리를 앞으로 가져와 섭니다.", "번갈아 또는 한쪽씩 합니다."],
+      "grip": {"typeKo": "중립 그립 (손바닥이 몸 쪽)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 몸 옆", "wristKo": "손목을 곧게", "fingersKo": "덤벨을 꽉 쥡니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 일어설 때 내쉽니다.",
+      "mistakesKo": ["앞무릎이 안쪽으로 모임", "상체가 앞으로 쏠림"],
+      "safetyKo": [],
+      "painTags": ["knee", "hip"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Reverse Lunge", "url": "https://www.youtube.com/watch?v=sjlsISvHyZs", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Reverse Lunge (바벨 — 같은 동작)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Reverse Lunge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/", "note": "뒤로 딛고 앞다리 엉덩이로 앉기, 앞무릎을 뒤로 당기며 일어서기(덤벨 변형)"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_forward_lunge", "nameKo": "덤벨 스텝 런지", "nameEn": "Dumbbell Forward (Stepping) Lunge",
+      "split": "legs", "slot": "single_leg", "mechanics": "compound",
+      "equipment": ["dumbbell"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "앞다리 허벅지 앞과 엉덩이.",
+      "setupKo": ["덤벨을 양손에 들고 손바닥이 마주 보게, 팔을 옆에 늘어뜨립니다. 발은 골반너비."],
+      "stepsKo": ["등을 곧게 편 채 한 발을 앞으로 내딛습니다.", "앞발이 닿으면 뒷무릎을 바닥 쪽으로 편한 범위까지 내립니다.", "앞발로 바닥을 밀어 두 발을 모으며 시작 자세로 돌아옵니다."],
+      "grip": {"typeKo": "중립 그립 (손바닥 마주 봄)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 몸 옆", "wristKo": "손목을 곧게", "fingersKo": "덤벨을 꽉 쥡니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 돌아올 때 내쉽니다.",
+      "mistakesKo": ["보폭이 너무 좁아 무릎이 앞으로 크게 나감", "무릎이 안쪽으로 모임"],
+      "safetyKo": ["무릎이 불편하면 리버스 런지로 바꾸세요."],
+      "painTags": ["knee"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Stepping Lunge", "url": "https://www.youtube.com/watch?v=D7KaRcUTQeE", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Lunge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/363/lunge/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Lunge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/363/lunge/", "note": "손바닥 마주 봄, 앞으로 딛기, 편한 범위까지, 두 발 모으며 복귀"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_step_up", "nameKo": "덤벨 스텝업", "nameEn": "Dumbbell Step-Up",
+      "split": "legs", "slot": "single_leg", "mechanics": "compound",
+      "equipment": ["dumbbell", "bench"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}, {"ko": "대퇴사두근", "en": "Quadriceps"}],
+      "secondaryMuscles": [{"ko": "중둔근 (균형)", "en": "Gluteus medius"}],
+      "feelItKo": "올라가는 다리의 엉덩이와 허벅지. 뒷발로 튕겨 올라가면 효과가 줄어듭니다.",
+      "setupKo": ["덤벨을 양손에 들고(손바닥 마주 봄) 벤치 앞에 섭니다.", "견갑골을 뒤·아래로 당깁니다."],
+      "stepsKo": ["한 발을 벤치 위에 발바닥 전체로 올리고, 무릎은 둘째 발가락 방향.", "상체를 세운 채 올린 다리로 몸을 들어 올려 두 발을 벤치 위에 모읍니다.", "올린 다리에 체중을 싣고 반대 발부터 천천히 내려옵니다. 반대쪽 반복."],
+      "grip": {"typeKo": "중립 그립 (손바닥 마주 봄)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 몸 옆", "wristKo": "손목을 곧게", "fingersKo": "덤벨을 꽉 쥡니다."},
+      "breathingKo": "올라갈 때 내쉬고, 내려올 때 들이쉽니다.",
+      "mistakesKo": ["뒷발로 바닥을 차 반동", "무릎이 안쪽으로 모임", "벤치가 너무 높음"],
+      "safetyKo": ["벤치가 흔들리지 않는지 확인하세요."],
+      "painTags": ["knee"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How to PROPERLY Dumbbell Step Up (DO THIS NOW!)", "url": "https://www.youtube.com/watch?v=x0cFKaepMXo", "provider": "YouTube · Colossus Fitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Step-Up", "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Step-Up", "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/", "note": "발바닥 전체, 무릎은 둘째 발가락 방향, 상체 세우기"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "lying_leg_curl", "nameKo": "라잉 레그 컬", "nameEn": "Lying Leg Curl",
+      "split": "legs", "slot": "hamstring_glute", "mechanics": "isolation",
+      "equipment": ["leg_curl_machine"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "secondaryMuscles": [{"ko": "비복근", "en": "Gastrocnemius"}],
+      "feelItKo": "허벅지 뒤쪽. 허리가 뜨면 엉덩이·허리로 들어 올리는 것입니다.",
+      "setupKo": ["기계에 엎드려 무릎 관절 중심을 기계 회전축에 맞춥니다.", "패드는 종아리 아래 1/3에 오게 합니다(발뒤꿈치 바로 위 X).", "손잡이를 가볍게 잡고 복부에 힘을 줍니다."],
+      "stepsKo": ["숨을 내쉬며 무릎을 굽혀 패드를 엉덩이 쪽으로 당깁니다(허리 아치 금지).", "무릎이 90도 이상 굽거나 패드가 엉덩이에 가까워질 때까지.", "천천히 되돌립니다."],
+      "grip": {"typeKo": "기계 손잡이를 가볍게 잡음", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "기계 손잡이 폭", "wristKo": "힘을 줄 필요 없음", "fingersKo": "몸을 고정하는 용도로만 잡습니다."},
+      "breathingKo": "굽힐 때 내쉬고, 펼 때 들이쉽니다.",
+      "mistakesKo": ["엉덩이가 들림", "빠르게 떨어뜨리기"],
+      "safetyKo": [],
+      "painTags": ["knee", "lower_back"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To Do A Lying Leg Curl (Prone Leg Curl)", "url": "https://www.youtube.com/watch?v=SbSNUXPRkc8", "provider": "YouTube · PureGym", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Lying Hamstrings Curl", "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Lying Hamstrings Curl", "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/", "note": "무릎을 회전축에, 패드는 종아리 아래 1/3, 90도 이상 굽히기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bb_hip_thrust", "nameKo": "바벨 힙 스러스트", "nameEn": "Barbell Hip Thrust",
+      "split": "legs", "slot": "hamstring_glute", "mechanics": "compound",
+      "equipment": ["barbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "엉덩이. 맨 위에서 엉덩이를 꽉 조입니다. 허리가 느껴지면 너무 높이 올린 것입니다.",
+      "setupKo": ["벤치에 등 윗부분과 어깨를 걸치고, 바를 골반 위에 둡니다(패드 권장).", "발은 골반너비로 바닥에 둡니다."],
+      "stepsKo": ["발로 바닥을 누르며 엉덩이를 조여 들어 올립니다.", "무릎~어깨가 일직선이 되는 높이에서 멈춥니다.", "꼬리뼈를 천천히 바닥 쪽으로 내립니다."],
+      "grip": {"typeKo": "바를 오버핸드로 잡아 굴러가지 않게 고정", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "골반 바로 바깥", "wristKo": "손목을 곧게", "fingersKo": "바를 누르며 고정만 합니다(팔로 들지 않기)."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["허리를 과하게 젖혀 올리기", "발이 너무 멀어 햄스트링만 쓰임"],
+      "safetyKo": ["바 패드나 수건으로 골반을 보호하세요."],
+      "painTags": ["lower_back", "hip"], "loadIncrementKg": 5,
+      "media": [
+        {"kind": "video", "title": "How To: Hip Thrust", "url": "https://www.youtube.com/watch?v=SEdqd1n0cvg", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Elevated Glute Bridge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/367/elevated-glute-bridge/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Elevated Glute Bridge (벤치에 등 걸치기)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/367/elevated-glute-bridge/", "note": "등 윗부분을 벤치에, 발 골반너비, 엉덩이 조이며 올리기"},
+        {"name": "ACE Exercise Library — Hip Bridge (바벨)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/318/hip-bridge/", "note": "바를 골반 위에"}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_single_leg_rdl", "nameKo": "덤벨 싱글 레그 루마니안 데드리프트", "nameEn": "Dumbbell Single-Leg Romanian Deadlift",
+      "split": "legs", "slot": "hamstring_glute", "mechanics": "compound",
+      "equipment": ["dumbbell"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "중둔근 (균형)", "en": "Gluteus medius"}],
+      "feelItKo": "딛고 선 다리의 허벅지 뒤와 엉덩이.",
+      "setupKo": ["왼발로 서서 오른손에 덤벨을 듭니다. 왼무릎은 살짝 굽힙니다."],
+      "stepsKo": ["등을 곧게 편 채 왼쪽 엉덩이를 축으로 상체를 숙이고, 오른다리는 뒤로 곧게 뻗습니다.", "덤벨은 딛고 선 왼다리 바로 앞으로 내려갑니다.", "왼발로 바닥을 누르고 왼무릎을 뒤로 당기며 오른다리를 내려 일어섭니다.", "한쪽을 다 하면 반대쪽."],
+      "grip": {"typeKo": "오버핸드(손바닥이 몸 쪽) 한 손 그립", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "한 손, 딛는 다리 앞", "wristKo": "손목을 곧게, 팔은 곧게", "fingersKo": "덤벨을 꽉 쥡니다."},
+      "breathingKo": "숙일 때 들이쉬고, 일어설 때 내쉽니다.",
+      "mistakesKo": ["골반이 옆으로 열림(뒤로 뻗은 다리 쪽이 들림)", "등이 말림"],
+      "safetyKo": ["균형이 어려우면 반대손으로 벽이나 기둥을 잡으세요."],
+      "painTags": ["lower_back", "hip"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "Single Leg Romanian Deadlift (1 Dumbbell) | Exercise Technique Library", "url": "https://www.youtube.com/watch?v=iS7atZhcRnw", "provider": "YouTube · Dr. Jacob Goodin", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Single-Arm Single-Leg Romanian Dead Lift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/127/single-arm-single-leg-romanian-dead-lift/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Single-Arm Single-Leg Romanian Dead Lift", "url": "https://www.acefitness.org/resources/everyone/exercise-library/127/single-arm-single-leg-romanian-dead-lift/", "note": "딛는 다리 반대손에 덤벨, 딛는 다리 앞으로 내리기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "cable_glute_kickback", "nameKo": "케이블 글루트 킥백", "nameEn": "Cable Glute Kickback",
+      "split": "legs", "slot": "hamstring_glute", "mechanics": "isolation",
+      "equipment": ["cable"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "차는 쪽 엉덩이. 허리를 젖히면 허리로 차게 됩니다.",
+      "setupKo": ["풀리를 가장 낮은 위치에 두고 발목 스트랩을 한쪽 발목에 겁니다.", "기계를 마주 보고 손으로 기계를 잡은 채 상체를 약간 숙입니다."],
+      "stepsKo": ["배에 힘을 주고 허리를 고정한 채 스트랩을 건 다리를 뒤로 찹니다.", "엉덩이를 조인 상태에서 잠깐 멈춥니다.", "천천히 되돌립니다. 한쪽을 다 하면 반대쪽."],
+      "grip": {"typeKo": "기계 프레임을 두 손으로 잡아 몸을 고정", "thumbKo": "엄지로 프레임을 감쌉니다.", "widthKo": "어깨너비", "wristKo": "손목을 곧게", "fingersKo": "균형을 잡는 용도로만 잡습니다."},
+      "breathingKo": "찰 때 내쉬고, 되돌릴 때 들이쉽니다.",
+      "mistakesKo": ["허리를 젖혀 다리를 높이 차기", "몸통이 흔들림"],
+      "safetyKo": [],
+      "painTags": ["lower_back", "hip"], "loadIncrementKg": 1.25,
+      "media": [
+        {"kind": "video", "title": "How To: Cable Glute Kickback", "url": "https://www.youtube.com/watch?v=dU1R-AHW4IM", "provider": "YouTube · Kia Khadem", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "Kia Khadem 시연 영상", "url": "https://www.youtube.com/watch?v=dU1R-AHW4IM", "note": "발목 스트랩, 낮은 풀리"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "standing_db_calf_raise", "nameKo": "스탠딩 덤벨 카프 레이즈", "nameEn": "Standing Dumbbell Calf Raise",
+      "split": "legs", "slot": "calves", "mechanics": "isolation",
+      "equipment": ["dumbbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "비복근", "en": "Gastrocnemius"}],
+      "secondaryMuscles": [{"ko": "가자미근", "en": "Soleus"}],
+      "feelItKo": "종아리. 발판(원판 등)에 앞꿈치를 올리면 가동 범위가 커집니다.",
+      "setupKo": ["덤벨을 양손에 들고 발을 골반너비로, 발끝은 앞을 향하게 섭니다.", "가능하면 앞꿈치를 원판이나 낮은 발판 위에 올립니다. 무릎은 살짝 굽힙니다."],
+      "stepsKo": ["발끝으로 바닥을 누르며 뒤꿈치를 최대한 들어 올립니다.", "맨 위에서 잠깐 멈춥니다.", "뒤꿈치를 천천히 내리고, 맨 아래에서도 잠깐 멈춘 뒤 반복합니다."],
+      "grip": {"typeKo": "중립 그립 (손바닥이 몸 쪽)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 몸 옆", "wristKo": "손목을 곧게", "fingersKo": "덤벨을 꽉 쥡니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["튕기듯 빠르게 반복", "무릎을 굽혔다 폈다 하며 반동"],
+      "safetyKo": ["균형이 어려우면 한 손으로 벽을 잡고 한쪽 다리씩 하세요."],
+      "painTags": ["ankle"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Standing Dumbbell Calf Raise On Step", "url": "https://www.youtube.com/watch?v=HvvqTpTongY", "provider": "YouTube · Live Lean TV Daily Exercises", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Calf Raises (바벨 — 같은 원칙)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Calf Raises", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "note": "발 골반너비·발끝 앞, 무릎 살짝 굽힘, 위·아래에서 멈춤(덤벨 변형)"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "leg_press_calf_raise", "nameKo": "레그 프레스 카프 레이즈", "nameEn": "Leg Press Calf Raise",
+      "split": "legs", "slot": "calves", "mechanics": "isolation",
+      "equipment": ["leg_press"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "비복근", "en": "Gastrocnemius"}],
+      "secondaryMuscles": [{"ko": "가자미근", "en": "Soleus"}],
+      "feelItKo": "종아리.",
+      "setupKo": ["레그 프레스에 앉아 발판 아래쪽 가장자리에 앞꿈치만 올립니다.", "다리를 거의 편 상태(무릎은 잠그지 않음)로 발판을 밀어 둡니다."],
+      "stepsKo": ["무릎 각도는 그대로, 발목만 움직여 앞꿈치로 발판을 밀어냅니다.", "천천히 되돌려 종아리가 늘어나게 합니다."],
+      "grip": {"typeKo": "좌석 손잡이를 가볍게 잡음", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "발은 골반너비", "wristKo": "힘을 줄 필요 없음", "fingersKo": "몸을 고정하는 용도로만 잡습니다."},
+      "breathingKo": "밀 때 내쉬고, 되돌릴 때 들이쉽니다.",
+      "mistakesKo": ["무릎을 굽혔다 폈다 함", "발이 발판에서 미끄러짐"],
+      "safetyKo": ["앞꿈치가 미끄러지지 않게 신발 밑창을 확인하세요. 안전 레버를 확인하세요."],
+      "painTags": ["ankle", "knee"], "loadIncrementKg": 5,
+      "media": [
+        {"kind": "video", "title": "How To Do Calf Raises On The Leg Press", "url": "https://www.youtube.com/watch?v=dhRz1Ns60Zg", "provider": "YouTube · PureGym", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Seated Leg Press (기계 세팅·무릎 잠금 금지)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/", "note": null},
+        {"name": "PureGym 시연 영상", "url": "https://www.youtube.com/watch?v=dhRz1Ns60Zg", "note": null}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "seated_db_calf_raise", "nameKo": "시티드 덤벨 카프 레이즈", "nameEn": "Seated Dumbbell Calf Raise",
+      "split": "legs", "slot": "calves", "mechanics": "isolation",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "가자미근", "en": "Soleus"}],
+      "secondaryMuscles": [{"ko": "비복근", "en": "Gastrocnemius"}],
+      "feelItKo": "종아리 아래·안쪽. 무릎을 굽힌 자세라 가자미근 비중이 커집니다.",
+      "setupKo": ["벤치 끝에 앉아 앞꿈치를 원판 위에 올립니다.", "덤벨을 무릎 바로 위 허벅지에 올려 누릅니다."],
+      "stepsKo": ["뒤꿈치를 최대한 들어 올리고 잠깐 멈춥니다.", "천천히 내려 종아리를 늘립니다."],
+      "grip": {"typeKo": "덤벨을 허벅지 위에 가로로 올려 손바닥으로 누름", "thumbKo": "엄지로 손잡이를 가볍게 감쌉니다.", "widthKo": "무릎 바로 위", "wristKo": "손목을 곧게", "fingersKo": "덤벨이 굴러떨어지지 않게 누릅니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["튕기듯 반복", "상체로 눌러 반동"],
+      "safetyKo": [],
+      "painTags": ["ankle"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Seated Calf Raise", "url": "https://www.youtube.com/watch?v=fFWpWJy8ybU", "provider": "YouTube · Live Lean TV Daily Exercises", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Calf Raise (기계)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/294/calf-raise/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Calf Raises (원칙)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "note": "위·아래에서 멈추며 천천히"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "smith_calf_raise", "nameKo": "스미스 머신 카프 레이즈", "nameEn": "Smith Machine Standing Calf Raise",
+      "split": "legs", "slot": "calves", "mechanics": "isolation",
+      "equipment": ["smith_machine"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "비복근", "en": "Gastrocnemius"}],
+      "secondaryMuscles": [{"ko": "가자미근", "en": "Soleus"}],
+      "feelItKo": "종아리.",
+      "setupKo": ["스미스 바를 어깨 높이에 두고 등 윗부분에 얹습니다.", "앞꿈치를 원판 위에 올리고, 발은 골반너비·발끝 앞."],
+      "stepsKo": ["걸쇠를 풀고 무릎을 살짝 굽힌 채 앞꿈치로 밀어 뒤꿈치를 들어 올립니다.", "맨 위에서 잠깐 멈춥니다.", "천천히 내리고 맨 아래에서 잠깐 멈춘 뒤 반복합니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비 바로 바깥", "wristKo": "손목을 곧게, 바는 등으로 받침", "fingersKo": "바를 쥐고 견갑골을 모읍니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["튕기듯 반복", "무릎 반동"],
+      "safetyKo": ["안전 스토퍼를 설정하세요."],
+      "painTags": ["ankle", "lower_back"], "loadIncrementKg": 5,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Calf Raises (바벨 — 같은 동작)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "smith machine standing calf raise form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Calf Raises", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "note": "바를 등에 얹는 선 카프 레이즈(스미스 변형)"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "front_plank", "nameKo": "플랭크", "nameEn": "Front Plank",
+      "split": "legs", "slot": "legs_core", "mechanics": "isolation",
+      "equipment": ["bodyweight"], "perSide": false, "hold": {"minSeconds": 20, "maxSeconds": 45},
+      "primaryMuscles": [{"ko": "복횡근·복직근", "en": "Transverse abdominis, rectus abdominis"}],
+      "secondaryMuscles": [{"ko": "둔근", "en": "Glutes"}, {"ko": "어깨 안정근", "en": "Shoulder stabilizers"}],
+      "feelItKo": "배 전체가 단단한 느낌. 허리가 아프면 처진 것입니다.",
+      "setupKo": ["엎드려 팔꿈치를 어깨 바로 아래, 옆구리 가까이 두고 손바닥은 바닥, 손은 앞을 향하게 합니다.", "다리를 펴고 발끝을 정강이 쪽으로 당깁니다. 복부에 힘을 줍니다."],
+      "stepsKo": ["몸통과 다리를 단단히 한 채 몸 전체를 바닥에서 들어 올립니다.", "허리가 처지거나 엉덩이가 올라가거나 무릎이 굽지 않게 합니다. 어깨는 팔꿈치 바로 위.", "호흡을 멈추지 말고 정해진 시간 동안 버틴 뒤 천천히 내려옵니다."],
+      "grip": {"typeKo": "손바닥을 바닥에 댐", "thumbKo": "특별한 손 모양 없음", "widthKo": "팔꿈치는 어깨 바로 아래", "wristKo": "손목·전완을 바닥에 편하게", "fingersKo": "손을 앞으로 향하게 폅니다(ACE)."},
+      "breathingKo": "버티는 동안 짧고 규칙적으로 계속 호흡합니다.",
+      "mistakesKo": ["허리 처짐", "엉덩이 들림", "숨 참기", "어깨 으쓱"],
+      "safetyKo": ["자세가 무너지면 시간을 줄이세요. 시간은 앱의 시작점 제안입니다."],
+      "painTags": ["lower_back", "shoulder"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "How to do a Plank | Proper Form & Technique | NASM", "url": "https://www.youtube.com/watch?v=mwlp75MS6Rg", "provider": "YouTube · National Academy of Sports Medicine (NASM)", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Front Plank", "url": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Front Plank", "url": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/", "note": "팔꿈치 어깨 아래, 손바닥 아래·앞, 몸통 고정, 호흡 유지"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "side_plank", "nameKo": "사이드 플랭크", "nameEn": "Side Plank",
+      "split": "legs", "slot": "legs_core", "mechanics": "isolation",
+      "equipment": ["bodyweight"], "perSide": true, "hold": {"minSeconds": 15, "maxSeconds": 30},
+      "primaryMuscles": [{"ko": "복사근", "en": "Obliques"}],
+      "secondaryMuscles": [{"ko": "중둔근", "en": "Gluteus medius"}, {"ko": "복횡근", "en": "Transverse abdominis"}],
+      "feelItKo": "바닥 쪽 옆구리와 엉덩이 옆.",
+      "setupKo": ["옆으로 누워 다리를 펴고 발을 포갭니다.", "아래쪽 팔꿈치를 어깨 바로 아래에 두고, 머리는 척추와 일직선."],
+      "stepsKo": ["숨을 내쉬며 복부에 힘을 줘 엉덩이와 무릎을 바닥에서 들어 올립니다(발 옆면으로 지지).", "몸이 일직선인 채 정해진 시간 버팁니다.", "천천히 내려와 반대쪽을 합니다."],
+      "grip": {"typeKo": "아래쪽 전완을 바닥에 댐", "thumbKo": "특별한 손 모양 없음", "widthKo": "팔꿈치는 어깨 바로 아래", "wristKo": "전완을 바닥에 편하게", "fingersKo": "손바닥을 바닥에 두거나 가볍게 주먹을 쥡니다."},
+      "breathingKo": "버티는 동안 계속 호흡합니다.",
+      "mistakesKo": ["엉덩이가 처짐", "몸이 앞뒤로 기울어짐"],
+      "safetyKo": ["어려우면 무릎을 굽힌 변형(ACE Side Plank Modified)으로 하세요."],
+      "painTags": ["shoulder", "lower_back"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "How to do a Side Plank | Proper Form & Technique | NASM", "url": "https://www.youtube.com/watch?v=44ND4bOB-T0", "provider": "YouTube · National Academy of Sports Medicine (NASM)", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Side Plank with Straight Leg", "url": "https://www.acefitness.org/resources/everyone/exercise-library/101/side-plank-with-straight-leg/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Side Plank with Straight Leg", "url": "https://www.acefitness.org/resources/everyone/exercise-library/101/side-plank-with-straight-leg/", "note": "발 포개기, 팔꿈치 어깨 아래, 머리 척추 정렬"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "reverse_crunch", "nameKo": "리버스 크런치", "nameEn": "Reverse Crunch",
+      "split": "legs", "slot": "legs_core", "mechanics": "isolation",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "복직근 (아랫배)", "en": "Rectus abdominis"}],
+      "secondaryMuscles": [{"ko": "고관절 굴곡근", "en": "Hip flexors"}],
+      "feelItKo": "아랫배. 골반이 갈비뼈 쪽으로 말려 올라가야 합니다.",
+      "setupKo": ["누워서 팔을 옆으로 벌려 손바닥을 바닥에 둡니다.", "복부에 힘을 주고 발을 들어 무릎을 엉덩이 바로 위, 90도로 굽힙니다."],
+      "stepsKo": ["숨을 내쉬며 무릎 각도는 그대로 두고 엉덩이를 바닥에서 들어 척추를 말아 올립니다(골반이 갈비뼈 쪽으로).", "더 말리지 않는 지점에서 잠깐 멈춥니다.", "숨을 들이쉬며 척추를 천천히 풀어 내립니다."],
+      "grip": {"typeKo": "손바닥을 바닥에 댐", "thumbKo": "특별한 손 모양 없음", "widthKo": "팔을 옆으로 벌림", "wristKo": "편하게", "fingersKo": "손바닥으로 바닥을 가볍게 눌러 균형만 잡습니다(ACE)."},
+      "breathingKo": "말아 올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["다리를 휘둘러 반동", "무릎 각도가 변함", "팔로 바닥을 세게 밀기"],
+      "safetyKo": [],
+      "painTags": ["lower_back"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Reverse Crunch", "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "How to Do a Reverse Crunch | Ab Workout", "url": "https://www.youtube.com/watch?v=7rRWy7-Gokg", "provider": "YouTube · Howcast", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Reverse Crunch", "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/", "note": "무릎 90도 엉덩이 위, 척추를 말아 올리기, 팔은 균형용"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "hanging_leg_raise", "nameKo": "행잉 레그 레이즈", "nameEn": "Hanging Leg Raise",
+      "split": "legs", "slot": "legs_core", "mechanics": "isolation",
+      "equipment": ["pullup_bar"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "복직근", "en": "Rectus abdominis"}],
+      "secondaryMuscles": [{"ko": "고관절 굴곡근", "en": "Hip flexors"}, {"ko": "악력", "en": "Grip"}],
+      "feelItKo": "아랫배. 다리를 들며 골반을 말아 올립니다.",
+      "setupKo": ["풀업 바를 어깨너비로 잡고 매달려 몸의 흔들림을 멈춥니다."],
+      "stepsKo": ["다리를 편(또는 살짝 굽힌) 채 앞으로 들어 올리며 골반을 말아 올립니다.", "반동 없이 천천히 내립니다."],
+      "grip": {"typeKo": "오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비", "wristKo": "손목을 곧게", "fingersKo": "바를 꽉 쥡니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["다리를 휘둘러 반동", "허리를 젖힘"],
+      "safetyKo": ["어려우면 무릎을 굽힌 행잉 니 레이즈로 하세요."],
+      "painTags": ["lower_back", "shoulder"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "How To: Hanging Knee / Leg Raise", "url": "https://www.youtube.com/watch?v=X-ACS9vpRyU", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ScottHermanFitness 시연 영상", "url": "https://www.youtube.com/watch?v=X-ACS9vpRyU", "note": "어깨너비 그립, 반동 금지"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "bodyweight_squat", "nameKo": "맨몸 스쿼트", "nameEn": "Bodyweight Squat",
+      "split": "legs", "slot": "fallback", "mechanics": "compound",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대퇴사두근", "en": "Quadriceps"}, {"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "허벅지 앞과 엉덩이.",
+      "setupKo": ["발을 골반보다 약간 넓게, 발끝을 약간 바깥으로 두고 섭니다.", "견갑골을 뒤·아래로 당기고 복부에 힘을 줍니다. 가슴을 들고 체중을 뒤꿈치 쪽으로."],
+      "stepsKo": ["엉덩이를 먼저 뒤로, 그다음 아래로 보내며 앉습니다.", "무릎이 앞으로 나가는 양을 조절하며 등을 평평하게 유지합니다.", "발로 바닥을 밀어 일어섭니다."],
+      "grip": {"typeKo": "맨손 — 팔은 앞으로 뻗거나 가슴 앞에 모음", "thumbKo": "특별한 손 모양 없음", "widthKo": "-", "wristKo": "편하게", "fingersKo": "편하게 폅니다."},
+      "breathingKo": "앉을 때 들이쉬고, 일어설 때 내쉽니다.",
+      "mistakesKo": ["무릎이 안쪽으로 모임", "뒤꿈치 들림"],
+      "safetyKo": ["장비가 없을 때 쓰는 대체 운동입니다. 반복 수를 늘려 강도를 맞추세요."],
+      "painTags": ["knee"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Bodyweight Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "Bodyweight Squat Tutorial - Proper Form and Technique", "url": "https://www.youtube.com/watch?v=P-yaD24bUE8", "provider": "YouTube · Runna", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Bodyweight Squat", "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/", "note": "엉덩이 먼저 뒤로, 무릎 전진 조절, 등 평평"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "glute_bridge", "nameKo": "글루트 브리지", "nameEn": "Glute Bridge",
+      "split": "legs", "slot": "fallback", "mechanics": "isolation",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "엉덩이. 너무 높이 올리면 허리가 젖혀집니다.",
+      "setupKo": ["누워서 무릎을 굽히고 발을 골반너비로 바닥에 둡니다.", "복부에 가볍게 힘을 줘 허리를 바닥 쪽으로 평평하게 합니다."],
+      "stepsKo": ["숨을 내쉬며 엉덩이를 조여 들어 올립니다. 뒤꿈치로 바닥을 누릅니다.", "허리가 젖혀질 만큼 높이 올리지 않습니다.", "천천히 내립니다. 쉬워지면 한 다리로 합니다(ACE)."],
+      "grip": {"typeKo": "손바닥을 바닥에 댐", "thumbKo": "특별한 손 모양 없음", "widthKo": "팔은 몸 옆", "wristKo": "편하게", "fingersKo": "균형만 잡습니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["허리를 과하게 젖힘", "복부 힘이 풀림"],
+      "safetyKo": ["장비가 없을 때 쓰는 대체 운동입니다."],
+      "painTags": ["lower_back"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Glute Bridge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "Glute Bridge: Proper Form to Work Glutes, Hamstrings, and Quads", "url": "https://www.youtube.com/watch?v=wQQ6N5piDG0", "provider": "YouTube · My Fitness Goal", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Glute Bridge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/", "note": "복부 수축 유지, 둔근으로 올리기, 과신전 금지, 한 다리 진행"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "reverse_lunge_bw", "nameKo": "맨몸 리버스 런지", "nameEn": "Bodyweight Reverse Lunge",
+      "split": "legs", "slot": "fallback", "mechanics": "compound",
+      "equipment": ["bodyweight"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대둔근", "en": "Gluteus maximus"}, {"ko": "대퇴사두근", "en": "Quadriceps"}],
+      "secondaryMuscles": [{"ko": "햄스트링", "en": "Hamstrings"}],
+      "feelItKo": "앞다리 엉덩이와 허벅지.",
+      "setupKo": ["발을 골반너비로 섭니다."],
+      "stepsKo": ["한 발을 뒤로 뻗어 딛고, 앞다리 엉덩이 쪽으로 앉으며 뒷무릎을 내립니다. 가슴은 세웁니다.", "앞발로 바닥을 누르며 뒷다리를 앞으로 가져와 섭니다."],
+      "grip": {"typeKo": "맨손 — 손은 허리에", "thumbKo": "특별한 손 모양 없음", "widthKo": "-", "wristKo": "편하게", "fingersKo": "편하게"},
+      "breathingKo": "내려갈 때 들이쉬고, 일어설 때 내쉽니다.",
+      "mistakesKo": ["앞무릎이 안쪽으로 모임"],
+      "safetyKo": ["장비가 없을 때 쓰는 대체 운동입니다."],
+      "painTags": ["knee"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Reverse Lunge (같은 동작)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "bodyweight reverse lunge form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Reverse Lunge", "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/", "note": "맨몸 변형"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bw_calf_raise", "nameKo": "맨몸 한 다리 카프 레이즈", "nameEn": "Single-Leg Bodyweight Calf Raise",
+      "split": "legs", "slot": "fallback", "mechanics": "isolation",
+      "equipment": ["bodyweight"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "비복근", "en": "Gastrocnemius"}],
+      "secondaryMuscles": [{"ko": "가자미근", "en": "Soleus"}],
+      "feelItKo": "종아리.",
+      "setupKo": ["계단 끝에 한 발 앞꿈치를 올리고 한 손으로 벽이나 난간을 잡습니다."],
+      "stepsKo": ["앞꿈치로 밀어 뒤꿈치를 최대한 들고 잠깐 멈춥니다.", "천천히 내리고 아래에서 잠깐 멈춥니다. 한쪽을 다 하면 반대쪽."],
+      "grip": {"typeKo": "한 손으로 벽·난간을 가볍게 잡음", "thumbKo": "특별한 손 모양 없음", "widthKo": "-", "wristKo": "편하게", "fingersKo": "균형만 잡고 당기지 않습니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["튕기듯 반복"],
+      "safetyKo": ["장비가 없을 때 쓰는 대체 운동입니다."],
+      "painTags": ["ankle"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Calf Raises (원칙)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "single leg calf raise on step form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Calf Raises", "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/", "note": "위·아래 멈춤 원칙(맨몸 한 다리 변형)"}],
+      "verifiedAt": "2026-09-13"
+    }
+  ]
+}
