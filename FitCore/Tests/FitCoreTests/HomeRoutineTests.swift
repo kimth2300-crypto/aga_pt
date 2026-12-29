@@ -25,6 +25,31 @@ import Testing
         }
     }
 
+    @Test func homeRoutineStaysBodyweightEvenWithEquipment() {
+        let g = RoutineGenerator(library: lib)
+        // 헬스장 장비를 모두 가지고 있어도 맨몸 루틴에는 맨몸 운동만 들어온다 (집에 철봉도 없다는 전제)
+        let all = g.plan(split: .pull, rotationIndex: 0, options: GeneratorOptions(equipment: Set(Equipment.allCases)), mode: .home)
+        #expect(all.exercises.allSatisfy { lib.exercise(id: $0.exerciseId)?.isBodyweightOnly == true },
+                Comment(rawValue: all.exercises.map(\.exerciseId).joined(separator: ", ")))
+        #expect(all.exercises.allSatisfy { !($0.exerciseId.contains("pull_up") || $0.exerciseId.contains("chin_up")) })
+    }
+
+    @Test func effortGuideMatchesExerciseType() {
+        func guide(_ id: String) -> EffortGuide? { lib.exercise(id: id).map { EffortGuide.of($0, targetRIR: 2) } }
+        // 체중이 고정된 운동: 더 못 할 때까지
+        #expect(guide("pull_up") == .toFailure)
+        #expect(guide("push_up") == .toFailure)
+        #expect(guide("bodyweight_squat") == .toFailure)
+        // 무게를 올릴 수 있는 운동: 여유 남기기
+        #expect(guide("bb_bench_press") == .leaveReps(2))
+        // 버티기
+        #expect(guide("front_plank") == .holdUntilForm)
+        // 자세 품질이 우선인 안정화·코어 운동은 콘텐츠에서 '여유 남기기'로 지정
+        #expect(guide("bird_dog") == .leaveReps(2))
+        #expect(guide("dead_bug") == .leaveReps(2))
+        #expect(guide("supermans") == .leaveReps(2))
+    }
+
     @Test func homeIgnoresGymEquipmentButRespectsPain() {
         let g = RoutineGenerator(library: lib)
         // 헬스장 장비를 하나도 안 켜도 맨몸 루틴은 모두 채워진다

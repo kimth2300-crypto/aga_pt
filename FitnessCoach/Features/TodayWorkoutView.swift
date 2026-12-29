@@ -8,6 +8,7 @@ struct TodayWorkoutView: View {
     @Bindable var profile: UserProfile
     @Query(sort: \WorkoutSession.dayKey) private var sessions: [WorkoutSession]
     @State private var celebrate = false
+    @State private var addingExercise = false
 
     private var today: DayKey { DayKey(Date()) }
     private var session: WorkoutSession? { sessions.first { $0.dayKey == today.string } }
@@ -44,6 +45,7 @@ struct TodayWorkoutView: View {
             .safeAreaInset(edge: .bottom) {
                 if session != nil { RestTimerBanner() }
             }
+            .sheet(isPresented: $addingExercise) { AddExerciseSheet(profile: profile) }
             .alert("오늘 운동 완료! 🎉", isPresented: $celebrate) {
                 Button("좋아요") {}
             } message: {
@@ -58,10 +60,16 @@ struct TodayWorkoutView: View {
         } description: {
             Text("근육은 쉬는 동안 회복합니다. 가벼운 걷기와 스트레칭만 하세요.")
         } actions: {
-            Button("그래도 오늘 운동하기") {
-                WorkoutStore.ensureSession(for: today, profile: profile, ignoreRestDay: true, context)
+            VStack(spacing: 8) {
+                Button("그래도 오늘 운동하기") {
+                    WorkoutStore.ensureSession(for: today, profile: profile, ignoreRestDay: true, context)
+                }
+                .buttonStyle(.bordered)
+                Button("오늘 한 운동 기록하기", systemImage: "plus.circle") { addingExercise = true }
+                    .buttonStyle(.borderless)
+                Text("집에서 한 철봉 풀업처럼 루틴 밖 운동도 기록할 수 있어요.")
+                    .font(.caption).foregroundStyle(.secondary)
             }
-            .buttonStyle(.bordered)
         }
     }
 
@@ -114,6 +122,7 @@ struct SessionView: View {
                     }
                     .cardStyle()
                 }
+                AddExerciseButton(profile: profile).cardStyle()
                 StretchCard(session: session, profile: profile).cardStyle()
                 DayLogCard(session: session).cardStyle()
                 if !session.isStarted {
@@ -150,6 +159,7 @@ struct SessionView: View {
                     Text("유산소 · \(c.totalSeconds / 60)분 — \(c.nameKo)").textCase(nil)
                 }
             }
+            Section { AddExerciseButton(profile: profile) }
             Section { StretchCard(session: session, profile: profile) }
             Section { DayLogCard(session: session) }
             if !session.isStarted {
@@ -307,6 +317,11 @@ struct ExerciseHeader: View {
                     .labelStyle(.iconOnly)
                     .help("같은 부위의 다른 운동으로 교체")
                 }
+                if log.slotId == WorkoutStore.extraSlotId, !log.isStarted {
+                    Button("지우기", systemImage: "trash") { WorkoutStore.removeExtra(log, context) }
+                        .labelStyle(.iconOnly)
+                        .help("직접 추가한 운동 지우기")
+                }
                 if log.isDone { Image(systemName: "checkmark.seal.fill").foregroundStyle(.green) }
             }
             Text(prescription(e)).font(.caption).foregroundStyle(.secondary).textCase(nil)
@@ -315,9 +330,26 @@ struct ExerciseHeader: View {
     }
 
     private func prescription(_ e: Exercise?) -> String {
-        let amount = e?.hold.map { "\($0.minSeconds)–\($0.maxSeconds)초" } ?? "\(log.repsMin)–\(log.repsMax)회"
-        return "\(log.sets.count)세트 × \(amount)\(log.perSide ? " (한쪽씩)" : "") · 휴식 \(log.restSec)초 · 마지막에 \(log.targetRIR)회 여유"
+        let guide = e.map { EffortGuide.of($0, targetRIR: log.targetRIR) }
+        let amount: String
+        switch guide {
+        case .holdUntilForm:
+            amount = e?.hold.map { "\($0.minSeconds)–\($0.maxSeconds)초" } ?? "버티기"
+        case .toFailure:
+            amount = "가능한 만큼"
+        default:
+            amount = "\(log.repsMin)–\(log.repsMax)회"
+        }
+        // 횟수 칸에 이미 '가능한 만큼'이라고 적히므로 중복 설명은 빼고, 여유를 남기는 경우만 덧붙인다
+        let effort: String
+        switch guide {
+        case .leaveReps(let n): effort = " · 마지막에 \(n)회 여유"
+        case .toFailure: effort = " · 자세가 무너지기 직전까지"
+        default: effort = ""
+        }
+        return "\(log.sets.count)세트 × \(amount)\(log.perSide ? " (한쪽씩)" : "") · 휴식 \(log.restSec)초\(effort)"
             + (log.isFallback ? " · 장비 대체 운동" : "")
+            + (log.slotId == WorkoutStore.extraSlotId ? " · 직접 추가" : "")
     }
 }
 
@@ -377,9 +409,18 @@ struct ProgressionBadge: View {
     private var content: (icon: String, color: Color, title: String, detail: String) {
         switch advice {
         case .firstTime:
-            if AppContent.exercise(log.exerciseId)?.isBodyweightOnly == true {
-                return ("flag.fill", Theme.lavender, "첫 기록",
-                        "\(log.targetRIR)회 정도 더 할 수 있을 때 멈추고 한 횟수를 적으세요. 다음부터 목표를 계산해 드려요.")
+            if let e = AppContent.exercise(log.exerciseId) {
+                switch EffortGuide.of(e, targetRIR: log.targetRIR) {
+                case .toFailure:
+                    return ("flag.fill", Theme.lavender, "첫 기록 · 더 못 할 때까지",
+                            "무게를 올릴 수 없는 운동이라 횟수를 정해 두지 않습니다. 자세가 무너지기 직전까지 하고 그 횟수를 적으세요.")
+                case .holdUntilForm:
+                    return ("flag.fill", Theme.lavender, "첫 기록",
+                            "자세가 무너지기 시작하면 멈추고 버틴 시간을 적으세요.")
+                case .leaveReps(let n):
+                    return ("flag.fill", Theme.lavender, "첫 기록",
+                            "마지막 세트에 \(n)회 정도 여유가 남는 무게로 시작하세요. 다음부터 목표를 계산해 드려요.")
+                }
             }
             return ("flag.fill", Theme.lavender, "첫 기록",
                     "마지막 세트에 \(log.targetRIR)회 정도 여유가 남는 무게로 시작하세요. 다음부터 목표를 계산해 드려요.")
@@ -393,6 +434,10 @@ struct ProgressionBadge: View {
             return ("arrow.right.circle.fill", .blue, "\(head) · 모든 세트 \(target)회 목표",
                     "지난번 가장 적게 한 세트 \(lowest)회. 모든 세트가 \(target)회에 닿으면 다음에 무게를 올려요.")
         case .rangeCompleted(let reps):
+            if AppContent.exercise(log.exerciseId).map({ EffortGuide.of($0, targetRIR: log.targetRIR) }) == .toFailure {
+                return ("arrow.up.circle.fill", .green, "지난번 \(reps)회 · 오늘은 한 개라도 더",
+                        "무게를 올릴 수 없으니 횟수로 늘립니다. 더 못 할 때까지 하고 나온 횟수를 적으세요.")
+            }
             return ("checkmark.circle.fill", .green, "지난번 모든 세트 \(reps)회 달성",
                     "올릴 무게가 없는 운동이에요. 같은 반복 수를 자세가 무너지지 않게 유지하세요.")
         }
@@ -721,5 +766,74 @@ struct DayLogCard: View {
         case .none:
             "세트를 체크하지 못한 날에 눌러 두면, 운동한 날과 쉰 날이 구분돼 주간 리포트가 정확해집니다."
         }
+    }
+}
+
+// MARK: - 루틴 밖 운동 기록
+
+/// "오늘 한 운동 추가" — 집에서 한 철봉 풀업처럼 루틴에 없는 운동을 그날 기록에 넣는다
+struct AddExerciseSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.modelContext) private var context
+    @Bindable var profile: UserProfile
+    @State private var query = ""
+    @State private var sets = 3
+
+    private var results: [Exercise] {
+        let all = AppContent.library.exercises.sorted { $0.nameKo < $1.nameKo }
+        let q = query.trimmingCharacters(in: .whitespaces)
+        guard !q.isEmpty else { return Array(all.prefix(30)) }
+        return all.filter { $0.nameKo.contains(q) || $0.nameEn.lowercased().contains(q.lowercased()) }
+    }
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    Stepper("세트 수 \(sets)", value: $sets, in: 1...10)
+                } footer: {
+                    Text("루틴에 없는 운동도 기록해 두면 이번 주 세트 수에 함께 집계됩니다. 휴식일에 한 운동도 넣을 수 있어요.")
+                }
+                Section("운동 고르기") {
+                    ForEach(results) { e in
+                        Button {
+                            WorkoutStore.addExtra(exerciseId: e.id, sets: sets, profile: profile, context)
+                            dismiss()
+                        } label: {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(e.nameKo).foregroundStyle(.primary)
+                                Text(e.primaryMuscles.map(\.ko).joined(separator: " · ")
+                                     + (e.isBodyweightOnly ? " · 맨몸" : " · " + e.equipment.map(\.nameKo).joined(separator: ", ")))
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                }
+            }
+            .searchable(text: $query, prompt: "운동 이름 (예: 풀업)")
+            .readableList()
+            .appScreen()
+            .navigationTitle("오늘 한 운동 추가")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("닫기") { dismiss() } }
+            }
+        }
+    }
+}
+
+/// 세션 화면에서 루틴 밖 운동을 추가하는 버튼
+struct AddExerciseButton: View {
+    @Bindable var profile: UserProfile
+    @State private var adding = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Button("오늘 한 운동 추가", systemImage: "plus.circle") { adding = true }
+                .buttonStyle(.bordered)
+            Text("루틴에 없는 운동(집에서 한 철봉 풀업 등)도 이번 주 세트 수에 들어갑니다.")
+                .font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .sheet(isPresented: $adding) { AddExerciseSheet(profile: profile) }
     }
 }

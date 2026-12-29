@@ -82,6 +82,7 @@ public struct RoutineGenerator: Sendable {
         let painFree = options.excludedPainTags.isDisjoint(with: e.painTags)
         switch mode {
         case .gym: return painFree && e.equipment.allSatisfy { $0 == .bodyweight || options.equipment.contains($0) }
+        // 맨몸 루틴은 집에서 장비 없이 하는 것이 전제다 (후보는 templates_home에 적힌 것뿐)
         case .home: return painFree && e.isBodyweightOnly
         }
     }

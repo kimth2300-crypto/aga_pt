@@ -116,6 +116,14 @@ public struct SourceRef: Codable, Hashable, Sendable {
     public let note: String?
 }
 
+/// 콘텐츠에서 직접 지정하는 노력 수준
+public enum EffortKind: String, Codable, Sendable {
+    /// 더 못 할 때까지 (체중이 고정돼 강도를 올릴 수 없는 운동)
+    case toFailure
+    /// 여유를 남기고 멈춤 (무게를 올릴 수 있거나, 자세 품질이 중요한 안정화·코어 운동)
+    case leaveReps
+}
+
 public enum Mechanics: String, Codable, Sendable {
     case compound, isolation
 }
@@ -153,6 +161,8 @@ public struct Exercise: Codable, Identifiable, Hashable, Sendable {
     /// 통증 부위 태그. 해당 부위가 아프면 추천에서 뺀다.
     public let painTags: [String]
     public let loadIncrementKg: Double?
+    /// 세트를 어디까지 하는지 직접 지정 (없으면 운동 성격으로 자동 판단)
+    public let effort: EffortKind?
     public let media: [MediaLink]
     public let sources: [SourceRef]
     public let verifiedAt: String?

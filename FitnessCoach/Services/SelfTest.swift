@@ -514,7 +514,7 @@ enum SelfTest {
             check("맨몸 대체: 모두 맨몸 운동 + 맨몸 서킷 유산소",
                   tue.mode == .home && allBodyweight && homeIds.count == homeSlots && tue.cardioId == "home_hict_2rounds",
                   homeIds.joined(separator: ", "))
-            check("맨몸 대체: 장비 교체 대상도 맨몸 후보 안에서만",
+            check("맨몸 대체: 교체 후보도 맨몸 운동만",
                   tue.sortedExercises.allSatisfy { log in
                       AppContent.generator.candidates(split: .pull, slotId: log.slotId, options: pe.generatorOptions, mode: .home)
                           .allSatisfy(\.isBodyweightOnly)
@@ -605,6 +605,61 @@ enum SelfTest {
                 check("연동: 스트레칭 체크·하루 표시가 다른 기기로 넘어감",
                       gWed?.stretchDone == true && gWed?.dayStatus == .rested,
                       "\(gWed?.dayStatus.nameKo ?? "없음")")
+            }
+
+            // 루틴 밖 운동 기록 (집에서 한 철봉 풀업)
+            let extraDay = day2.adding(days: 3)
+            if let log = WorkoutStore.addExtra(exerciseId: "pull_up", sets: 3, profile: pe, day: extraDay, e) {
+                let sess = WorkoutStore.session(for: extraDay, e)
+                for set in log.sortedSets {
+                    set.reps = 8
+                    set.isDone = true
+                }
+                try e.save()
+                check("빠른 기록: 루틴 밖 운동이 그날 기록에 들어감",
+                      log.slotId == WorkoutStore.extraSlotId && sess?.sortedExercises.contains(where: { $0.exerciseId == "pull_up" }) == true
+                        && log.sortedSets.count == 3,
+                      "\(extraDay.string) · 세트 \(log.sortedSets.count)")
+
+                // 주간 세트 목표에 합산되는지
+                let r = ReportStore.report(weekStart: WeeklyReport.weekStart(containing: extraDay), profile: pe, e)
+                let backDone = r.setProgress.first { $0.group == .back }?.done ?? 0
+                check("빠른 기록: 이번 주 ‘등’ 세트 목표에 합산", backDone >= 3,
+                      "등 \(backDone)/\(r.setProgress.first { $0.group == .back }?.target ?? 0)세트")
+
+                // 루틴을 다시 만들어도 직접 추가한 운동은 남는다
+                if let sess { WorkoutStore.regenerate(sess, profile: pe, e) }
+                check("빠른 기록: 루틴을 다시 만들어도 남음",
+                      WorkoutStore.session(for: extraDay, e)?.sortedExercises.contains { $0.exerciseId == "pull_up" } == true)
+            } else {
+                check("빠른 기록", false, "추가 실패")
+            }
+
+            // 노력 수준 안내
+            let pullGuide = AppContent.exercise("pull_up").map { EffortGuide.of($0, targetRIR: 2) }
+            let benchGuide = AppContent.exercise("bb_bench_press").map { EffortGuide.of($0, targetRIR: 2) }
+            check("노력 수준: 체중 고정 운동은 ‘더 못 할 때까지’, 무게 운동은 ‘여유 남기기’",
+                  pullGuide == .toFailure && benchGuide == .leaveReps(2),
+                  "풀업 \(pullGuide?.shortKo ?? "-") · 벤치 \(benchGuide?.shortKo ?? "-")")
+
+            // 맨몸 루틴은 장비를 모두 가지고 있어도 맨몸 운동만
+            let allEquip = AppContent.generator.plan(split: .pull, rotationIndex: 0,
+                                                     options: GeneratorOptions(equipment: Set(Equipment.allCases)), mode: .home)
+            check("맨몸 대체: 장비를 다 가지고 있어도 맨몸 운동만",
+                  allEquip.exercises.allSatisfy { AppContent.exercise($0.exerciseId)?.isBodyweightOnly == true },
+                  allEquip.exercises.map(\.exerciseId).joined(separator: ", "))
+
+            // 분할 순서: '운동함'으로 표시한 날도 다음 분할로 넘어간다
+            let markDay = extraDay.adding(days: 7)
+            if let ms = WorkoutStore.ensureSession(for: markDay, profile: pe, ignoreRestDay: true, e) {
+                let todaySplit = ms.split
+                WorkoutStore.setDayStatus(ms, .didWorkout, e)
+                let nextDay = markDay.adding(days: 1)
+                let next = WorkoutStore.assignment(for: nextDay, profile: pe, ignoreRestDay: true, e)
+                var nextSplit: SplitDay?
+                if case .train(let sp, _) = next { nextSplit = sp }
+                check("분할 순서: ‘운동함’ 표시도 다음 분할로 넘어감", nextSplit == todaySplit.next,
+                      "\(todaySplit.shortKo) → \(nextSplit?.shortKo ?? "없음")")
             }
 
             // iCloud 백업: 한 파일짜리 사본 + 최근 20개만

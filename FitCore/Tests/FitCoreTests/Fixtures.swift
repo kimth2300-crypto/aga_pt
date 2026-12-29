@@ -19,7 +19,7 @@ enum Fixtures {
             feelItKo: "느낌", setupKo: [], stepsKo: ["하나", "둘"],
             grip: GripGuide(typeKo: "a", thumbKo: "b", widthKo: "c", wristKo: "d", fingersKo: "e"),
             breathingKo: "호흡", mistakesKo: ["실수"], safetyKo: [], painTags: pain, loadIncrementKg: nil,
-            media: [], sources: [], verifiedAt: nil
+            effort: nil, media: [], sources: [], verifiedAt: nil
         )
     }
 

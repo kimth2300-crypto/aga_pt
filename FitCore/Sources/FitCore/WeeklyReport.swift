@@ -3,7 +3,7 @@ import Foundation
 // MARK: - 근육별 주간 세트
 
 /// 주간 세트를 셀 근육 묶음. 운동 데이터의 주동근 이름을 여기로 모은다.
-public enum MuscleGroup: String, CaseIterable, Hashable, Sendable {
+public enum MuscleGroup: String, Codable, CaseIterable, Hashable, Sendable {
     case chest, shoulders, rearDelts, back, triceps, biceps, forearms, core, quads, glutes, hamstrings, calves
 
     public var nameKo: String {
@@ -76,6 +76,56 @@ public enum WeeklyVolume {
         }
         return out
     }
+}
+
+// MARK: - 주간 세트 목표
+
+/// 근육군별 주간 세트 목표. "몇 번 나갔는가" 대신 "이번 주 세트를 채웠는가"로 보기 위한 기준.
+public struct WeeklySetTargets: Codable, Hashable, Sendable {
+    /// 목표를 두는 큰 근육군 (주동근으로 세는 방식이라 삼두·이두 같은 보조 근육은 목표 없이 집계만 한다)
+    public static let tracked: [MuscleGroup] = [.chest, .back, .shoulders, .quads, .hamstrings, .glutes]
+
+    public static let defaultSets = 12
+    public static let minSets = 10
+    public static let maxSets = 20
+
+    public static let noteKo =
+        "근육군마다 주당 10세트 이상에서 근비대 효과가 커졌고(Schoenfeld 외 2017 메타회귀), 최근 리뷰들은 12–20세트를 실용 목표로 봅니다. "
+            + "주 며칠에 나눠 하든 주간 세트 수가 같으면 결과 차이는 유의하지 않았습니다(Schoenfeld 외 2019, 25편 메타분석). "
+            + "그래서 '주 몇 회 나갔는지'가 아니라 '이번 주 세트를 채웠는지'로 봅니다."
+    public static let sourceKo =
+        "Schoenfeld BJ, Ogborn D, Krieger JW. J Sports Sci 2017;35(11):1073–1082. / "
+            + "Schoenfeld BJ, Grgic J, Krieger J. J Sports Sci 2019;37(11):1286–1295."
+
+    public var sets: [MuscleGroup: Int]
+
+    public init(sets: [MuscleGroup: Int]) { self.sets = sets }
+
+    public static let standard = WeeklySetTargets(
+        sets: Dictionary(uniqueKeysWithValues: tracked.map { ($0, defaultSets) })
+    )
+
+    public func target(_ g: MuscleGroup) -> Int? { sets[g] }
+
+    /// 달성 현황 (목표가 있는 근육군만, 많이 모자란 순)
+    public func progress(done: [MuscleGroup: Int]) -> [MuscleSetProgress] {
+        Self.tracked.compactMap { g in
+            guard let t = sets[g], t > 0 else { return nil }
+            return MuscleSetProgress(group: g, done: done[g] ?? 0, target: t)
+        }
+        .sorted { $0.remaining > $1.remaining }
+    }
+}
+
+public struct MuscleSetProgress: Hashable, Sendable, Identifiable {
+    public let group: MuscleGroup
+    public let done: Int
+    public let target: Int
+
+    public var id: MuscleGroup { group }
+    public var remaining: Int { max(0, target - done) }
+    public var ratio: Double { target == 0 ? 0 : min(1, Double(done) / Double(target)) }
+    public var isMet: Bool { done >= target }
 }
 
 // MARK: - 주간 리포트
@@ -162,6 +212,15 @@ public struct WeeklyReport: Sendable {
     public let diet: DietWeek?
     /// 마무리 스트레칭을 한 날 수 (ACSM: 유연성 운동 주 2–3일 이상)
     public let stretchDays: Int
+    /// 근육군별 주간 세트 목표 달성 현황
+    public let setProgress: [MuscleSetProgress]
+
+    /// 목표가 있는 근육군 전체의 달성률 (0–1)
+    public var setGoalRatio: Double {
+        let t = setProgress.reduce(0) { $0 + $1.target }
+        guard t > 0 else { return 0 }
+        return min(1, Double(setProgress.reduce(0) { $0 + min($1.done, $1.target) }) / Double(t))
+    }
 
     public var weekEnd: DayKey { weekStart.adding(days: 6) }
     public var increased: [StrengthChange] { strength.filter { $0.deltaKg > 0 } }
@@ -170,7 +229,8 @@ public struct WeeklyReport: Sendable {
     /// - measurements: 전체 체성분 기록. 이번 주 끝에서 6주 안의 첫·마지막 기록으로 변화율을 낸다(7일 이상 떨어져야 함).
     /// - dietDays: 이번 주에 식단을 기록한 날들의 하루 합계
     public init(weekStart: DayKey, sessions: [SessionWeek], plannedWorkouts: Int,
-                measurements: [BodyMeasurement], dietDays: [Nutrients], calendar: Calendar = .fitCore) {
+                measurements: [BodyMeasurement], dietDays: [Nutrients], calendar: Calendar = .fitCore,
+                targets: WeeklySetTargets = .standard) {
         self.weekStart = weekStart
         let end = weekStart.adding(days: 6)
         let inWeek = sessions.filter { $0.day >= weekStart && $0.day <= end }
@@ -181,6 +241,7 @@ public struct WeeklyReport: Sendable {
         doneSets = exercises.reduce(0) { $0 + $1.doneSets }
         volumeKg = exercises.reduce(0) { $0 + $1.volumeKg }
         muscleSets = WeeklyVolume.sets(exercises.map { ($0.primaryMuscles, $0.doneSets) })
+        setProgress = targets.progress(done: muscleSets)
 
         // 같은 운동을 한 주에 두 번 했으면: 주 최고 무게 vs 주 시작 전 마지막 기록
         var byId: [String: (top: Double, prev: Double?)] = [:]

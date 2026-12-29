@@ -43,6 +43,43 @@ enum WorkoutStore {
         try? ctx.save()
     }
 
+    /// 루틴에 없는 운동을 오늘 기록에 추가한다 (집에서 한 철봉 풀업 등).
+    /// 휴식일이어도 그날 세션을 만들어 붙인다 — 주간 세트 집계에 들어가게 하려고.
+    @discardableResult
+    static func addExtra(exerciseId: String, sets: Int, profile: UserProfile, day: DayKey = DayKey(Date()),
+                         _ ctx: ModelContext) -> ExerciseLog? {
+        guard let e = AppContent.exercise(exerciseId),
+              let s = session(for: day, ctx) ?? ensureSession(for: day, profile: profile, ignoreRestDay: true, ctx)
+        else { return nil }
+        let log = ExerciseLog(
+            exerciseId: e.id, slotId: extraSlotId, order: (s.exercises.map(\.order).max() ?? -1) + 1,
+            repsMin: e.hold?.minSeconds ?? 1, repsMax: e.hold?.maxSeconds ?? 30, restSec: 90,
+            targetRIR: 1, warmupSets: 0, perSide: e.perSide, isFallback: false
+        )
+        ctx.insert(log)
+        log.session = s
+        let weight = startingWeight(exerciseId: e.id, before: s.dayKey, ctx)
+        for i in 0..<max(1, sets) {
+            let set = SetLog(index: i, weightKg: weight)
+            ctx.insert(set)
+            set.exercise = log
+        }
+        s.userEdited = true
+        try? ctx.save()
+        return log
+    }
+
+    /// 루틴 밖에서 직접 추가한 운동의 슬롯 이름
+    static let extraSlotId = "extra"
+
+    /// 직접 추가한 운동 지우기 (세트를 체크하기 전에만)
+    static func removeExtra(_ log: ExerciseLog, _ ctx: ModelContext) {
+        guard log.slotId == extraSlotId else { return }
+        log.session?.userEdited = true
+        ctx.delete(log)
+        try? ctx.save()
+    }
+
     /// 마무리 스트레칭 체크
     static func setStretchDone(_ s: WorkoutSession, _ done: Bool, _ ctx: ModelContext) {
         s.stretchDone = done
@@ -50,10 +87,11 @@ enum WorkoutStore {
         try? ctx.save()
     }
 
-    /// 순서 계산에는 실제로 시작한 세션만 쓴다 — 열어보기만 한 날은 건너뛴 것으로 본다.
+    /// 순서 계산에는 실제로 한 날만 쓴다 — 세트를 체크했거나 '운동함'으로 표시한 날.
+    /// 열어보기만 한 날은 건너뛴 것으로 본다.
     static func history(before day: DayKey, _ ctx: ModelContext) -> [SessionRecord] {
         allSessions(ctx)
-            .filter(\.isStarted)
+            .filter { $0.isStarted || $0.countsAsWorkout }
             .compactMap { s in s.day.map { SessionRecord(day: $0, split: s.split) } }
             .filter { $0.day < day }
     }
@@ -134,8 +172,10 @@ enum WorkoutStore {
 
     private static func rebuild(_ s: WorkoutSession, mode: WorkoutMode, short: Bool, profile: UserProfile, _ ctx: ModelContext) {
         guard !s.isStarted else { return }
-        for e in s.exercises { ctx.delete(e) }
-        s.exercises = []
+        // 직접 추가한 운동은 루틴을 다시 만들어도 남긴다
+        let extras = s.exercises.filter { $0.slotId == extraSlotId }
+        for e in s.exercises where e.slotId != extraSlotId { ctx.delete(e) }
+        s.exercises = extras
         let plan = AppContent.generator.plan(
             split: s.split, rotationIndex: s.rotationIndex, options: profile.generatorOptions, mode: mode, short: short
         )

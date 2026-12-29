@@ -24,6 +24,7 @@ struct HomeView: View {
                     AppExpiryCard()
                     quoteCard
                     todayCard
+                    WeeklySetGoalCard(profile: profile)
                     streakCard
                     WeeklyReportCard(profile: profile)
                     BodyStatusCard(records: records, heightCm: profile.heightCm) { showInBody = true }
@@ -503,4 +504,46 @@ struct AppExpiryCard: View {
         f.dateFormat = "HH:mm"
         return f
     }()
+}
+
+// MARK: - 이번 주 세트 목표
+
+/// "주 몇 회 나갔는지" 대신 "이번 주 근육군별 세트를 채웠는지"를 보여 준다
+struct WeeklySetGoalCard: View {
+    @Environment(\.modelContext) private var context
+    @Bindable var profile: UserProfile
+
+    var body: some View {
+        let r = ReportStore.report(weekStart: WeeklyReport.weekStart(containing: DayKey(Date())), profile: profile, context)
+        let rows = r.setProgress
+        if !rows.isEmpty {
+            Card(title: "이번 주 세트 목표", systemImage: "target") {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("\(Int((r.setGoalRatio * 100).rounded()))% 달성")
+                        .font(.title3.bold()).foregroundStyle(Theme.ink)
+                    Spacer()
+                    Text("월요일에 새로 시작").font(.caption).foregroundStyle(.secondary)
+                }
+                ForEach(rows) { p in
+                    VStack(alignment: .leading, spacing: 3) {
+                        HStack {
+                            Text(p.group.nameKo).font(.subheadline)
+                            Spacer()
+                            Text("\(p.done)/\(p.target)세트")
+                                .font(.subheadline.monospacedDigit())
+                                .foregroundStyle(p.isMet ? .green : .secondary)
+                        }
+                        ProgressView(value: p.ratio).tint(p.isMet ? .green : Theme.accent)
+                    }
+                }
+                DisclosureGroup("이 목표의 근거") {
+                    Text(WeeklySetTargets.noteKo).font(.footnote)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text(WeeklySetTargets.sourceKo).font(.caption2).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .font(.subheadline)
+            }
+        }
+    }
 }

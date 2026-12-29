@@ -76,8 +76,10 @@ private struct FigureRenderer {
 
     enum Palette {
         static let skin = Color(red: 0.90, green: 0.70, blue: 0.54)
-        static let skinLight = Color(red: 0.98, green: 0.83, blue: 0.69)
-        static let skinShade = Color(red: 0.70, green: 0.49, blue: 0.35)
+        static let skinLight = Color(red: 0.99, green: 0.86, blue: 0.73)
+        static let skinMid = Color(red: 0.86, green: 0.64, blue: 0.48)
+        static let skinShade = Color(red: 0.66, green: 0.45, blue: 0.32)
+        static let skinDeep = Color(red: 0.52, green: 0.34, blue: 0.24)
         static let farSkin = Color(red: 0.74, green: 0.54, blue: 0.40)
         static let farShade = Color(red: 0.58, green: 0.40, blue: 0.29)
         static let outline = Color(red: 0.40, green: 0.26, blue: 0.18)
@@ -96,11 +98,12 @@ private struct FigureRenderer {
     typealias Profile = [(t: Double, f: Double, b: Double)]
 
     enum Shape {
-        static let torso: Profile = [(0, 4.6, 5.8), (0.3, 3.9, 4.3), (0.55, 4.5, 5.2), (0.78, 6.4, 6.2), (0.95, 5.3, 5.1), (1, 4.3, 4.5)]
-        static let upperArm: Profile = [(0, 3.0, 3.0), (0.42, 3.5, 3.2), (0.78, 2.6, 2.6), (1, 1.9, 1.9)]
-        static let forearm: Profile = [(0, 2.2, 2.2), (0.28, 2.7, 2.5), (1, 1.5, 1.5)]
-        static let thigh: Profile = [(0, 4.8, 5.3), (0.35, 5.0, 4.4), (0.8, 3.6, 3.3), (1, 2.8, 2.8)]
-        static let shin: Profile = [(0, 2.8, 2.8), (0.3, 2.4, 3.7), (0.7, 1.9, 2.2), (1, 1.6, 1.6)]
+        // 허리는 잘록하게, 어깨·가슴은 두껍게 — 운동한 몸의 V 실루엣
+        static let torso: Profile = [(0, 4.7, 5.9), (0.3, 3.8, 4.2), (0.55, 4.7, 5.4), (0.78, 7.1, 6.8), (0.95, 5.6, 5.3), (1, 4.4, 4.6)]
+        static let upperArm: Profile = [(0, 3.4, 3.4), (0.40, 4.2, 3.9), (0.78, 2.9, 2.9), (1, 2.1, 2.1)]
+        static let forearm: Profile = [(0, 2.5, 2.4), (0.26, 3.1, 2.9), (1, 1.6, 1.6)]
+        static let thigh: Profile = [(0, 5.0, 5.5), (0.35, 5.6, 5.0), (0.8, 3.9, 3.6), (1, 2.9, 2.9)]
+        static let shin: Profile = [(0, 3.0, 3.0), (0.3, 2.5, 4.2), (0.7, 2.0, 2.3), (1, 1.6, 1.6)]
         static let neck: Profile = [(0, 2.9, 2.9), (1, 2.5, 2.5)]
         static let shoe: Profile = [(0, 1.9, 1.9), (0.6, 1.7, 1.6), (1, 1.3, 1.1)]
     }
@@ -274,13 +277,26 @@ private struct FigureRenderer {
     }
 
     func skinColors(far: Bool) -> [Color] {
-        far ? [Palette.farSkin, Palette.farShade] : [Palette.skinLight, Palette.skin, Palette.skinShade]
+        far ? [Palette.farSkin, Palette.farShade]
+            : [Palette.skinLight, Palette.skin, Palette.skinMid, Palette.skinShade, Palette.skinDeep]
     }
 
     func drawLimb(_ a: V2, _ b: V2, _ nf: V2, _ prof: Profile, far: Bool = false, colors: [Color]? = nil) {
         let w = prof.map { max($0.f, $0.b) }.max() ?? 3
         let m = a + (b - a) * 0.4
         fillShape(limbPoints(a, b, nf, prof), colors ?? skinColors(far: far), light: m + nf * w, dark: m - nf * w)
+        if !far { limbDefinition(a, b, nf, prof) }
+    }
+
+    /// 팔·다리 가운데를 따라가는 옅은 근육 결 (이두·삼두, 대퇴사두 경계)
+    func limbDefinition(_ a: V2, _ b: V2, _ nf: V2, _ prof: Profile) {
+        guard let peak = prof.max(by: { max($0.f, $0.b) < max($1.f, $1.b) }), max(peak.f, peak.b) > 2.6 else { return }
+        let d = b - a
+        var p = Path()
+        p.move(to: pt(a + d * 0.18 + nf * (peak.f * 0.15)))
+        p.addQuadCurve(to: pt(a + d * 0.74 + nf * (peak.f * 0.1)),
+                       control: pt(a + d * peak.t + nf * (peak.f * 0.52)))
+        ctx.stroke(p, with: .color(Palette.skinShade.opacity(0.32)), lineWidth: 0.38 * s)
     }
 
     func overlay(_ pts: [V2]) {
@@ -374,13 +390,41 @@ private struct FigureRenderer {
     func definitionSide(_ j: SidePose.Joints, _ nf: V2) {
         let d = j.shoulder - j.hip
         func at(_ t: Double, _ w: Double) -> V2 { j.hip + d * t + nf * w }
-        let c = Palette.skinShade.opacity(0.75)
+        let c = Palette.skinShade.opacity(0.7)
+        let soft = Palette.skinShade.opacity(0.42)
+        // 가슴 아래 경계
         var pec = Path()
         pec.move(to: pt(at(0.62, 5.6)))
         pec.addQuadCurve(to: pt(at(0.72, 0.8)), control: pt(at(0.64, 2.4)))
         ctx.stroke(pec, with: .color(c), lineWidth: 0.55 * s)
-        for t in [0.33, 0.43, 0.53] {
-            line(at(t, 4.1), at(t + 0.01, 2.9), c, 0.4)
+        // 복직근 가로 분할
+        for t in [0.30, 0.39, 0.48, 0.56] {
+            line(at(t, 4.3), at(t + 0.008, 2.6), soft, 0.38)
+        }
+        // 옆구리(복사근) 결
+        var ob = Path()
+        ob.move(to: pt(at(0.22, 4.2)))
+        ob.addQuadCurve(to: pt(at(0.46, 4.9)), control: pt(at(0.34, 5.0)))
+        ctx.stroke(ob, with: .color(soft), lineWidth: 0.4 * s)
+        // 등 쪽 광배 경계
+        var lat = Path()
+        lat.move(to: pt(at(0.72, -5.2)))
+        lat.addQuadCurve(to: pt(at(0.34, -4.0)), control: pt(at(0.52, -5.6)))
+        ctx.stroke(lat, with: .color(soft), lineWidth: 0.45 * s)
+    }
+
+    /// 바닥에 드리우는 그림자 (발·손이 닿는 지점 아래로 흐릿한 타원)
+    func groundShadow() {
+        let pts = frame.pose.points.filter { $0.y < 14 }
+        guard !pts.isEmpty else { return }
+        let minX = pts.map(\.x).min() ?? 0, maxX = pts.map(\.x).max() ?? 0
+        let cx = (minX + maxX) / 2
+        let rx = max(6, (maxX - minX) / 2 + 3)
+        for i in 0..<3 {
+            let k = [1.0, 0.72, 0.45][i]
+            let r = rx * (1 - Double(i) * 0.22)
+            ctx.fill(smooth(ellipsePoints(V2(cx, 3.4), axis: V2(1, 0), r, 1.5 * (1 - Double(i) * 0.2), n: 24)),
+                     with: .color(.black.opacity(0.06 * k)))
         }
     }
 
@@ -421,9 +465,15 @@ private struct FigureRenderer {
             }
         }
         if side {
-            // 눈·귀
+            // 턱 아래 그늘
+            ctx.fill(smooth(ellipsePoints(c - up * (r * 0.72) + front * 0.6, axis: up, r * 0.5, r * 0.22, n: 16)),
+                     with: .color(Palette.skinShade.opacity(0.35)))
+            // 눈썹·눈
+            line(c + front * 2.6 + up * 1.7, c + front * 3.6 + up * 1.5, Palette.hair.opacity(0.75), 0.42)
             ctx.fill(circle(c + front * 3.2 + up * 0.7, 0.55), with: .color(Palette.hair))
-            ctx.fill(circle(c - front * 0.6 - up * 0.2, 1.1), with: .color(Palette.skinShade))
+            // 귀
+            ctx.fill(circle(c - front * 0.6 - up * 0.2, 1.1), with: .color(Palette.skinMid))
+            ctx.stroke(circle(c - front * 0.6 - up * 0.2, 1.1), with: .color(Palette.outline.opacity(0.5)), lineWidth: 0.3 * s)
         }
     }
 
@@ -560,6 +610,7 @@ private struct FigureRenderer {
         for pr in figure.props {
             switch pr {
             case .floor:
+                groundShadow()
                 line(V2(view.minX + 3, 4), V2(view.maxX - 3, 4), Palette.floor, 1.0)
             case .benchFlat:
                 line(V2(20, 27), V2(20, 4), Palette.metal, 1.6)
