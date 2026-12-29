@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "strengthBudgetMinutes": 45,
+  "workSecondsPerSet": 45,
+  "transitionSeconds": 60,
+  "warmupSetSeconds": 45,
+  "timingNoteKo": "시간은 앱이 세트 수와 휴식으로 계산한 추정치입니다.",
+  "prescriptionNoteKo": "헬스장에 못 가는 날의 맨몸 루틴입니다. 체중이라는 가벼운 부하로 하므로 반복 수를 넉넉하게(8–30회) 잡고 세트마다 실패 직전(1회 여유)까지 합니다. 메타분석(Schoenfeld 외 2017, 21개 연구)에서 최대 무게의 60% 이하 가벼운 부하도 모든 세트를 실패 지점까지 하면 근비대 효과가 무거운 부하와 비슷했습니다 — 다만 최대 근력은 무거운 부하가 더 늘었습니다. 슈퍼맨·버드독처럼 반복 기준이 원문에 없는 운동은 ACSM 권장 8–12회를 씁니다(Garber 외 2011). 휴식은 60–90초입니다. 집에 철봉·밴드가 없어 등을 '당기는' 저항 운동을 할 수 없으므로, 당기기 날은 등·어깨 안정화와 코어 운동으로 구성했습니다 — 헬스장 당기기 운동을 완전히 대신하지는 못합니다. 체중이 고정된 맨몸 운동은 횟수를 정해 두지 않고 더 못 할 때까지 합니다. 가벼운 부하에서는 실패에 가까운 노력이 총 세트 수보다 중요했습니다(Lasevicius 외 2022).",
+  "splits": [
+    {
+      "split": "push",
+      "slots": [
+        {
+          "id": "home_push_press",
+          "nameKo": "가슴 밀기",
+          "role": "compound",
+          "priority": 10,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 30,
+            "restSec": 90,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "push_up",
+            "decline_push_up"
+          ]
+        },
+        {
+          "id": "home_push_triceps",
+          "nameKo": "삼두",
+          "role": "compound",
+          "priority": 9,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 30,
+            "restSec": 90,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "chair_dip",
+            "diamond_push_up"
+          ]
+        },
+        {
+          "id": "home_push_core",
+          "nameKo": "코어 버티기",
+          "role": "finisher",
+          "priority": 5,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 15,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "front_plank",
+            "side_plank"
+          ]
+        }
+      ],
+      "cardioRotation": [
+        "home_hict_2rounds"
+      ],
+      "shortCardioRotation": [
+        "home_hict_1round"
+      ]
+    },
+    {
+      "split": "pull",
+      "slots": [
+        {
+          "id": "home_pull_back",
+          "nameKo": "등 펴기",
+          "role": "compound",
+          "priority": 10,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 12,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "supermans"
+          ]
+        },
+        {
+          "id": "home_pull_scapular",
+          "nameKo": "어깨·견갑 안정화",
+          "role": "accessory",
+          "priority": 9,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 2,
+            "repsMax": 4,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "prone_scapular_series"
+          ]
+        },
+        {
+          "id": "home_pull_core",
+          "nameKo": "몸통 안정",
+          "role": "accessory",
+          "priority": 7,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 12,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "bird_dog"
+          ]
+        },
+        {
+          "id": "home_pull_abs",
+          "nameKo": "복근",
+          "role": "finisher",
+          "priority": 5,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 15,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "dead_bug",
+            "reverse_crunch"
+          ]
+        }
+      ],
+      "cardioRotation": [
+        "home_hict_2rounds"
+      ],
+      "shortCardioRotation": [
+        "home_hict_1round"
+      ]
+    },
+    {
+      "split": "legs",
+      "slots": [
+        {
+          "id": "home_legs_squat",
+          "nameKo": "스쿼트",
+          "role": "compound",
+          "priority": 10,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 30,
+            "restSec": 90,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "bodyweight_squat"
+          ]
+        },
+        {
+          "id": "home_legs_single",
+          "nameKo": "한 다리",
+          "role": "compound",
+          "priority": 9,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 20,
+            "restSec": 90,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "reverse_lunge_bw",
+            "bw_bulgarian_split_squat",
+            "bw_step_up"
+          ]
+        },
+        {
+          "id": "home_legs_glute",
+          "nameKo": "엉덩이",
+          "role": "accessory",
+          "priority": 7,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 30,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "glute_bridge"
+          ]
+        },
+        {
+          "id": "home_legs_calf",
+          "nameKo": "종아리",
+          "role": "accessory",
+          "priority": 6,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 30,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "bw_calf_raise"
+          ]
+        },
+        {
+          "id": "home_legs_core",
+          "nameKo": "코어",
+          "role": "finisher",
+          "priority": 5,
+          "prescription": {
+            "sets": 3,
+            "minSets": 2,
+            "repsMin": 8,
+            "repsMax": 15,
+            "restSec": 60,
+            "targetRIR": 1,
+            "warmupSets": 0
+          },
+          "fallbackExerciseId": null,
+          "candidateIds": [
+            "front_plank",
+            "side_plank",
+            "reverse_crunch"
+          ]
+        }
+      ],
+      "cardioRotation": [
+        "home_hict_2rounds"
+      ],
+      "shortCardioRotation": [
+        "home_hict_1round"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training. J Strength Cond Res 2017;31(12):3508–3523",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28834797/",
+      "note": "모든 세트를 실패까지: 가벼운 부하(≤60% 1RM)와 무거운 부하의 근비대 효과 비슷, 1RM 근력은 무거운 부하가 우세"
+    },
+    {
+      "name": "ACSM Position Stand: Quantity and Quality of Exercise (Garber et al., Med Sci Sports Exerc 2011;43:1334–1359)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/",
+      "note": "근육군별 8–12회 (Klika & Jordan 2013에 인용된 ACSM 권장)"
+    },
+    {
+      "name": "Klika B, Jordan C. High-intensity circuit training using body weight: Maximum results with minimal investment. ACSM's Health & Fitness Journal 2013;17(3):8–13",
+      "url": "https://journals.lww.com/acsm-healthfitness/fulltext/2013/05000/high_intensity_circuit_training_using_body_weight_.5.aspx",
+      "note": "맨몸 서킷 12동작, 금기·주의, 발살바 호흡 피하기"
+    },
+    {
+      "name": "Lasevicius T 외. Muscle Failure Promotes Greater Muscle Hypertrophy in Low-Load but Not in High-Load Resistance Training. J Strength Cond Res 2022;36(2):346–351",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31895290/",
+      "note": "가벼운 부하에서는 실패에 가까운 노력이 총 볼륨보다 중요, 무거운 부하에서는 실패의 추가 이득 없음"
+    }
+  ]
+}

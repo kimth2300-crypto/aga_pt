@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "id": "bb_bench_press", "nameKo": "바벨 벤치 프레스", "nameEn": "Barbell Bench Press",
+      "split": "push", "slot": "horizontal_press", "mechanics": "compound",
+      "equipment": ["barbell", "bench_press_station"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근", "en": "Pectoralis major"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "가슴 가운데~바깥쪽이 내려갈 때 늘어나고 밀 때 조여지는 느낌. 어깨 앞쪽만 뻐근하면 견갑골 고정이 풀린 것입니다.",
+      "setupKo": ["벤치에 누워 눈이 바 바로 아래에 오게 합니다.", "머리·어깨·엉덩이는 벤치에, 두 발은 바닥에 단단히 붙입니다.", "견갑골을 모으고 아래로 내려(어깨를 뒤·아래로) 벤치에 고정합니다."],
+      "stepsKo": ["팔을 편 채 바를 거치대에서 들어 어깨 위로 가져옵니다.", "숨을 들이쉬며 팔꿈치를 옆으로 굽혀 바를 가슴까지 천천히 내립니다.", "팔꿈치가 벤치 높이보다 살짝 내려가는 지점에서 멈춥니다(튕기지 않기).", "발로 바닥을 누르며 바를 곧게 밀어 올리고, 가장 힘든 구간을 지나며 숨을 내쉽니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립 (손바닥이 발 쪽)", "thumbKo": "엄지로 바를 반드시 감쌉니다. 엄지를 빼는 그립은 바가 미끄러질 수 있어 위험합니다.", "widthKo": "어깨너비보다 약간 넓게", "wristKo": "손목을 뒤로 꺾지 말고, 바가 손바닥 아래쪽(손목 바로 위)에 오게 해 전완과 일직선을 유지합니다.", "fingersKo": "손가락 전체로 바를 꽉 쥐어 바가 손 안에서 구르지 않게 합니다."},
+      "breathingKo": "내릴 때 들이쉬고, 밀어 올리며 가장 힘든 구간을 지나면서 내쉽니다.",
+      "mistakesKo": ["가슴에서 바를 튕기기", "엉덩이가 벤치에서 뜸", "손목이 뒤로 꺾임", "견갑골이 풀려 어깨가 앞으로 말림"],
+      "safetyKo": ["무거운 무게는 보조자나 안전바가 있을 때만 하세요.", "어깨 통증이 있으면 중단하고 덤벨 프레스로 바꾸세요."],
+      "painTags": ["shoulder", "wrist", "elbow"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Barbell Bench Press", "url": "https://www.youtube.com/watch?v=rT7DgCr-3pg", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Chest Press (Barbell)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Chest Press (바벨)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/", "note": "그립 너비, 발·엉덩이 고정, 팔꿈치가 벤치 아래까지 내리는 범위"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_bench_press", "nameKo": "덤벨 벤치 프레스", "nameEn": "Dumbbell Bench Press",
+      "split": "push", "slot": "horizontal_press", "mechanics": "compound",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근", "en": "Pectoralis major"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "가슴 전체가 깊게 늘어났다가 덤벨을 모으듯 밀 때 가슴 안쪽까지 조여지는 느낌.",
+      "setupKo": ["덤벨을 들고 평평한 벤치에 누워 두 발을 바닥에 단단히 둡니다.", "견갑골을 모아 아래로 내려 벤치에 붙이고, 머리·어깨·엉덩이·발 네 곳의 접촉을 끝까지 유지합니다.", "덤벨을 눈높이 또는 그보다 약간 아래 위치로 팔을 펴서 들어 올립니다."],
+      "stepsKo": ["숨을 들이쉬며 덤벨을 가슴 중간을 향해, 겨드랑이 쪽으로 약간 넓게 천천히 내립니다.", "덤벨이 가슴에 가볍게 닿으면(튕기지 않고) 멈춥니다.", "숨을 내쉬며 시작 위치로 밀어 올립니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립 (손바닥이 발 쪽을 향함)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 어깨너비 정도에서 시작해 내릴 때 겨드랑이 쪽으로 약간 넓게", "wristKo": "손목을 굽히거나 젖히지 않은 중립 자세", "fingersKo": "손잡이 가운데를 쥐어 덤벨이 앞뒤로 기울지 않게 합니다."},
+      "breathingKo": "내릴 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["덤벨을 가슴에서 튕기기", "허리를 과하게 아치로 만들기", "손목이 뒤로 꺾임"],
+      "safetyKo": ["팔꿈치를 몸통 가까이 두면 삼두, 벌리면 가슴에 더 자극이 갑니다(ACE). 어깨가 불편하면 팔꿈치를 조금 모으세요."],
+      "painTags": ["shoulder", "wrist"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Chest Press", "url": "https://www.youtube.com/watch?v=VmB1G1K7v94", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Chest Press (Dumbbell)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Chest Press (덤벨)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/", "note": "닫힌 회내 그립, 중립 손목, 네 곳 접촉, 팔꿈치 위치와 자극 부위"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "smith_bench_press", "nameKo": "스미스 머신 벤치 프레스", "nameEn": "Smith Machine Bench Press",
+      "split": "push", "slot": "horizontal_press", "mechanics": "compound",
+      "equipment": ["smith_machine", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근", "en": "Pectoralis major"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "바벨 벤치 프레스와 같이 가슴 가운데~바깥쪽. 바 궤도가 고정돼 균형 부담이 적어 가슴 수축에 집중하기 쉽습니다.",
+      "setupKo": ["벤치를 스미스 바 아래에 두고, 바가 가슴 중간~아랫부분 위로 내려오도록 벤치 위치를 맞춥니다.", "머리·어깨·엉덩이는 벤치에, 발은 바닥에 붙이고 견갑골을 모아 내립니다.", "안전 스토퍼를 가슴 바로 위 높이에 걸어 둡니다."],
+      "stepsKo": ["바를 돌려 걸쇠를 풀고 팔을 편 위치에서 시작합니다.", "숨을 들이쉬며 바를 가슴까지 천천히 내립니다.", "숨을 내쉬며 곧게 밀어 올립니다.", "세트가 끝나면 바를 돌려 걸쇠에 겁니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비보다 약간 넓게", "wristKo": "바가 손바닥 아래쪽에 오게 해 손목과 전완을 일직선으로", "fingersKo": "바를 꽉 쥐고 걸쇠를 풀 때 손목만 살짝 돌립니다."},
+      "breathingKo": "내릴 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["벤치 위치가 틀려 바가 목이나 배 쪽으로 내려옴", "안전 스토퍼 없이 무겁게 하기", "가슴에서 튕기기"],
+      "safetyKo": ["안전 스토퍼를 반드시 설정하세요."],
+      "painTags": ["shoulder", "wrist"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Smith Machine- Bench Press", "url": "https://www.youtube.com/watch?v=z_r6hDOYtO0", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Chest Press (바벨, 같은 동작 패턴)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/", "note": "스미스 머신은 바 궤도가 고정된 변형"},
+        {"name": "ScottHermanFitness 시연 영상", "url": "https://www.youtube.com/watch?v=z_r6hDOYtO0", "note": null}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "cable_single_arm_chest_press", "nameKo": "케이블 원암 체스트 프레스", "nameEn": "Standing Single-Arm Cable Chest Press",
+      "split": "push", "slot": "horizontal_press", "mechanics": "compound",
+      "equipment": ["cable"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근", "en": "Pectoralis major"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}, {"ko": "복부·코어 (몸통 회전 버티기)", "en": "Core (anti-rotation)"}],
+      "feelItKo": "미는 쪽 가슴과 함께 몸통이 돌아가지 않게 버티는 복부 옆쪽.",
+      "setupKo": ["풀리를 어깨 높이에 두고 손잡이 하나를 답니다.", "기계를 등지고 서서 미는 팔이 풀리 바로 앞에 오게 합니다.", "발은 골반너비, 무릎은 살짝 굽히고 가슴을 세웁니다."],
+      "stepsKo": ["손바닥이 아래를 향하게 손잡이를 쥡니다.", "두 발로 바닥을 누르고 배에 힘을 준 채 팔을 앞으로 곧게 폅니다.", "끝에서 1초 멈춘 뒤 천천히 팔을 되돌립니다.", "한쪽을 다 하면 반대쪽을 합니다."],
+      "grip": {"typeKo": "손잡이 오버핸드 그립 (손바닥 아래)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "한 손 — 손잡이를 어깨 앞 가슴 높이에서 시작", "wristKo": "손목을 곧게 유지해 전완과 일직선", "fingersKo": "손잡이를 손바닥 깊이 쥡니다."},
+      "breathingKo": "밀 때 내쉬고, 되돌릴 때 들이쉽니다.",
+      "mistakesKo": ["몸통이 미는 방향으로 돌아감", "허리를 젖혀 밀기", "어깨가 귀 쪽으로 올라감"],
+      "safetyKo": ["몸통이 흔들리면 무게를 줄이세요."],
+      "painTags": ["shoulder"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Single-Arm Chest Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/338/single-arm-chest-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "single arm standing cable chest press form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Single-Arm Chest Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/338/single-arm-chest-press/", "note": "풀리 어깨 높이, 기계를 등지고 서기, 1초 멈춤"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "db_seated_shoulder_press", "nameKo": "시티드 덤벨 숄더 프레스", "nameEn": "Seated Dumbbell Shoulder Press",
+      "split": "push", "slot": "vertical_press", "mechanics": "compound",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "전면·측면 삼각근", "en": "Anterior & lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}, {"ko": "상부 승모근", "en": "Upper trapezius"}],
+      "feelItKo": "어깨 앞·옆(삼각근)이 밀어 올릴 때 뜨거워지는 느낌. 허리가 아프면 등받이에서 떨어진 것입니다.",
+      "setupKo": ["등받이를 세운 벤치에 앉아 머리·어깨·엉덩이를 등받이에 붙이고 발을 바닥에 둡니다.", "배에 힘을 줘 몸통을 단단히 고정합니다.", "덤벨을 어깨 높이로 올리고, 어깨너비 또는 약간 넓게 둡니다. 견갑골은 뒤·아래로 당겨 유지합니다."],
+      "stepsKo": ["숨을 내쉬며 두 덤벨을 동시에 머리 위로 팔꿈치가 펴질 때까지 밀어 올립니다(허리 아치 금지).", "숨을 들이쉬며 팔꿈치를 굽혀 어깨 높이까지 천천히 내립니다.", "내릴 때 중력에 맡기지 말고 등(광배)으로 끌어내리듯 통제합니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립 (손바닥이 앞)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "어깨너비 또는 약간 넓게", "wristKo": "손목을 꺾지 않은 중립 자세", "fingersKo": "손잡이 가운데를 쥐어 덤벨이 기울지 않게 합니다."},
+      "breathingKo": "밀 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["허리를 과하게 젖혀 가슴으로 밀기", "어깨를 으쓱하며 올리기", "덤벨을 너무 빨리 떨어뜨리기"],
+      "safetyKo": ["팔꿈치를 몸 약간 앞쪽에 두면 어깨가 더 편안합니다(ACE)."],
+      "painTags": ["shoulder", "elbow"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Shoulder Press", "url": "https://www.youtube.com/watch?v=qEwKCR5JCog", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Seated Overhead Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Seated Overhead Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/", "note": "등받이 접촉, 견갑골 하강·후인, 팔꿈치를 약간 앞으로, 광배로 끌어내리기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "single_arm_db_overhead_press", "nameKo": "스탠딩 원암 덤벨 오버헤드 프레스", "nameEn": "Standing Single-Arm Dumbbell Overhead Press",
+      "split": "push", "slot": "vertical_press", "mechanics": "compound",
+      "equipment": ["dumbbell"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "전면·측면 삼각근", "en": "Anterior & lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}, {"ko": "복부·코어", "en": "Core"}],
+      "feelItKo": "미는 쪽 어깨와, 몸이 옆으로 기울지 않게 버티는 반대쪽 옆구리.",
+      "setupKo": ["발을 골반너비로 서되, 미는 쪽 발을 약간 앞에 둡니다.", "덤벨을 어깨 앞 가슴 옆에 들고, 팔꿈치를 갈비뼈 가까이 둡니다."],
+      "stepsKo": ["앞발로 바닥을 누르며 팔을 머리 위로 곧게 밀어 올립니다.", "팔꿈치를 갈비뼈 쪽으로 당겨 내리듯 천천히 되돌립니다.", "한쪽을 다 하면 반대쪽을 합니다."],
+      "grip": {"typeKo": "손잡이를 중립 또는 오버핸드로 쥠", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "한 손 — 덤벨은 어깨 바로 앞에서 시작", "wristKo": "손목을 뒤로 꺾지 않고 전완 위에 덤벨을 올려놓듯 곧게", "fingersKo": "손잡이를 꽉 쥐면 어깨 안정성이 좋아집니다."},
+      "breathingKo": "밀 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["몸통이 옆으로 기울어짐", "허리를 젖혀 밀기"],
+      "safetyKo": ["균형이 흔들리면 무게를 줄이세요."],
+      "painTags": ["shoulder"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Single-Arm Overhead Press (케틀벨 시연 — 덤벨로 동일)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/395/single-arm-overhead-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "standing single arm dumbbell overhead press form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Single-Arm Overhead Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/395/single-arm-overhead-press/", "note": "ACE는 케틀벨로 시연. 앞발 체중 이동, 팔꿈치를 갈비뼈로 당겨 내리기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "arnold_press", "nameKo": "아놀드 프레스", "nameEn": "Arnold Press",
+      "split": "push", "slot": "vertical_press", "mechanics": "compound",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "전면·측면 삼각근", "en": "Anterior & lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "어깨 앞쪽에서 시작해 손바닥을 돌리며 올라갈수록 어깨 옆쪽까지.",
+      "setupKo": ["등받이를 세운 벤치에 앉아 등을 붙입니다.", "덤벨을 턱 앞 높이에 들고 손바닥이 얼굴을 향하게 합니다(팔꿈치는 앞)."],
+      "stepsKo": ["밀어 올리면서 팔꿈치를 옆으로 벌리고 손바닥을 바깥(앞)으로 돌립니다.", "머리 위에서 손바닥이 앞을 향한 채 팔을 폅니다.", "역순으로 손바닥을 다시 얼굴 쪽으로 돌리며 턱 앞까지 천천히 내립니다."],
+      "grip": {"typeKo": "손바닥이 얼굴을 향한 그립에서 시작해 앞을 향하도록 회전", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "시작은 어깨너비보다 좁게(턱 앞), 끝은 어깨너비", "wristKo": "회전하는 동안에도 손목은 곧게", "fingersKo": "손잡이를 쥔 채 손목이 아닌 팔 전체로 돌립니다."},
+      "breathingKo": "밀 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["회전을 너무 빨리 해 반동 사용", "허리를 젖힘"],
+      "safetyKo": ["회전 동작 중 어깨가 찝히는 느낌이 있으면 일반 숄더 프레스로 바꾸세요."],
+      "painTags": ["shoulder"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How to do the Arnold Press | Step by Step", "url": "https://www.youtube.com/watch?v=5EEJ59lAlI8", "provider": "YouTube · Erin Stern", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "Erin Stern 시연 영상 (IFBB 피트니스 프로)", "url": "https://www.youtube.com/watch?v=5EEJ59lAlI8", "note": "동작 시연"},
+        {"name": "ACE Exercise Library — Seated Overhead Press (기본 자세 기준)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/", "note": "등받이 접촉·중립 손목 등 공통 원칙"}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bb_standing_overhead_press", "nameKo": "스탠딩 바벨 오버헤드 프레스", "nameEn": "Standing Barbell Overhead Press",
+      "split": "push", "slot": "vertical_press", "mechanics": "compound",
+      "equipment": ["barbell", "squat_rack"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "전면·측면 삼각근", "en": "Anterior & lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}, {"ko": "상부 승모근", "en": "Upper trapezius"}, {"ko": "복부·코어", "en": "Core"}],
+      "feelItKo": "어깨 전체와 삼두. 서서 하므로 엉덩이·복부로 몸통을 버팁니다.",
+      "setupKo": ["랙에 바를 어깨 높이로 겁니다.", "어깨너비로 바를 쥐고(손바닥 위), 바가 쇄골·어깨 앞에 얹히게 들고 한두 걸음 물러섭니다.", "팔꿈치는 바보다 약간 앞을 향하게 합니다."],
+      "stepsKo": ["등을 곧게 세우고 배·엉덩이에 힘을 준 채 바를 머리 위로 곧게 밉니다.", "바가 얼굴을 지날 때 턱을 살짝 뒤로 빼 길을 만듭니다.", "천천히 어깨 앞으로 되돌립니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비", "wristKo": "바가 손바닥 아래쪽에 오게 해 손목이 뒤로 꺾이지 않게", "fingersKo": "바를 꽉 쥡니다."},
+      "breathingKo": "밀기 전에 숨을 들이쉬어 몸통을 고정하고, 밀어 올리며 내쉽니다.",
+      "mistakesKo": ["허리를 과하게 젖혀 밀기", "무릎 반동 사용"],
+      "safetyKo": ["스쿼트 랙이 있을 때만 배정됩니다(설정 → 보유 장비)."],
+      "painTags": ["shoulder", "lower_back"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Standing Straight-Bar Military / Overhead Press", "url": "https://www.youtube.com/watch?v=2yjwXTZQDDI", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Standing Shoulder Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/71/standing-shoulder-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Standing Shoulder Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/71/standing-shoulder-press/", "note": "랙 어깨 높이, 어깨너비 그립, 팔꿈치 앞"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "incline_db_press", "nameKo": "인클라인 덤벨 프레스", "nameEn": "Incline Dumbbell Press",
+      "split": "push", "slot": "incline_press", "mechanics": "compound",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근 윗부분(쇄골부)", "en": "Pectoralis major (clavicular head)"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "쇄골 바로 아래 윗가슴. 어깨 앞쪽만 느껴지면 각도가 너무 높은 것일 수 있습니다.",
+      "setupKo": ["ACE 기준 벤치 각도 45~60도. 윗가슴 자극을 위해 그 범위의 낮은 쪽부터 시작하세요.", "머리·어깨·엉덩이는 등받이에, 발은 바닥에 두고 견갑골을 모아 내립니다.", "덤벨을 눈 위 또는 약간 높은 위치로 팔을 펴서 듭니다."],
+      "stepsKo": ["숨을 들이쉬며 덤벨을 윗가슴을 향해, 겨드랑이 쪽으로 약간 넓게 천천히 내립니다.", "가슴에 가볍게 닿으면 멈춥니다(튕기지 않기).", "숨을 내쉬며 밀어 올립니다. 팔꿈치는 손목 바로 아래를 유지합니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "어깨너비에서 시작해 내릴 때 약간 넓게", "wristKo": "중립 손목 (굽히거나 젖히지 않음)", "fingersKo": "손잡이 가운데를 단단히 쥡니다."},
+      "breathingKo": "내릴 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["엉덩이가 들리며 허리 아치", "가슴에서 튕기기", "팔꿈치가 손목보다 안쪽/바깥쪽으로 벗어남"],
+      "safetyKo": ["어깨 통증 시 각도를 낮추거나 중단하세요."],
+      "painTags": ["shoulder", "wrist"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Incline Chest Press", "url": "https://www.youtube.com/watch?v=8iPEnn-ltC8", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Incline Chest Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Incline Chest Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/", "note": "벤치 45~60도, 윗가슴으로 내리기, 팔꿈치는 손목 아래"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "smith_incline_press", "nameKo": "스미스 머신 인클라인 프레스", "nameEn": "Smith Machine Incline Bench Press",
+      "split": "push", "slot": "incline_press", "mechanics": "compound",
+      "equipment": ["smith_machine", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근 윗부분(쇄골부)", "en": "Pectoralis major (clavicular head)"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "윗가슴. 바가 쇄골 아래 윗가슴으로 내려와야 합니다.",
+      "setupKo": ["인클라인 벤치를 스미스 바 아래에 두고, 바가 윗가슴(쇄골 아래)으로 내려오게 위치를 맞춥니다.", "안전 스토퍼를 가슴 바로 위 높이에 겁니다.", "등을 붙이고 견갑골을 모아 내립니다."],
+      "stepsKo": ["걸쇠를 풀고 팔을 편 위치에서 시작합니다.", "숨을 들이쉬며 윗가슴까지 천천히 내립니다.", "숨을 내쉬며 밀어 올립니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비보다 약간 넓게", "wristKo": "손목과 전완 일직선", "fingersKo": "바를 꽉 쥡니다."},
+      "breathingKo": "내릴 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["바가 목 쪽으로 내려옴", "엉덩이 들기"],
+      "safetyKo": ["안전 스토퍼를 반드시 설정하세요."],
+      "painTags": ["shoulder", "wrist"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Smith Machine- Incline Bench Press", "url": "https://www.youtube.com/watch?v=b8DqTO6ak0k", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Incline Chest Press (같은 동작 패턴)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/", "note": "스미스 머신은 바 궤도가 고정된 변형"},
+        {"name": "ScottHermanFitness 시연 영상", "url": "https://www.youtube.com/watch?v=b8DqTO6ak0k", "note": null}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "cable_low_to_high_fly", "nameKo": "케이블 로우 투 하이 플라이", "nameEn": "Standing Incline (Low-to-High) Cable Fly",
+      "split": "push", "slot": "incline_press", "mechanics": "isolation",
+      "equipment": ["cable"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근 윗부분(쇄골부)", "en": "Pectoralis major (clavicular head)"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}],
+      "feelItKo": "아래에서 위로 모을 때 윗가슴 안쪽이 조여지는 느낌.",
+      "setupKo": ["양쪽 풀리를 무릎과 골반 사이 높이에 두고 손잡이를 잡습니다.", "한 발을 앞에 둔 걸음 자세로 서서 몸통을 세우고 배에 힘을 줍니다.", "팔꿈치를 살짝 굽힌 상태를 끝까지 유지합니다."],
+      "stepsKo": ["팔을 몸 옆·아래로 천천히 벌려 가슴이 늘어나게 합니다(손이 겨드랑이 선 뒤로 넘어가지 않게).", "숨을 내쉬며 가슴을 조여 팔을 앞·위로 모아 얼굴 높이에서 손을 만나게 합니다.", "천천히 되돌립니다."],
+      "grip": {"typeKo": "손잡이를 손바닥이 위/앞을 향하게 쥠", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "양손 — 풀리 간격", "wristKo": "손목을 전완과 일직선(중립)으로 고정", "fingersKo": "손잡이를 가볍지만 확실하게 쥐고, 팔로 당기지 말고 가슴으로 모읍니다."},
+      "breathingKo": "모을 때 내쉬고, 벌릴 때 들이쉽니다.",
+      "mistakesKo": ["팔꿈치를 굽혔다 폈다 하며 프레스처럼 하기", "허리 젖히기", "너무 무거워 어깨가 앞으로 말림"],
+      "safetyKo": ["어깨 앞쪽이 당기면 벌리는 범위를 줄이세요."],
+      "painTags": ["shoulder"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "HOW TO: Chest \"Low-To-High\" Cable Fly (BIGGER UPPER CHEST)", "url": "https://www.youtube.com/watch?v=eQ_NBB6OBH4", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Standing Incline Cable Flyes", "url": "https://www.acefitness.org/resources/everyone/exercise-library/163/standing-incline-cable-flyes/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Standing Incline Cable Flyes", "url": "https://www.acefitness.org/resources/everyone/exercise-library/163/standing-incline-cable-flyes/", "note": "풀리 무릎~골반 높이, 걸음 자세, 팔꿈치 약간 굽힘, 얼굴 높이에서 모으기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "incline_db_fly", "nameKo": "인클라인 덤벨 플라이", "nameEn": "Incline Dumbbell Fly",
+      "split": "push", "slot": "incline_press", "mechanics": "isolation",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근 윗부분", "en": "Pectoralis major (upper)"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}],
+      "feelItKo": "팔을 벌릴 때 윗가슴이 늘어나고, 큰 원을 그리며 모을 때 가슴 안쪽이 조여짐.",
+      "setupKo": ["인클라인 벤치에 누워 머리·어깨·엉덩이·발을 고정하고 견갑골을 모아 내립니다.", "덤벨을 어깨너비로 가슴 위에 들고, 손바닥이 서로 마주 보게 한 뒤 팔꿈치를 살짝 굽힙니다."],
+      "stepsKo": ["숨을 들이쉬며 넓은 원을 그리듯 덤벨을 어깨·가슴 높이까지 천천히 벌려 내립니다.", "팔꿈치 각도는 끝까지 그대로 유지합니다.", "숨을 내쉬며 같은 원을 그리며 가슴 위로 모읍니다."],
+      "grip": {"typeKo": "닫힌 그립, 손바닥이 서로 마주 봄", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "시작은 어깨너비", "wristKo": "중립 손목 (굽히거나 젖히지 않음)", "fingersKo": "덤벨이 서로 평행하게 유지되도록 쥡니다."},
+      "breathingKo": "벌릴 때 들이쉬고, 모을 때 내쉽니다.",
+      "mistakesKo": ["팔꿈치를 굽혀 프레스처럼 하기", "어깨 높이보다 깊게 내려 어깨에 부담"],
+      "safetyKo": ["무게보다 가동 범위와 통제가 우선입니다."],
+      "painTags": ["shoulder", "elbow"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "HOW TO: Incline Dumbbell Fly || PERFECT FORM", "url": "https://www.youtube.com/watch?v=idAvu2HvqSQ", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Lying Chest Fly (평벤치 — 같은 원칙)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Lying Chest Fly", "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/", "note": "넓은 원, 팔꿈치 약간 굽힘 유지, 어깨·가슴 높이까지, 덤벨 평행"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "db_lateral_raise", "nameKo": "덤벨 레터럴 레이즈", "nameEn": "Dumbbell Lateral Raise",
+      "split": "push", "slot": "lateral_raise", "mechanics": "isolation",
+      "equipment": ["dumbbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "측면 삼각근", "en": "Lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상부 승모근", "en": "Upper trapezius"}],
+      "feelItKo": "어깨 바깥쪽(옆). 목·승모근이 먼저 당기면 어깨가 으쓱 올라간 것입니다.",
+      "setupKo": ["덤벨을 허벅지 옆에 들고 손바닥이 몸을 향하게 섭니다(한 발 앞 또는 골반보다 약간 넓게).", "팔꿈치를 살짝 굽히고, 배에 힘을 주며 견갑골을 뒤·아래로 당겨 고정합니다."],
+      "stepsKo": ["숨을 내쉬며 덤벨을 옆으로 들어 올립니다. 팔꿈치·위팔이 전완·덤벨보다 약간 먼저 올라갑니다.", "60~70도를 지나면 덤벨 앞쪽이 살짝 위를 향하게 팔을 조금 돌립니다(ACE).", "팔이 어깨 높이, 바닥과 거의 평행이 될 때까지 올린 뒤 천천히 내립니다."],
+      "grip": {"typeKo": "닫힌 중립 그립 (손바닥이 몸 쪽)", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 허벅지 옆에서 시작", "wristKo": "손목을 굽히거나 젖히지 않는 중립", "fingersKo": "손잡이를 너무 세게 쥐지 말고 팔꿈치로 들어 올린다는 느낌."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["몸을 흔들어 반동 사용", "어깨 으쓱", "어깨 높이보다 훨씬 높이 들기"],
+      "safetyKo": ["가벼운 무게로 12~15회를 정확히 하는 것이 목표입니다."],
+      "painTags": ["shoulder"], "loadIncrementKg": 1,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Side Lateral Raise", "url": "https://www.youtube.com/watch?v=3VcKaXpzqRo", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Lateral Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Lateral Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/", "note": "중립 그립, 팔꿈치가 먼저, 60~70도 이후 살짝 회전, 어깨 높이까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "seated_db_lateral_raise", "nameKo": "시티드 덤벨 레터럴 레이즈", "nameEn": "Seated Dumbbell Lateral Raise",
+      "split": "push", "slot": "lateral_raise", "mechanics": "isolation",
+      "equipment": ["dumbbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "측면 삼각근", "en": "Lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}],
+      "feelItKo": "어깨 바깥쪽. 앉아서 하면 하체 반동을 쓰기 어려워 어깨에 더 집중됩니다.",
+      "setupKo": ["벤치 끝에 허리를 세우고 앉아 발을 바닥에 둡니다.", "덤벨을 몸 옆에 늘어뜨리고 팔꿈치를 살짝 굽힙니다."],
+      "stepsKo": ["숨을 내쉬며 팔꿈치가 먼저 올라가게 옆으로 들어 올립니다.", "팔이 어깨 높이, 바닥과 평행이 되면 멈춥니다.", "천천히 내립니다."],
+      "grip": {"typeKo": "닫힌 중립 그립", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 몸 옆에서 시작", "wristKo": "중립 손목", "fingersKo": "힘을 빼고 가볍게 쥡니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["상체를 뒤로 젖히며 들기", "어깨 으쓱"],
+      "safetyKo": ["서서 하는 레터럴 레이즈와 같은 원칙입니다."],
+      "painTags": ["shoulder"], "loadIncrementKg": 1,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Lateral Raise (선 자세 원칙)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "seated dumbbell lateral raise form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Lateral Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/", "note": "앉은 자세 변형 — 들어 올리는 원칙은 동일"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "cable_lateral_raise", "nameKo": "케이블 원암 레터럴 레이즈", "nameEn": "Single-Arm Cable Lateral Raise",
+      "split": "push", "slot": "lateral_raise", "mechanics": "isolation",
+      "equipment": ["cable"], "perSide": true, "hold": null,
+      "primaryMuscles": [{"ko": "측면 삼각근", "en": "Lateral deltoid"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}],
+      "feelItKo": "어깨 바깥쪽. 케이블은 동작 아래쪽에서도 장력이 유지됩니다.",
+      "setupKo": ["풀리를 허리 높이에 두고 손잡이를 답니다.", "기계를 옆에 두고 서서, 기계 반대쪽 손으로 손잡이를 잡습니다(케이블이 몸 앞을 지나감)."],
+      "stepsKo": ["가슴을 세우고 발로 바닥을 누른 채 팔을 옆으로 들어 올립니다.", "팔이 바닥과 평행이 되면 1초 멈춥니다.", "천천히 내립니다. 한쪽을 다 하면 반대쪽."],
+      "grip": {"typeKo": "손잡이 중립 그립", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "한 손", "wristKo": "손목을 곧게", "fingersKo": "가볍게 쥐고 팔꿈치로 끌어 올리는 느낌."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["몸을 기계 반대쪽으로 기울여 반동", "어깨 으쓱"],
+      "safetyKo": ["가벼운 무게로 하세요."],
+      "painTags": ["shoulder"], "loadIncrementKg": 1.25,
+      "media": [
+        {"kind": "video", "title": "How To: Standing Cable Lateral Raise", "url": "https://www.youtube.com/watch?v=Z9KwFXXxkKQ", "provider": "YouTube · Live Lean TV Daily Exercises", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Single-Arm Lateral Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/354/single-arm-lateral-raise/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Single-Arm Lateral Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/354/single-arm-lateral-raise/", "note": "풀리 허리 높이, 반대 손, 바닥과 평행까지, 1초 멈춤"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_v_raise", "nameKo": "덤벨 V 레이즈 (스캡션)", "nameEn": "Dumbbell V-Raise (Scaption)",
+      "split": "push", "slot": "lateral_raise", "mechanics": "isolation",
+      "equipment": ["dumbbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "측면·전면 삼각근", "en": "Lateral & anterior deltoid"}],
+      "secondaryMuscles": [{"ko": "승모근", "en": "Trapezius"}],
+      "feelItKo": "어깨 앞~옆 사이. 팔을 몸 정면에서 45도 방향(V자)으로 듭니다.",
+      "setupKo": ["발을 골반너비로 서서 덤벨을 허벅지 앞에 둡니다.", "팔을 편 채 몸 앞 45도 방향을 향하게 합니다."],
+      "stepsKo": ["발로 바닥을 누르고 등을 세운 채 두 팔을 V자(몸 앞 45도)로 어깨 높이까지 들어 올립니다.", "천천히 내립니다."],
+      "grip": {"typeKo": "ACE 시연: 손바닥이 위로 약 45도 기울어진 그립", "thumbKo": "엄지로 손잡이를 감쌉니다.", "widthKo": "덤벨은 허벅지 앞에서 시작", "wristKo": "손목을 곧게", "fingersKo": "가볍게 쥡니다."},
+      "breathingKo": "올릴 때 내쉬고, 내릴 때 들이쉽니다.",
+      "mistakesKo": ["허리를 젖히며 들기", "어깨 높이 이상으로 들기"],
+      "safetyKo": ["가벼운 무게로 하세요."],
+      "painTags": ["shoulder"], "loadIncrementKg": 1,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: V-Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/370/v-raise/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "dumbbell scaption raise form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — V-Raise", "url": "https://www.acefitness.org/resources/everyone/exercise-library/370/v-raise/", "note": "몸 앞 45도, 어깨 높이까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "rope_pushdown", "nameKo": "케이블 로프 푸시다운", "nameEn": "Cable Rope Triceps Pushdown",
+      "split": "push", "slot": "triceps", "mechanics": "isolation",
+      "equipment": ["cable"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "secondaryMuscles": [],
+      "feelItKo": "팔 뒤쪽(삼두). 끝에서 팔을 완전히 펴며 삼두를 짜 줍니다.",
+      "setupKo": ["풀리를 가장 높은 위치에 두고 로프를 답니다.", "발은 골반너비, 무릎 살짝 굽히고 등을 곧게 세웁니다.", "팔꿈치를 옆구리에 붙입니다."],
+      "stepsKo": ["팔꿈치를 고정한 채 손을 바닥 쪽으로 천천히 밀어 팔을 끝까지 폅니다.", "팔꿈치를 굽혀 시작 위치로 돌아옵니다."],
+      "grip": {"typeKo": "로프 양 끝을 중립 그립(손바닥이 마주 봄)으로 쥠", "thumbKo": "엄지로 로프를 감쌉니다.", "widthKo": "로프 양 끝", "wristKo": "손목을 전완과 일직선으로 유지", "fingersKo": "로프 끝 매듭 바로 위를 단단히 쥡니다."},
+      "breathingKo": "밀어 내릴 때 내쉬고, 올라올 때 들이쉽니다.",
+      "mistakesKo": ["팔꿈치가 앞뒤로 움직임", "상체를 숙여 체중으로 누르기"],
+      "safetyKo": ["팔꿈치 통증이 있으면 무게를 줄이세요."],
+      "painTags": ["elbow"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "How To: Rope Push-Down", "url": "https://www.youtube.com/watch?v=vB5OHsJ3EME", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Triceps Pressdown (Rope)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/3/triceps-pressdown/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Triceps Pressdown", "url": "https://www.acefitness.org/resources/everyone/exercise-library/3/triceps-pressdown/", "note": "가장 높은 풀리, 로프, 팔꿈치 옆구리, 완전히 펴기"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bar_pushdown", "nameKo": "케이블 스트레이트 바 푸시다운", "nameEn": "Cable Straight-Bar Triceps Pushdown",
+      "split": "push", "slot": "triceps", "mechanics": "isolation",
+      "equipment": ["cable"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "secondaryMuscles": [],
+      "feelItKo": "팔 뒤쪽(삼두).",
+      "setupKo": ["풀리를 가장 높은 위치에 두고 스트레이트 바를 답니다.", "발은 골반너비, 무릎 살짝 굽히고 등을 곧게 세웁니다.", "팔꿈치를 옆구리에 붙입니다."],
+      "stepsKo": ["팔꿈치를 고정한 채 바를 바닥 쪽으로 천천히 밀어 팔을 끝까지 폅니다.", "팔꿈치를 굽혀 시작 위치로 돌아옵니다."],
+      "grip": {"typeKo": "오버핸드 그립 (손바닥이 아래)", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비 또는 약간 좁게", "wristKo": "손목이 위로 꺾이지 않게 전완과 일직선", "fingersKo": "바를 단단히 쥡니다."},
+      "breathingKo": "밀 때 내쉬고, 올라올 때 들이쉽니다.",
+      "mistakesKo": ["팔꿈치가 벌어지거나 앞으로 나감", "어깨로 누르기"],
+      "safetyKo": ["팔꿈치 통증이 있으면 로프로 바꾸세요."],
+      "painTags": ["elbow", "wrist"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Tricep Pressdown (Straight Bar)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/333/tricep-pressdown/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "Tricep Pushdown with Straight Bar | TWEAK THIS!", "url": "https://www.youtube.com/watch?v=8JBHlaS7Dkk", "provider": "YouTube · Nevels Fitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Tricep Pressdown (스트레이트 바)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/333/tricep-pressdown/", "note": null}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "db_overhead_triceps_extension", "nameKo": "덤벨 오버헤드 트라이셉스 익스텐션", "nameEn": "Dumbbell Overhead Triceps Extension",
+      "split": "push", "slot": "triceps", "mechanics": "isolation",
+      "equipment": ["dumbbell"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "상완삼두근 (특히 긴갈래)", "en": "Triceps brachii (long head)"}],
+      "secondaryMuscles": [],
+      "feelItKo": "팔을 머리 뒤로 내릴 때 삼두가 길게 늘어나는 느낌.",
+      "setupKo": ["한 발을 앞에 둔 자세로 서서(또는 앉아서) 덤벨 하나를 두 손으로 감싸 쥡니다.", "배에 힘을 주고 견갑골을 뒤·아래로 당깁니다."],
+      "stepsKo": ["덤벨을 머리 위로 밀어 팔을 세우고, 팔꿈치는 앞을 향하게 합니다(완전히 잠그지 않기).", "숨을 들이쉬며 위팔은 고정한 채 팔꿈치만 굽혀 덤벨을 머리 뒤로 내립니다.", "팔꿈치가 90도가 되거나 위팔이 뒤로 움직이기 시작하면 멈춥니다.", "숨을 내쉬며 다시 폅니다."],
+      "grip": {"typeKo": "두 손으로 덤벨 손잡이를 감싸 쥐거나, 한쪽 원판 안쪽을 손바닥으로 받침", "thumbKo": "엄지를 서로 걸어 덤벨이 빠지지 않게 합니다.", "widthKo": "두 손을 모아서", "wristKo": "손목을 곧게 유지", "fingersKo": "손가락을 깍지 끼듯 겹쳐 단단히 받칩니다."},
+      "breathingKo": "내릴 때 들이쉬고, 올릴 때 내쉽니다.",
+      "mistakesKo": ["팔꿈치가 옆으로 벌어짐", "허리를 젖힘", "덤벨이 머리에 닿음"],
+      "safetyKo": ["덤벨이 머리에 닿지 않게 통제하세요(ACE)."],
+      "painTags": ["elbow", "shoulder"], "loadIncrementKg": 2,
+      "media": [
+        {"kind": "video", "title": "How To: Dumbbell Seated Overhead Tricep Extension", "url": "https://www.youtube.com/watch?v=YbX7Wd8jQ-Q", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Triceps Extension", "url": "https://www.acefitness.org/resources/everyone/exercise-library/74/triceps-extension/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Triceps Extension", "url": "https://www.acefitness.org/resources/everyone/exercise-library/74/triceps-extension/", "note": "두 손으로 감싸기, 팔꿈치 앞, 90도 또는 위팔이 움직이기 전까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "close_grip_bench_press", "nameKo": "클로즈 그립 벤치 프레스", "nameEn": "Close-Grip Bench Press",
+      "split": "push", "slot": "triceps", "mechanics": "compound",
+      "equipment": ["barbell", "bench_press_station"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "secondaryMuscles": [{"ko": "대흉근", "en": "Pectoralis major"}, {"ko": "전면 삼각근", "en": "Anterior deltoid"}],
+      "feelItKo": "삼두 중심에 가슴 안쪽이 함께.",
+      "setupKo": ["벤치에 누워 손을 어깨 바로 위 선에 맞춰 바를 잡습니다.", "팔꿈치가 발 쪽을 향하게 합니다."],
+      "stepsKo": ["바를 거치대에서 들고, 팔꿈치를 갈비뼈 가까이 붙인 채 가슴으로 천천히 내립니다.", "발로 바닥을 누르고 엉덩이를 벤치에 붙인 채 밀어 올립니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "손이 어깨와 일직선(어깨너비). 너무 좁히면 손목에 부담", "wristKo": "손목을 곧게 세워 바가 전완 위에 오게", "fingersKo": "바를 꽉 쥡니다."},
+      "breathingKo": "내릴 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["손을 지나치게 좁게 잡기", "팔꿈치가 옆으로 벌어짐"],
+      "safetyKo": ["보조자나 안전바를 쓰세요."],
+      "painTags": ["elbow", "wrist", "shoulder"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "video", "title": "HOW TO: Close-Grip Bench Press (TRICEPS BUILDER)", "url": "https://www.youtube.com/watch?v=UYJsFzqdgK4", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Close-Grip Bench Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/311/close-grip-bench-press/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Close-Grip Bench Press", "url": "https://www.acefitness.org/resources/everyone/exercise-library/311/close-grip-bench-press/", "note": "손은 어깨와 일직선, 팔꿈치는 발 쪽·갈비뼈 가까이"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "bb_lying_triceps_extension", "nameKo": "라잉 바벨 트라이셉스 익스텐션 (스컬 크러셔)", "nameEn": "Lying Barbell Triceps Extension",
+      "split": "push", "slot": "triceps", "mechanics": "isolation",
+      "equipment": ["barbell", "bench"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "secondaryMuscles": [],
+      "feelItKo": "바를 이마 쪽으로 내릴 때 삼두가 늘어나고, 펴면서 조여짐.",
+      "setupKo": ["평평한 벤치에 누워 발을 바닥에 둡니다.", "바를 가슴에서 밀어 얼굴 바로 위로 팔을 폅니다(손바닥은 발 쪽)."],
+      "stepsKo": ["숨을 들이쉬며 위팔은 바닥과 수직으로 고정하고 팔꿈치만 굽혀 바를 이마 쪽(또는 약간 머리 뒤)으로 내립니다.", "바가 이마 바로 위에 오거나 위팔이 뒤로 움직이기 시작하면 멈춥니다.", "숨을 내쉬며 팔을 폅니다."],
+      "grip": {"typeKo": "닫힌 오버핸드 그립 (손바닥이 발 쪽)", "thumbKo": "엄지로 바를 감쌉니다.", "widthKo": "어깨너비 또는 약간 좁게", "wristKo": "손목을 중립으로 유지 (굽히거나 젖히지 않음)", "fingersKo": "바를 확실히 쥡니다."},
+      "breathingKo": "내릴 때 들이쉬고, 올릴 때 내쉽니다.",
+      "mistakesKo": ["위팔이 앞뒤로 움직임", "빠르게 떨어뜨리기"],
+      "safetyKo": ["바가 얼굴 위를 지나므로 가벼운 무게로 천천히. 팔꿈치 통증 시 중단하세요."],
+      "painTags": ["elbow", "wrist"], "loadIncrementKg": 2.5,
+      "media": [
+        {"kind": "article", "title": "ACE Exercise Library: Lying Barbell Triceps Extensions", "url": "https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "video", "title": "유튜브에서 시연 영상 찾기", "url": null, "provider": "YouTube 검색", "searchQuery": "lying barbell triceps extension skull crusher form", "verifiedAt": null}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Lying Barbell Triceps Extensions", "url": "https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/", "note": "위팔 수직 고정, 이마 위까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+
+    {
+      "id": "push_up", "nameKo": "푸시업", "nameEn": "Push-Up",
+      "split": "push", "slot": "push_finisher", "mechanics": "compound",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근", "en": "Pectoralis major"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}, {"ko": "복부·코어", "en": "Core"}],
+      "feelItKo": "가슴과 삼두. 허리가 아프면 몸통이 처진 것입니다.",
+      "setupKo": ["손을 어깨너비로 바닥에 두고, 손가락은 앞 또는 약간 안쪽을 향하게 합니다.", "어깨가 손 바로 위에 오게 하고, 발을 모아 몸을 일자로 폅니다.", "복부·엉덩이·허벅지에 힘을 줘 몸통을 단단히 하고 머리를 척추와 일직선으로."],
+      "stepsKo": ["몸통을 일자로 유지한 채 가슴(또는 턱)이 바닥에 닿을 때까지 천천히 내려갑니다. 팔꿈치는 옆으로 약간 벌어져도 됩니다(ACE).", "허리가 처지거나 엉덩이가 들리지 않게 합니다.", "바닥을 밀어 시작 자세로 돌아옵니다."],
+      "grip": {"typeKo": "손바닥 전체를 바닥에 붙임", "thumbKo": "엄지는 편하게 벌려 손 전체로 체중을 분산합니다.", "widthKo": "어깨너비", "wristKo": "손목 바로 위에 어깨가 오게 해 손목이 과하게 꺾이지 않게", "fingersKo": "손가락을 벌려 바닥을 움켜쥐듯 누릅니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["허리 처짐", "엉덩이 들림", "머리만 숙이기"],
+      "safetyKo": ["손목이 아프면 푸시업 바나 덤벨 손잡이를 쥐고 하세요."],
+      "painTags": ["wrist", "shoulder"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "How to do a Push-Up | Proper Form & Technique | NASM", "url": "https://www.youtube.com/watch?v=WDIpL0pjun0", "provider": "YouTube · National Academy of Sports Medicine (NASM)", "searchQuery": null, "verifiedAt": "2026-09-13"},
+        {"kind": "article", "title": "ACE Exercise Library: Push-Up", "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/", "provider": "ACE", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "ACE Exercise Library — Push-Up", "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/", "note": "손 어깨너비, 몸통 일자, 가슴이 닿을 때까지"}],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "decline_push_up", "nameKo": "디클라인 푸시업", "nameEn": "Decline Push-Up",
+      "split": "push", "slot": "push_finisher", "mechanics": "compound",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "대흉근 윗부분", "en": "Pectoralis major (upper)"}],
+      "secondaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}, {"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "feelItKo": "발을 높이면 체중이 상체로 더 실려 윗가슴·어깨 앞쪽에 더 자극이 갑니다.",
+      "setupKo": ["발끝을 벤치(없으면 계단 등)에 올리고 손은 어깨너비로 바닥에 둡니다.", "머리부터 발까지 일자를 만듭니다."],
+      "stepsKo": ["몸통을 일자로 유지하며 가슴이 바닥에 가까워질 때까지 내려갑니다.", "바닥을 밀어 올라옵니다."],
+      "grip": {"typeKo": "손바닥 전체를 바닥에", "thumbKo": "엄지는 편하게 벌립니다.", "widthKo": "어깨너비", "wristKo": "어깨가 손목 위에 오게", "fingersKo": "손가락을 벌려 바닥을 누릅니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["엉덩이가 꺾여 들림", "머리부터 떨어뜨리기"],
+      "safetyKo": ["일반 푸시업보다 어렵습니다. 자세가 무너지면 발 높이를 낮추세요."],
+      "painTags": ["wrist", "shoulder"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "How To: Decline Push-Up", "url": "https://www.youtube.com/watch?v=SKPab2YC8BE", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Push-Up (기본 자세)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/", "note": "발 높이를 올린 변형"},
+        {"name": "ScottHermanFitness 시연 영상", "url": "https://www.youtube.com/watch?v=SKPab2YC8BE", "note": null}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "diamond_push_up", "nameKo": "다이아몬드 푸시업", "nameEn": "Diamond Push-Up",
+      "split": "push", "slot": "push_finisher", "mechanics": "compound",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}],
+      "secondaryMuscles": [{"ko": "대흉근 안쪽", "en": "Pectoralis major (inner)"}],
+      "feelItKo": "삼두와 가슴 안쪽.",
+      "setupKo": ["양손 엄지와 검지를 붙여 가슴 아래 바닥에 다이아몬드(마름모) 모양을 만듭니다.", "발을 뒤로 뻗어 몸을 일자로 만듭니다."],
+      "stepsKo": ["팔꿈치를 몸 옆으로 붙이듯 굽혀 가슴이 손등 가까이 올 때까지 내려갑니다.", "바닥을 밀어 올라옵니다."],
+      "grip": {"typeKo": "양손을 모아 마름모 모양", "thumbKo": "양쪽 엄지 끝을 서로 붙입니다.", "widthKo": "손을 가슴 중앙 아래에 모음", "wristKo": "손목 부담이 크면 손을 조금 벌리세요.", "fingersKo": "양쪽 검지 끝을 서로 붙입니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["팔꿈치가 옆으로 크게 벌어짐", "허리 처짐"],
+      "safetyKo": ["손목·팔꿈치가 아프면 일반 푸시업으로 바꾸세요."],
+      "painTags": ["wrist", "elbow"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "How To: Diamond Push-Up", "url": "https://www.youtube.com/watch?v=J0DnG1_S92I", "provider": "YouTube · ScottHermanFitness", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [
+        {"name": "ACE Exercise Library — Push-Up (기본 자세)", "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/", "note": "손 위치를 모은 변형"},
+        {"name": "ScottHermanFitness 시연 영상", "url": "https://www.youtube.com/watch?v=J0DnG1_S92I", "note": null}
+      ],
+      "verifiedAt": "2026-09-13"
+    },
+    {
+      "id": "pike_push_up", "nameKo": "파이크 푸시업", "nameEn": "Pike Push-Up",
+      "split": "push", "slot": "push_finisher", "mechanics": "compound",
+      "equipment": ["bodyweight"], "perSide": false, "hold": null,
+      "primaryMuscles": [{"ko": "전면 삼각근", "en": "Anterior deltoid"}],
+      "secondaryMuscles": [{"ko": "상완삼두근", "en": "Triceps brachii"}, {"ko": "상부 승모근", "en": "Upper trapezius"}],
+      "feelItKo": "어깨. 엉덩이를 높이 들어 몸이 ∧ 모양이 되므로 수직으로 미는 동작이 됩니다.",
+      "setupKo": ["푸시업 자세에서 발을 손 쪽으로 걸어와 엉덩이를 높이 들어 몸을 ∧ 모양으로 만듭니다.", "손은 어깨너비보다 약간 넓게 둡니다."],
+      "stepsKo": ["팔꿈치를 굽혀 정수리가 두 손 사이 약간 앞 바닥 쪽으로 향하게 내려갑니다.", "바닥을 밀어 올라옵니다."],
+      "grip": {"typeKo": "손바닥 전체를 바닥에", "thumbKo": "엄지는 편하게 벌립니다.", "widthKo": "어깨너비보다 약간 넓게", "wristKo": "손목이 과하게 꺾이면 손 위치를 조정", "fingersKo": "손가락을 벌려 앞을 향하게 합니다."},
+      "breathingKo": "내려갈 때 들이쉬고, 밀 때 내쉽니다.",
+      "mistakesKo": ["팔꿈치가 옆으로 크게 벌어짐", "머리를 바닥에 부딪침"],
+      "safetyKo": ["목·어깨 통증이 있으면 하지 마세요. 천천히 내려가세요."],
+      "painTags": ["shoulder", "wrist", "neck"], "loadIncrementKg": null,
+      "media": [
+        {"kind": "video", "title": "Pike Push Up Tutorial (Full Beginner Guide)", "url": "https://www.youtube.com/watch?v=3r3tvRF1tVA", "provider": "YouTube · Vitaly Pavlenko", "searchQuery": null, "verifiedAt": "2026-09-13"}
+      ],
+      "sources": [{"name": "Vitaly Pavlenko 시연 영상", "url": "https://www.youtube.com/watch?v=3r3tvRF1tVA", "note": "맨몸 운동 시연"}],
+      "verifiedAt": "2026-09-13"
+    }
+  ]
+}

@@ -1,0 +1,1888 @@
+{
+ "schemaVersion": 1,
+ "source": "USDA FoodData Central — Foundation Foods, 2025-12-18 release (CC0, public domain)",
+ "sourceUrl": "https://fdc.nal.usda.gov/download-datasets",
+ "noteKo": "100g당 값. 대부분 날것(생) 기준 무게이며, 에너지는 Energy(1008) 값이 없으면 Atwater Specific(2048)→General(2047) 순, 식이섬유는 Fiber total dietary(1079)가 없으면 AOAC 2011.25(2033) 값을 사용. 원자료의 차감법 탄수화물 음수값은 0으로 표시.",
+ "foods": [
+  {
+   "id": "usda_2346396",
+   "nameKo": "귀리 (압착 오트밀, 생)",
+   "nameOriginal": "Oats, whole grain, rolled, old fashioned",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "2346396",
+   "per100g": {
+    "kcal": 378.9,
+    "proteinG": 13.5,
+    "fatG": 5.89,
+    "carbsG": 68.66,
+    "fiberG": 10.42,
+    "sugarsG": null,
+    "sodiumMg": 0.67,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346397",
+   "nameKo": "귀리 (스틸컷, 생)",
+   "nameOriginal": "Oats, whole grain, steel cut",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "2346397",
+   "per100g": {
+    "kcal": 379.2,
+    "proteinG": 12.51,
+    "fatG": 5.8,
+    "carbsG": 69.75,
+    "fiberG": 11.95,
+    "sugarsG": null,
+    "sodiumMg": 0.31,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2512381",
+   "nameKo": "백미 (장립종, 생쌀)",
+   "nameOriginal": "Rice, white, long grain, unenriched, raw",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "2512381",
+   "per100g": {
+    "kcal": 369.6,
+    "proteinG": 7.04,
+    "fatG": 1.03,
+    "carbsG": 80.31,
+    "fiberG": 0.15,
+    "sugarsG": null,
+    "sodiumMg": 0.46,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2512380",
+   "nameKo": "현미 (장립종, 생쌀)",
+   "nameOriginal": "Rice, brown, long grain, unenriched, raw",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "2512380",
+   "per100g": {
+    "kcal": 368.4,
+    "proteinG": 7.25,
+    "fatG": 3.31,
+    "carbsG": 76.69,
+    "fiberG": 3.02,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2710825",
+   "nameKo": "흑미 (생쌀)",
+   "nameOriginal": "Rice, black, unenriched, raw",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "2710825",
+   "per100g": {
+    "kcal": 360.5,
+    "proteinG": 7.57,
+    "fatG": 3.44,
+    "carbsG": 77.19,
+    "fiberG": 4.18,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_325871",
+   "nameKo": "식빵 (흰 빵)",
+   "nameOriginal": "Bread, white, commercially prepared",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "325871",
+   "per100g": {
+    "kcal": 270.0,
+    "proteinG": 9.43,
+    "fatG": 3.59,
+    "carbsG": 49.2,
+    "fiberG": 2.3,
+    "sugarsG": 5.34,
+    "sodiumMg": 477.0,
+    "saturatedFatG": 0.82
+   },
+   "servingGrams": 27.3,
+   "servingLabelKo": "USDA 기준 1.0 1050"
+  },
+  {
+   "id": "usda_335240",
+   "nameKo": "통밀 식빵",
+   "nameOriginal": "Bread, whole-wheat, commercially prepared",
+   "category": "곡류",
+   "source": "usda",
+   "sourceCode": "335240",
+   "per100g": {
+    "kcal": 254.0,
+    "proteinG": 12.3,
+    "fatG": 3.55,
+    "carbsG": 43.1,
+    "fiberG": 6.0,
+    "sugarsG": 4.41,
+    "sodiumMg": 450.0,
+    "saturatedFatG": 0.73
+   },
+   "servingGrams": 32.1,
+   "servingLabelKo": "USDA 기준 1.0 1050"
+  },
+  {
+   "id": "usda_748967",
+   "nameKo": "달걀 (전란, 생, 대란)",
+   "nameOriginal": "Eggs, Grade A, Large, egg whole",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "748967",
+   "per100g": {
+    "kcal": 148.0,
+    "proteinG": 12.4,
+    "fatG": 9.96,
+    "carbsG": 0.96,
+    "fiberG": 0.0,
+    "sugarsG": 0.2,
+    "sodiumMg": 129.0,
+    "saturatedFatG": 3.2
+   },
+   "servingGrams": 50.3,
+   "servingLabelKo": "USDA 기준 1.0 whole without shell"
+  },
+  {
+   "id": "usda_747997",
+   "nameKo": "달걀 흰자 (생)",
+   "nameOriginal": "Eggs, Grade A, Large, egg white",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "747997",
+   "per100g": {
+    "kcal": 55.0,
+    "proteinG": 10.7,
+    "fatG": 0.0,
+    "carbsG": 2.36,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": null,
+    "saturatedFatG": null
+   },
+   "servingGrams": 34.0,
+   "servingLabelKo": "USDA 기준 1.0 white"
+  },
+  {
+   "id": "usda_748236",
+   "nameKo": "달걀 노른자 (생)",
+   "nameOriginal": "Eggs, Grade A, Large, egg yolk",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "748236",
+   "per100g": {
+    "kcal": 334.0,
+    "proteinG": 16.2,
+    "fatG": 28.8,
+    "carbsG": 1.02,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": null,
+    "saturatedFatG": null
+   },
+   "servingGrams": 17.0,
+   "servingLabelKo": "USDA 기준 1.0 yolk"
+  },
+  {
+   "id": "usda_322228",
+   "nameKo": "우유 (저지방 1%)",
+   "nameOriginal": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "322228",
+   "per100g": {
+    "kcal": 43.0,
+    "proteinG": 3.38,
+    "fatG": 0.95,
+    "carbsG": 5.19,
+    "fiberG": null,
+    "sugarsG": 4.96,
+    "sodiumMg": 39.0,
+    "saturatedFatG": 0.57
+   },
+   "servingGrams": 233.0,
+   "servingLabelKo": "USDA 기준 1.0 1000"
+  },
+  {
+   "id": "usda_321359",
+   "nameKo": "우유 (저지방 2%)",
+   "nameOriginal": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "321359",
+   "per100g": {
+    "kcal": 50.0,
+    "proteinG": 3.35,
+    "fatG": 1.9,
+    "carbsG": 4.91,
+    "fiberG": null,
+    "sugarsG": 4.89,
+    "sodiumMg": 39.0,
+    "saturatedFatG": 1.11
+   },
+   "servingGrams": 227.0,
+   "servingLabelKo": "USDA 기준 1.0 1000"
+  },
+  {
+   "id": "usda_322559",
+   "nameKo": "우유 (무지방)",
+   "nameOriginal": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "322559",
+   "per100g": {
+    "kcal": 34.0,
+    "proteinG": 3.43,
+    "fatG": 0.08,
+    "carbsG": 4.89,
+    "fiberG": null,
+    "sugarsG": 5.05,
+    "sodiumMg": 41.0,
+    "saturatedFatG": 0.05
+   },
+   "servingGrams": 229.0,
+   "servingLabelKo": "USDA 기준 1.0 1000"
+  },
+  {
+   "id": "usda_322892",
+   "nameKo": "우유 (일반 3.25%)",
+   "nameOriginal": "Milk, whole, 3.25% milkfat, with added vitamin D",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "322892",
+   "per100g": {
+    "kcal": 60.0,
+    "proteinG": 3.28,
+    "fatG": 3.2,
+    "carbsG": 4.67,
+    "fiberG": null,
+    "sugarsG": 4.81,
+    "sodiumMg": 38.0,
+    "saturatedFatG": 1.86
+   },
+   "servingGrams": 229.0,
+   "servingLabelKo": "USDA 기준 1.0 1000"
+  },
+  {
+   "id": "usda_330137",
+   "nameKo": "그릭 요거트 (무지방, 플레인)",
+   "nameOriginal": "Yogurt, Greek, plain, nonfat",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "330137",
+   "per100g": {
+    "kcal": 61.0,
+    "proteinG": 10.3,
+    "fatG": 0.37,
+    "carbsG": 3.64,
+    "fiberG": null,
+    "sugarsG": 3.27,
+    "sodiumMg": 36.0,
+    "saturatedFatG": 0.11
+   },
+   "servingGrams": 156.0,
+   "servingLabelKo": "USDA 기준 1.0 1023"
+  },
+  {
+   "id": "usda_2259794",
+   "nameKo": "그릭 요거트 (전지, 플레인)",
+   "nameOriginal": "Yogurt, Greek, plain, whole milk",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "2259794",
+   "per100g": {
+    "kcal": 94.5,
+    "proteinG": 8.78,
+    "fatG": 4.39,
+    "carbsG": 4.75,
+    "fiberG": null,
+    "sugarsG": 3.25,
+    "sodiumMg": 33.76,
+    "saturatedFatG": 2.39
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2647437",
+   "nameKo": "플레인 요거트 (무지방)",
+   "nameOriginal": "Yogurt, plain, nonfat",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "2647437",
+   "per100g": {
+    "kcal": 50.1,
+    "proteinG": 4.23,
+    "fatG": 0.09,
+    "carbsG": 8.08,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 51.48,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2259793",
+   "nameKo": "플레인 요거트 (전지)",
+   "nameOriginal": "Yogurt, plain, whole milk",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "2259793",
+   "per100g": {
+    "kcal": 77.3,
+    "proteinG": 3.82,
+    "fatG": 4.48,
+    "carbsG": 5.57,
+    "fiberG": null,
+    "sugarsG": 4.09,
+    "sodiumMg": 41.78,
+    "saturatedFatG": 2.32
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_328841",
+   "nameKo": "코티지 치즈 (저지방 2%)",
+   "nameOriginal": "Cheese, cottage, lowfat, 2% milkfat",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "328841",
+   "per100g": {
+    "kcal": 84.0,
+    "proteinG": 11.0,
+    "fatG": 2.3,
+    "carbsG": 4.31,
+    "fiberG": null,
+    "sugarsG": 4.1,
+    "sodiumMg": 321.0,
+    "saturatedFatG": 1.26
+   },
+   "servingGrams": 220.0,
+   "servingLabelKo": "USDA 기준 1.0 1000"
+  },
+  {
+   "id": "usda_329370",
+   "nameKo": "모차렐라 치즈 (저수분, 부분 탈지)",
+   "nameOriginal": "Cheese, mozzarella, low moisture, part-skim",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "329370",
+   "per100g": {
+    "kcal": 298.0,
+    "proteinG": 23.7,
+    "fatG": 20.4,
+    "carbsG": 4.44,
+    "fiberG": null,
+    "sugarsG": 1.81,
+    "sodiumMg": 699.0,
+    "saturatedFatG": 11.7
+   },
+   "servingGrams": 86.2,
+   "servingLabelKo": "USDA 기준 1.0 1000"
+  },
+  {
+   "id": "usda_328637",
+   "nameKo": "체다 치즈",
+   "nameOriginal": "Cheese, cheddar",
+   "category": "달걀·유제품",
+   "source": "usda",
+   "sourceCode": "328637",
+   "per100g": {
+    "kcal": 408.0,
+    "proteinG": 23.3,
+    "fatG": 34.0,
+    "carbsG": 2.44,
+    "fiberG": null,
+    "sugarsG": 0.33,
+    "sodiumMg": 654.0,
+    "saturatedFatG": 19.2
+   },
+   "servingGrams": 17.0,
+   "servingLabelKo": "USDA 기준 1.0 1050"
+  },
+  {
+   "id": "usda_2684441",
+   "nameKo": "연어 (대서양 양식, 생)",
+   "nameOriginal": "Fish, salmon, Atlantic, farm raised, raw",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2684441",
+   "per100g": {
+    "kcal": 203.1,
+    "proteinG": 20.32,
+    "fatG": 13.11,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 49.49,
+    "saturatedFatG": 2.28
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2684440",
+   "nameKo": "연어 (자연산 홍연어, 생)",
+   "nameOriginal": "Fish, salmon, sockeye, wild caught, raw",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2684440",
+   "per100g": {
+    "kcal": 136.2,
+    "proteinG": 22.3,
+    "fatG": 4.94,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 53.3,
+    "saturatedFatG": 0.72
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_334194",
+   "nameKo": "참치 통조림 (라이트, 물, 건더기)",
+   "nameOriginal": "Fish, tuna, light, canned in water, drained solids",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "334194",
+   "per100g": {
+    "kcal": 90.0,
+    "proteinG": 19.0,
+    "fatG": 0.94,
+    "carbsG": 0.08,
+    "fiberG": null,
+    "sugarsG": 0.0,
+    "sodiumMg": 219.0,
+    "saturatedFatG": 0.22
+   },
+   "servingGrams": 107.0,
+   "servingLabelKo": "USDA 기준 1.0 drained solids"
+  },
+  {
+   "id": "usda_2747673",
+   "nameKo": "참치 (황다랑어, 냉동)",
+   "nameOriginal": "Tuna, ahi or yellowfin, frozen, wild caught",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2747673",
+   "per100g": {
+    "kcal": 101.9,
+    "proteinG": 24.7,
+    "fatG": 0.39,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 94.37,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2684443",
+   "nameKo": "새우 (양식, 생)",
+   "nameOriginal": "Crustaceans, shrimp, farm raised, raw",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2684443",
+   "per100g": {
+    "kcal": 75.7,
+    "proteinG": 15.57,
+    "fatG": 0.8,
+    "carbsG": 0.48,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 474.9,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2684444",
+   "nameKo": "대구 (대서양, 생)",
+   "nameOriginal": "Fish, cod, Atlantic, wild caught, raw",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2684444",
+   "per100g": {
+    "kcal": 70.5,
+    "proteinG": 16.07,
+    "fatG": 0.67,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 298.8,
+    "saturatedFatG": 0.04
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_333476",
+   "nameKo": "명태 (생)",
+   "nameOriginal": "Fish, pollock, raw",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "333476",
+   "per100g": {
+    "kcal": 56.0,
+    "proteinG": 12.3,
+    "fatG": 0.41,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 333.0,
+    "saturatedFatG": 0.13
+   },
+   "servingGrams": 177.0,
+   "servingLabelKo": "USDA 기준 1.0 1027"
+  },
+  {
+   "id": "usda_2747671",
+   "nameKo": "오징어 (몸통, 냉동)",
+   "nameOriginal": "Squid (calamari), frozen, tubes only",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2747671",
+   "per100g": {
+    "kcal": 43.9,
+    "proteinG": 8.81,
+    "fatG": 0.55,
+    "carbsG": 0.93,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 271.9,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2684442",
+   "nameKo": "틸라피아 (생)",
+   "nameOriginal": "Fish, tilapia, farm raised, raw",
+   "category": "생선·해산물",
+   "source": "usda",
+   "sourceCode": "2684442",
+   "per100g": {
+    "kcal": 100.0,
+    "proteinG": 19.0,
+    "fatG": 2.48,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 93.66,
+    "saturatedFatG": 0.65
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2646170",
+   "nameKo": "닭가슴살 (껍질 없음, 생)",
+   "nameOriginal": "Chicken, breast, boneless, skinless, raw",
+   "category": "닭·오리",
+   "source": "usda",
+   "sourceCode": "2646170",
+   "per100g": {
+    "kcal": 112.2,
+    "proteinG": 22.52,
+    "fatG": 1.93,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 65.75,
+    "saturatedFatG": 0.35
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_331960",
+   "nameKo": "닭가슴살 (껍질 없음, 익힘-찜)",
+   "nameOriginal": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",
+   "category": "닭·오리",
+   "source": "usda",
+   "sourceCode": "331960",
+   "per100g": {
+    "kcal": 166.0,
+    "proteinG": 32.1,
+    "fatG": 3.24,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 47.0,
+    "saturatedFatG": 1.01
+   },
+   "servingGrams": 174.0,
+   "servingLabelKo": "USDA 기준 1.0 1043"
+  },
+  {
+   "id": "usda_2646171",
+   "nameKo": "닭다리살 (껍질 없음, 생)",
+   "nameOriginal": "Chicken, thigh, boneless, skinless, raw",
+   "category": "닭·오리",
+   "source": "usda",
+   "sourceCode": "2646171",
+   "per100g": {
+    "kcal": 149.3,
+    "proteinG": 18.61,
+    "fatG": 7.92,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 62.33,
+    "saturatedFatG": 1.66
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2727566",
+   "nameKo": "닭 북채 (껍질 포함, 생)",
+   "nameOriginal": "Chicken, drumstick, meat and skin, raw",
+   "category": "닭·오리",
+   "source": "usda",
+   "sourceCode": "2727566",
+   "per100g": {
+    "kcal": 130.1,
+    "proteinG": 18.36,
+    "fatG": 5.94,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 90.98,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2514747",
+   "nameKo": "칠면조 다짐육 (살코기 93%, 생)",
+   "nameOriginal": "Turkey, ground, 93% lean/ 7% fat, raw",
+   "category": "닭·오리",
+   "source": "usda",
+   "sourceCode": "2514747",
+   "per100g": {
+    "kcal": 157.6,
+    "proteinG": 17.34,
+    "fatG": 9.59,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 80.18,
+    "saturatedFatG": 2.26
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2514743",
+   "nameKo": "소고기 다짐육 (살코기 90%, 생)",
+   "nameOriginal": "Beef, ground, 90% lean meat / 10% fat, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "2514743",
+   "per100g": {
+    "kcal": 190.1,
+    "proteinG": 18.16,
+    "fatG": 12.85,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 61.64,
+    "saturatedFatG": 5.05
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2514744",
+   "nameKo": "소고기 다짐육 (살코기 80%, 생)",
+   "nameOriginal": "Beef, ground, 80% lean meat / 20% fat, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "2514744",
+   "per100g": {
+    "kcal": 247.8,
+    "proteinG": 17.53,
+    "fatG": 19.44,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 54.94,
+    "saturatedFatG": 6.84
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2727574",
+   "nameKo": "소고기 윗등심 스테이크 (탑 설로인, 생)",
+   "nameOriginal": "Beef, top sirloin steak, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "2727574",
+   "per100g": {
+    "kcal": 146.2,
+    "proteinG": 21.98,
+    "fatG": 5.71,
+    "carbsG": 0.22,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 42.85,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2727573",
+   "nameKo": "소고기 안심 스테이크 (생)",
+   "nameOriginal": "Beef, tenderloin steak, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "2727573",
+   "per100g": {
+    "kcal": 149.0,
+    "proteinG": 21.09,
+    "fatG": 6.46,
+    "carbsG": 0.18,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 44.85,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2646172",
+   "nameKo": "소고기 립아이 스테이크 (생)",
+   "nameOriginal": "Beef, ribeye, steak, boneless, choice, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "2646172",
+   "per100g": {
+    "kcal": 259.6,
+    "proteinG": 18.74,
+    "fatG": 20.04,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 42.54,
+    "saturatedFatG": 7.97
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_334963",
+   "nameKo": "소고기 우둔 (탑 라운드, 살코기, 생)",
+   "nameOriginal": "Beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "334963",
+   "per100g": {
+    "kcal": 123.0,
+    "proteinG": 23.7,
+    "fatG": 2.41,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 55.0,
+    "saturatedFatG": 0.92
+   },
+   "servingGrams": 788.0,
+   "servingLabelKo": "USDA 기준 1.0 raw"
+  },
+  {
+   "id": "usda_2646175",
+   "nameKo": "소고기 치마살 (플랭크, 생)",
+   "nameOriginal": "Beef, flank, steak, boneless, choice, raw",
+   "category": "소고기",
+   "source": "usda",
+   "sourceCode": "2646175",
+   "per100g": {
+    "kcal": 169.6,
+    "proteinG": 20.13,
+    "fatG": 9.4,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 51.3,
+    "saturatedFatG": 3.55
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2646169",
+   "nameKo": "돼지 안심 (생)",
+   "nameOriginal": "Pork, loin, tenderloin, boneless, raw",
+   "category": "돼지고기",
+   "source": "usda",
+   "sourceCode": "2646169",
+   "per100g": {
+    "kcal": 125.0,
+    "proteinG": 21.58,
+    "fatG": 3.9,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 41.39,
+    "saturatedFatG": 0.87
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2646168",
+   "nameKo": "돼지 등심 (생)",
+   "nameOriginal": "Pork, loin, boneless, raw",
+   "category": "돼지고기",
+   "source": "usda",
+   "sourceCode": "2646168",
+   "per100g": {
+    "kcal": 173.7,
+    "proteinG": 21.12,
+    "fatG": 9.47,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 40.2,
+    "saturatedFatG": 3.29
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2727575",
+   "nameKo": "돼지 등심 촙 (생)",
+   "nameOriginal": "Pork, chop, center cut, raw",
+   "category": "돼지고기",
+   "source": "usda",
+   "sourceCode": "2727575",
+   "per100g": {
+    "kcal": 144.6,
+    "proteinG": 22.81,
+    "fatG": 5.47,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 39.3,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2727576",
+   "nameKo": "삼겹살 (껍질 포함, 생)",
+   "nameOriginal": "Pork, belly, with skin, raw",
+   "category": "돼지고기",
+   "source": "usda",
+   "sourceCode": "2727576",
+   "per100g": {
+    "kcal": 385.4,
+    "proteinG": 15.2,
+    "fatG": 35.83,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 49.7,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2514745",
+   "nameKo": "돼지고기 다짐육 (생)",
+   "nameOriginal": "Pork, ground, raw",
+   "category": "돼지고기",
+   "source": "usda",
+   "sourceCode": "2514745",
+   "per100g": {
+    "kcal": 233.4,
+    "proteinG": 17.81,
+    "fatG": 17.49,
+    "carbsG": 0.0,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 53.63,
+    "saturatedFatG": 6.28
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_1750337",
+   "nameKo": "두유 (무가당)",
+   "nameOriginal": "Soy milk, unsweetened, plain, shelf stable",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "1750337",
+   "per100g": {
+    "kcal": 38.5,
+    "proteinG": 3.55,
+    "fatG": 2.12,
+    "carbsG": 1.29,
+    "fiberG": 0.0,
+    "sugarsG": 0.56,
+    "sodiumMg": 34.28,
+    "saturatedFatG": 0.31
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2257044",
+   "nameKo": "두유 (가당)",
+   "nameOriginal": "Soy milk, sweetened, plain, refrigerated",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2257044",
+   "per100g": {
+    "kcal": 40.7,
+    "proteinG": 2.78,
+    "fatG": 1.96,
+    "carbsG": 3.0,
+    "fiberG": 0.0,
+    "sugarsG": null,
+    "sodiumMg": 39.44,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2644288",
+   "nameKo": "병아리콩 (통조림, 헹군 건더기)",
+   "nameOriginal": "Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2644288",
+   "per100g": {
+    "kcal": 133.0,
+    "proteinG": 7.02,
+    "fatG": 3.1,
+    "carbsG": 20.32,
+    "fiberG": 5.92,
+    "sugarsG": null,
+    "sodiumMg": 201.7,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2644283",
+   "nameKo": "렌틸콩 (건조)",
+   "nameOriginal": "Lentils, dry",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2644283",
+   "per100g": {
+    "kcal": 350.9,
+    "proteinG": 23.57,
+    "fatG": 1.93,
+    "carbsG": 62.17,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2644285",
+   "nameKo": "검은콩 (통조림, 헹군 건더기)",
+   "nameOriginal": "Beans, black, canned, sodium added, drained and rinsed",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2644285",
+   "per100g": {
+    "kcal": 115.3,
+    "proteinG": 6.91,
+    "fatG": 1.27,
+    "carbsG": 19.81,
+    "fiberG": 6.69,
+    "sugarsG": null,
+    "sodiumMg": 217.9,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2262072",
+   "nameKo": "땅콩버터 (크리미)",
+   "nameOriginal": "Peanut butter, creamy",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2262072",
+   "per100g": {
+    "kcal": 589.4,
+    "proteinG": 23.99,
+    "fatG": 49.43,
+    "carbsG": 22.7,
+    "fiberG": 6.32,
+    "sugarsG": null,
+    "sodiumMg": 220.7,
+    "saturatedFatG": 8.41
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2515376",
+   "nameKo": "땅콩 (생)",
+   "nameOriginal": "Peanuts, raw",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2515376",
+   "per100g": {
+    "kcal": 550.6,
+    "proteinG": 23.2,
+    "fatG": 43.28,
+    "carbsG": 26.5,
+    "fiberG": 8.01,
+    "sugarsG": null,
+    "sodiumMg": 1.49,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346393",
+   "nameKo": "아몬드 (생)",
+   "nameOriginal": "Nuts, almonds, whole, raw",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2346393",
+   "per100g": {
+    "kcal": 583.6,
+    "proteinG": 21.45,
+    "fatG": 51.09,
+    "carbsG": 20.03,
+    "fiberG": 10.78,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": 3.79
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_323294",
+   "nameKo": "아몬드 (볶음, 소금 첨가)",
+   "nameOriginal": "Nuts, almonds, dry roasted, with salt added",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "323294",
+   "per100g": {
+    "kcal": 620.0,
+    "proteinG": 20.4,
+    "fatG": 57.8,
+    "carbsG": 16.2,
+    "fiberG": 11.0,
+    "sugarsG": 4.17,
+    "sodiumMg": 256.0,
+    "saturatedFatG": 4.56
+   },
+   "servingGrams": 135.0,
+   "servingLabelKo": "USDA 기준 1.0 whole"
+  },
+  {
+   "id": "usda_2346394",
+   "nameKo": "호두 (생)",
+   "nameOriginal": "Nuts, walnuts, English, halves, raw",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2346394",
+   "per100g": {
+    "kcal": 678.7,
+    "proteinG": 14.56,
+    "fatG": 69.74,
+    "carbsG": 10.91,
+    "fiberG": 5.21,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": 6.05
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2515374",
+   "nameKo": "캐슈넛 (생)",
+   "nameOriginal": "Nuts, cashew nuts, raw",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2515374",
+   "per100g": {
+    "kcal": 533.5,
+    "proteinG": 17.44,
+    "fatG": 38.86,
+    "carbsG": 36.29,
+    "fiberG": 4.1,
+    "sugarsG": null,
+    "sodiumMg": 4.76,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2515379",
+   "nameKo": "피스타치오 (생)",
+   "nameOriginal": "Nuts, pistachio nuts, raw",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2515379",
+   "per100g": {
+    "kcal": 560.7,
+    "proteinG": 20.51,
+    "fatG": 45.02,
+    "carbsG": 27.69,
+    "fiberG": 6.97,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2262075",
+   "nameKo": "아마씨 (분쇄)",
+   "nameOriginal": "Flaxseed, ground",
+   "category": "콩·견과",
+   "source": "usda",
+   "sourceCode": "2262075",
+   "per100g": {
+    "kcal": 514.4,
+    "proteinG": 18.04,
+    "fatG": 37.28,
+    "carbsG": 34.36,
+    "fiberG": 23.13,
+    "sugarsG": null,
+    "sodiumMg": 36.74,
+    "saturatedFatG": 3.28
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_790991",
+   "nameKo": "바나나 (잘 익은 것)",
+   "nameOriginal": "Bananas, ripe and slightly ripe, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "790991",
+   "per100g": {
+    "kcal": 97.0,
+    "proteinG": 0.74,
+    "fatG": 0.29,
+    "carbsG": 23.0,
+    "fiberG": 1.7,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": 115.0,
+   "servingLabelKo": "USDA 기준 1.0 Peeled"
+  },
+  {
+   "id": "usda_1105897",
+   "nameKo": "사과 (후지, 껍질째)",
+   "nameOriginal": "Apples, fuji, with skin, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "1105897",
+   "per100g": {
+    "kcal": 65.0,
+    "proteinG": 0.15,
+    "fatG": 0.16,
+    "carbsG": 15.7,
+    "fiberG": 2.1,
+    "sugarsG": 12.6,
+    "sodiumMg": 1.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2263889",
+   "nameKo": "블루베리",
+   "nameOriginal": "Blueberries, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2263889",
+   "per100g": {
+    "kcal": 57.4,
+    "proteinG": 0.7,
+    "fatG": 0.31,
+    "carbsG": 14.57,
+    "fiberG": null,
+    "sugarsG": 9.36,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_327699",
+   "nameKo": "딸기",
+   "nameOriginal": "Strawberries, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "327699",
+   "per100g": {
+    "kcal": 31.0,
+    "proteinG": 0.64,
+    "fatG": 0.22,
+    "carbsG": 7.63,
+    "fiberG": 1.8,
+    "sugarsG": 5.34,
+    "sodiumMg": 10.0,
+    "saturatedFatG": 0.0
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2710831",
+   "nameKo": "키위 (그린, 껍질 벗김)",
+   "nameOriginal": "Kiwifruit (kiwi), green, peeled, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2710831",
+   "per100g": {
+    "kcal": 58.5,
+    "proteinG": 1.01,
+    "fatG": 0.64,
+    "carbsG": 13.82,
+    "fiberG": 2.13,
+    "sugarsG": 8.56,
+    "sodiumMg": 2.27,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_746771",
+   "nameKo": "오렌지 (네이블)",
+   "nameOriginal": "Oranges, raw, navels",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "746771",
+   "per100g": {
+    "kcal": 47.0,
+    "proteinG": 0.91,
+    "fatG": 0.15,
+    "carbsG": 11.8,
+    "fiberG": 2.0,
+    "sugarsG": 8.57,
+    "sodiumMg": 9.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": 165.0,
+   "servingLabelKo": "USDA 기준 1.0 sections no membranes"
+  },
+  {
+   "id": "usda_2710832",
+   "nameKo": "귤 (만다린, 껍질 벗김)",
+   "nameOriginal": "Mandarin, seedless, peeled, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2710832",
+   "per100g": {
+    "kcal": 55.6,
+    "proteinG": 1.04,
+    "fatG": 0.46,
+    "carbsG": 13.42,
+    "fiberG": 1.33,
+    "sugarsG": 9.12,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2710824",
+   "nameKo": "아보카도 (하스, 껍질 벗김)",
+   "nameOriginal": "Avocado, Hass, peeled, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2710824",
+   "per100g": {
+    "kcal": 206.0,
+    "proteinG": 1.81,
+    "fatG": 20.31,
+    "carbsG": 8.32,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2263890",
+   "nameKo": "적포도 (씨 없는)",
+   "nameOriginal": "Grapes, red, seedless, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2263890",
+   "per100g": {
+    "kcal": 77.2,
+    "proteinG": 0.91,
+    "fatG": 0.16,
+    "carbsG": 20.2,
+    "fiberG": null,
+    "sugarsG": 17.34,
+    "sodiumMg": 7.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346398",
+   "nameKo": "파인애플",
+   "nameOriginal": "Pineapple, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2346398",
+   "per100g": {
+    "kcal": 54.0,
+    "proteinG": 0.46,
+    "fatG": 0.21,
+    "carbsG": 14.09,
+    "fiberG": 0.93,
+    "sugarsG": 11.42,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2710834",
+   "nameKo": "망고 (아타울포, 껍질 벗김)",
+   "nameOriginal": "Mango, Ataulfo, peeled, raw",
+   "category": "과일",
+   "source": "usda",
+   "sourceCode": "2710834",
+   "per100g": {
+    "kcal": 70.6,
+    "proteinG": 0.69,
+    "fatG": 0.68,
+    "carbsG": 17.4,
+    "fiberG": 1.29,
+    "sugarsG": 11.1,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_321900",
+   "nameKo": "브로콜리 (생)",
+   "nameOriginal": "Broccoli, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "321900",
+   "per100g": {
+    "kcal": 32.0,
+    "proteinG": 2.57,
+    "fatG": 0.34,
+    "carbsG": 6.29,
+    "fiberG": 2.4,
+    "sugarsG": 1.4,
+    "sodiumMg": 36.0,
+    "saturatedFatG": 0.04
+   },
+   "servingGrams": 76.0,
+   "servingLabelKo": "USDA 기준 1.0 chopped"
+  },
+  {
+   "id": "usda_2346404",
+   "nameKo": "고구마 (주황 속살, 껍질 벗김, 생)",
+   "nameOriginal": "Sweet potatoes, orange flesh, without skin, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2346404",
+   "per100g": {
+    "kcal": 77.4,
+    "proteinG": 1.58,
+    "fatG": 0.38,
+    "carbsG": 17.33,
+    "fiberG": 4.44,
+    "sugarsG": 6.06,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346403",
+   "nameKo": "감자 (골드, 껍질 벗김, 생)",
+   "nameOriginal": "Potatoes, gold, without skin, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2346403",
+   "per100g": {
+    "kcal": 71.6,
+    "proteinG": 1.81,
+    "fatG": 0.26,
+    "carbsG": 15.96,
+    "fiberG": 13.83,
+    "sugarsG": 0.65,
+    "sodiumMg": 2.24,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_1750353",
+   "nameKo": "시금치 (생)",
+   "nameOriginal": "Spinach, mature",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "1750353",
+   "per100g": {
+    "kcal": 21.6,
+    "proteinG": 2.91,
+    "fatG": 0.6,
+    "carbsG": 2.64,
+    "fiberG": 1.59,
+    "sugarsG": null,
+    "sodiumMg": 106.6,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346389",
+   "nameKo": "로메인 상추 (생)",
+   "nameOriginal": "Lettuce, romaine, green, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2346389",
+   "per100g": {
+    "kcal": 17.5,
+    "proteinG": 0.98,
+    "fatG": 0.07,
+    "carbsG": 4.06,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 23.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346406",
+   "nameKo": "오이 (껍질째, 생)",
+   "nameOriginal": "Cucumber, with peel, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2346406",
+   "per100g": {
+    "kcal": 13.9,
+    "proteinG": 0.62,
+    "fatG": 0.18,
+    "carbsG": 2.95,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 1.51,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_1750354",
+   "nameKo": "토마토 (로마)",
+   "nameOriginal": "Tomato, roma",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "1750354",
+   "per100g": {
+    "kcal": 19.0,
+    "proteinG": 0.7,
+    "fatG": 0.42,
+    "carbsG": 3.84,
+    "fiberG": 0.97,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_321360",
+   "nameKo": "방울토마토 (그레이프)",
+   "nameOriginal": "Tomatoes, grape, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "321360",
+   "per100g": {
+    "kcal": 27.0,
+    "proteinG": 0.83,
+    "fatG": 0.63,
+    "carbsG": 5.51,
+    "fiberG": 2.1,
+    "sugarsG": null,
+    "sodiumMg": 6.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": 49.7,
+   "servingLabelKo": "USDA 기준 5.0 1082"
+  },
+  {
+   "id": "usda_2258586",
+   "nameKo": "당근 (생)",
+   "nameOriginal": "Carrots, mature, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2258586",
+   "per100g": {
+    "kcal": 45.0,
+    "proteinG": 0.94,
+    "fatG": 0.35,
+    "carbsG": 10.27,
+    "fiberG": 3.1,
+    "sugarsG": null,
+    "sodiumMg": 86.65,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2346407",
+   "nameKo": "양배추 (생)",
+   "nameOriginal": "Cabbage, green, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2346407",
+   "per100g": {
+    "kcal": 27.9,
+    "proteinG": 0.96,
+    "fatG": 0.23,
+    "carbsG": 6.38,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 16.1,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2685572",
+   "nameKo": "청경채 (생)",
+   "nameOriginal": "Cabbage, bok choy, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2685572",
+   "per100g": {
+    "kcal": 17.0,
+    "proteinG": 1.02,
+    "fatG": 0.23,
+    "carbsG": 3.51,
+    "fiberG": 1.26,
+    "sugarsG": null,
+    "sodiumMg": 14.27,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2685568",
+   "nameKo": "애호박 (주키니, 생)",
+   "nameOriginal": "Squash, summer, green, zucchini, includes skin, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2685568",
+   "per100g": {
+    "kcal": 16.0,
+    "proteinG": 0.98,
+    "fatG": 0.2,
+    "carbsG": 3.27,
+    "fiberG": 0.75,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_790646",
+   "nameKo": "양파 (노란 양파, 생)",
+   "nameOriginal": "Onions, yellow, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "790646",
+   "per100g": {
+    "kcal": 38.0,
+    "proteinG": 0.83,
+    "fatG": 0.05,
+    "carbsG": 8.61,
+    "fiberG": 1.9,
+    "sugarsG": 5.82,
+    "sodiumMg": 1.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": 143.0,
+   "servingLabelKo": "USDA 기준 1.0 Edible"
+  },
+  {
+   "id": "usda_1104647",
+   "nameKo": "마늘 (생)",
+   "nameOriginal": "Garlic, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "1104647",
+   "per100g": {
+    "kcal": 143.0,
+    "proteinG": 6.62,
+    "fatG": 0.38,
+    "carbsG": 28.2,
+    "fiberG": 2.7,
+    "sugarsG": null,
+    "sodiumMg": null,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2258590",
+   "nameKo": "파프리카 (빨강, 생)",
+   "nameOriginal": "Peppers, bell, red, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2258590",
+   "per100g": {
+    "kcal": 27.0,
+    "proteinG": 0.9,
+    "fatG": 0.13,
+    "carbsG": 6.65,
+    "fiberG": 1.16,
+    "sugarsG": null,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_1750346",
+   "nameKo": "표고버섯 (생)",
+   "nameOriginal": "Mushrooms, shiitake",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "1750346",
+   "per100g": {
+    "kcal": 36.4,
+    "proteinG": 2.41,
+    "fatG": 0.2,
+    "carbsG": 8.17,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 0.94,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_1750347",
+   "nameKo": "양송이버섯 (생)",
+   "nameOriginal": "Mushrooms, white button",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "1750347",
+   "per100g": {
+    "kcal": 24.9,
+    "proteinG": 2.89,
+    "fatG": 0.37,
+    "carbsG": 4.08,
+    "fiberG": null,
+    "sugarsG": null,
+    "sodiumMg": 6.44,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2003600",
+   "nameKo": "팽이버섯",
+   "nameOriginal": "Mushroom, enoki",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2003600",
+   "per100g": {
+    "kcal": 36.7,
+    "proteinG": 2.42,
+    "fatG": 0.24,
+    "carbsG": 8.14,
+    "fiberG": 2.94,
+    "sugarsG": null,
+    "sodiumMg": 0.42,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2003599",
+   "nameKo": "새송이버섯",
+   "nameOriginal": "Mushroom, king oyster",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2003599",
+   "per100g": {
+    "kcal": 38.5,
+    "proteinG": 2.41,
+    "fatG": 0.31,
+    "carbsG": 8.5,
+    "fiberG": 3.01,
+    "sugarsG": null,
+    "sodiumMg": 0.77,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2685577",
+   "nameKo": "가지 (생)",
+   "nameOriginal": "Eggplant, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2685577",
+   "per100g": {
+    "kcal": 22.4,
+    "proteinG": 0.85,
+    "fatG": 0.12,
+    "carbsG": 5.4,
+    "fiberG": 2.45,
+    "sugarsG": 2.35,
+    "sodiumMg": 0.44,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2685573",
+   "nameKo": "콜리플라워 (생)",
+   "nameOriginal": "Cauliflower, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2685573",
+   "per100g": {
+    "kcal": 22.9,
+    "proteinG": 1.64,
+    "fatG": 0.24,
+    "carbsG": 4.72,
+    "fiberG": 1.95,
+    "sugarsG": null,
+    "sodiumMg": 20.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2710823",
+   "nameKo": "아스파라거스 (생)",
+   "nameOriginal": "Asparagus, green, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2710823",
+   "per100g": {
+    "kcal": 23.5,
+    "proteinG": 1.44,
+    "fatG": 0.22,
+    "carbsG": 5.1,
+    "fiberG": 1.88,
+    "sugarsG": null,
+    "sodiumMg": 2.46,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  },
+  {
+   "id": "usda_2710826",
+   "nameKo": "옥수수 (생 알갱이)",
+   "nameOriginal": "Corn, sweet, yellow and white kernels,  fresh, raw",
+   "category": "채소",
+   "source": "usda",
+   "sourceCode": "2710826",
+   "per100g": {
+    "kcal": 72.9,
+    "proteinG": 2.79,
+    "fatG": 1.63,
+    "carbsG": 14.69,
+    "fiberG": 2.43,
+    "sugarsG": 7.37,
+    "sodiumMg": 0.0,
+    "saturatedFatG": null
+   },
+   "servingGrams": null,
+   "servingLabelKo": null
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "schemaVersion": 1,
+ "protocols": [
+  {
+   "id": "bike_hiit_60s",
+   "nameKo": "실내 자전거 60초 인터벌 (HIIT)",
+   "equipment": "bike",
+   "isHighIntensity": true,
+   "steps": [
+    {
+     "labelKo": "워밍업",
+     "seconds": 180,
+     "repeats": 1,
+     "intensityKo": "가볍게 (0–10 기준 3–4)"
+    },
+    {
+     "labelKo": "고강도",
+     "seconds": 60,
+     "repeats": 5,
+     "intensityKo": "매우 힘들게 (0–10 기준 8–9)"
+    },
+    {
+     "labelKo": "회복",
+     "seconds": 75,
+     "repeats": 5,
+     "intensityKo": "아주 가볍게 페달링"
+    }
+   ],
+   "howToKo": [
+    "3분 동안 가볍게 페달을 밟아 몸을 데웁니다.",
+    "저항을 올려 60초 동안 강하게 밟습니다 → 75초 동안 저항을 내려 천천히 밟습니다. 이것을 5번 반복합니다.",
+    "마지막 회복 구간이 쿨다운입니다. 바로 내리지 말고 숨이 가라앉을 때까지 천천히 밟으세요."
+   ],
+   "intensityGuideKo": "원 연구는 최대 파워의 약 100%로 60초를 탔습니다. 파워를 잴 수 없으면 '60초를 겨우 유지할 수 있는' 강도(힘든 정도 0–10 중 8–9)로 맞추세요. 5번째까지 같은 강도를 유지할 수 있어야 합니다.",
+   "cautionKo": [
+    "고강도 운동이 처음이거나 심장·혈압 질환이 있으면 의사와 먼저 상담하세요.",
+    "어지럽거나 가슴 통증이 있으면 즉시 멈추세요."
+   ],
+   "adaptationNoteKo": "원 연구(Little et al., 2010)는 60초 고강도 × 8–12회, 사이 75초 회복입니다. 15분 안에 맞추려고 5회로 줄였습니다. 시간이 있는 날 8회까지 늘리면 원 연구 범위가 됩니다.",
+   "sources": [
+    {
+     "name": "Little JP et al. A practical model of low-volume high-intensity interval training induces mitochondrial biogenesis in human skeletal muscle. J Physiol 2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20100740/",
+     "note": "60초 × 8–12회, 최대 파워 약 100%, 75초 회복"
+    },
+    {
+     "name": "Viana RB et al. Is interval training the magic bullet for fat loss? Br J Sports Med 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30765340/",
+     "note": "인터벌 운동이 중강도 지속 운동보다 총 체지방량(kg)을 28.5% 더 줄임"
+    }
+   ],
+   "verifiedAt": "2026-09-13"
+  },
+  {
+   "id": "bike_sit_3x20",
+   "nameKo": "실내 자전거 20초 전력 질주 3회 (SIT)",
+   "equipment": "bike",
+   "isHighIntensity": true,
+   "steps": [
+    {
+     "labelKo": "워밍업",
+     "seconds": 120,
+     "repeats": 1,
+     "intensityKo": "가볍게"
+    },
+    {
+     "labelKo": "전력 질주",
+     "seconds": 20,
+     "repeats": 3,
+     "intensityKo": "최대로 (all-out)"
+    },
+    {
+     "labelKo": "회복 (질주 사이)",
+     "seconds": 120,
+     "repeats": 2,
+     "intensityKo": "아주 가볍게 페달링"
+    },
+    {
+     "labelKo": "쿨다운",
+     "seconds": 180,
+     "repeats": 1,
+     "intensityKo": "가볍게"
+    },
+    {
+     "labelKo": "추가 가벼운 페달링",
+     "seconds": 300,
+     "repeats": 1,
+     "intensityKo": "편하게 (0–10 기준 3–4)"
+    }
+   ],
+   "howToKo": [
+    "2분 동안 가볍게 밟습니다.",
+    "저항을 높이고 20초 동안 낼 수 있는 최대 힘으로 밟습니다 → 2분 동안 가볍게 밟습니다. 전력 질주는 모두 3번입니다.",
+    "3번째 질주 뒤 3분 동안 가볍게 밟으며 식힙니다.",
+    "15분을 채우도록 편한 강도로 5분 더 밟습니다."
+   ],
+   "intensityGuideKo": "20초 동안 '더는 못 한다' 수준의 최대 노력입니다. 원 연구에서는 약 500W였습니다. 처음 몇 번은 90% 정도 노력으로 몸이 적응하게 하세요.",
+   "cautionKo": [
+    "전력 질주는 강도가 매우 높습니다. 고혈압·심장 질환이 있거나 운동을 오래 쉬었다면 의사와 먼저 상담하세요.",
+    "하체 운동 직후라 다리가 지쳐 있습니다. 페달에서 발이 미끄러지지 않도록 스트랩을 조이세요."
+   ],
+   "adaptationNoteKo": "원 연구(Gillen et al., 2016)는 워밍업 2분 + 20초 전력 질주 3회(사이 2분 가볍게) + 쿨다운 3분 = 총 10분, 주 3회입니다. 1시간 루틴에 맞춰 편한 페달링 5분을 더했습니다(앱 구성). 하체 날에는 달리기보다 자전거를 씁니다 — 근력 운동과 달리기를 함께 하면 근비대·근력 향상이 줄었지만 자전거는 그렇지 않았습니다(Wilson et al., 2012).",
+   "sources": [
+    {
+     "name": "Gillen JB et al. Twelve Weeks of Sprint Interval Training Improves Indices of Cardiometabolic Health Similar to Traditional Endurance Training despite a Five-Fold Lower Exercise Volume and Time Commitment. PLoS One 2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27115137/",
+     "note": "20초 전력 질주 × 3, 사이 2분 50W, 총 10분, 주 3회"
+    },
+    {
+     "name": "Wilson JM et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. J Strength Cond Res 2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/",
+     "note": "달리기(자전거 아님)와 병행 시 근비대·근력 감소"
+    }
+   ],
+   "verifiedAt": "2026-09-13"
+  },
+  {
+   "id": "treadmill_hiit",
+   "nameKo": "러닝머신 1분 인터벌",
+   "equipment": "treadmill",
+   "isHighIntensity": true,
+   "steps": [
+    {
+     "labelKo": "워밍업 걷기",
+     "seconds": 180,
+     "repeats": 1,
+     "intensityKo": "가볍게 (0–10 기준 3–4)"
+    },
+    {
+     "labelKo": "빠르게 달리기",
+     "seconds": 60,
+     "repeats": 6,
+     "intensityKo": "힘들게 (0–10 기준 8)"
+    },
+    {
+     "labelKo": "걷기 회복",
+     "seconds": 60,
+     "repeats": 6,
+     "intensityKo": "편하게 걷기"
+    }
+   ],
+   "howToKo": [
+    "3분 동안 빠르게 걸으며 몸을 데웁니다.",
+    "60초 빠르게 달리기 → 60초 걷기를 6번 반복합니다.",
+    "마지막 걷기 구간에서 호흡을 가라앉힙니다."
+   ],
+   "intensityGuideKo": "달리는 60초 동안 짧은 단어 몇 개만 말할 수 있을 정도(힘든 정도 0–10 중 8)입니다. 6번째까지 같은 속도를 유지할 수 있는 속도로 시작하세요.",
+   "cautionKo": [
+    "속도를 바꿀 때는 손잡이를 가볍게 잡고 균형을 유지하세요. 달리는 동안에는 손잡이에 체중을 싣지 않습니다.",
+    "비상 정지 클립을 옷에 꽂으세요.",
+    "무릎·발목 통증이 있으면 실내 자전거 인터벌로 바꾸세요."
+   ],
+   "adaptationNoteKo": "특정 연구의 원형 프로토콜이 아닙니다. 인터벌 운동(짧은 고강도 + 회복 반복)이 중강도 지속 운동보다 총 체지방량을 더 줄였다는 메타분석(Viana et al., 2019)을 근거로 15분에 맞춘 앱 구성입니다. 달리기는 근력 운동과 간섭이 있을 수 있어(Wilson et al., 2012) 하체 날에는 배정하지 않습니다.",
+   "sources": [
+    {
+     "name": "Viana RB et al. Is interval training the magic bullet for fat loss? Br J Sports Med 2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30765340/",
+     "note": "인터벌 운동이 총 체지방량(kg)을 28.5% 더 줄임"
+    },
+    {
+     "name": "Wilson JM et al. Concurrent training meta-analysis. J Strength Cond Res 2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/",
+     "note": "달리기 병행 시 간섭"
+    }
+   ],
+   "verifiedAt": "2026-09-13"
+  },
+  {
+   "id": "incline_walk",
+   "nameKo": "러닝머신 경사 걷기 (중강도 지속)",
+   "equipment": "treadmill",
+   "isHighIntensity": false,
+   "steps": [
+    {
+     "labelKo": "경사 걷기",
+     "seconds": 900,
+     "repeats": 1,
+     "intensityKo": "중간 강도 (0–10 기준 5–6)"
+    }
+   ],
+   "howToKo": [
+    "평지에서 1–2분 걸은 뒤 경사를 올립니다.",
+    "숨이 약간 차고 땀이 나지만 대화는 가능한 강도가 되도록 경사와 속도를 조절합니다.",
+    "15분 동안 같은 강도를 유지합니다."
+   ],
+   "intensityGuideKo": "중간 강도(힘든 정도 0–10 중 5–6)입니다. 경사와 속도는 사람마다 다르니 숫자보다 느낌으로 맞추세요. 경사 5% 정도에서 시작해 조절하는 것은 앱의 출발점 제안입니다.",
+   "cautionKo": [
+    "손잡이에 체중을 싣지 마세요. 운동 강도가 낮아집니다.",
+    "종아리·아킬레스건이 당기면 경사를 낮추세요."
+   ],
+   "adaptationNoteKo": "고강도 인터벌은 주 3–4회로 제한하고, 나머지 날은 회복을 위해 중강도 지속 유산소를 배정한 앱 구성입니다.",
+   "sources": [
+    {
+     "name": "ACSM Position Stand: Quantity and Quality of Exercise (Garber et al., 2011)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/",
+     "note": "중강도 유산소 주 150분 이상 권장"
+    },
+    {
+     "name": "ACSM Position Stand: Physical Activity for Weight Loss (Donnelly et al., 2009)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19127177/",
+     "note": "주 250분 초과 신체활동이 의미 있는 감량과 연관"
+    }
+   ],
+   "verifiedAt": "2026-09-13"
+  },
+  {
+   "id": "home_hict_2rounds",
+   "nameKo": "맨몸 서킷 인터벌 (HICT) 2바퀴",
+   "equipment": "bodyweight",
+   "isHighIntensity": true,
+   "steps": [
+    {
+     "labelKo": "동작",
+     "seconds": 30,
+     "repeats": 24,
+     "intensityKo": "높은 강도 — 자세가 유지되는 한 빠르게"
+    },
+    {
+     "labelKo": "다음 동작으로 전환",
+     "seconds": 10,
+     "repeats": 24,
+     "intensityKo": "숨 고르며 자세 준비"
+    }
+   ],
+   "howToKo": [
+    "12가지 동작을 순서대로 각 30초씩 하고, 다음 동작으로 넘어가는 10초 동안 자세를 준비합니다. 한 바퀴를 마치면 처음부터 한 번 더 — 총 2바퀴.",
+    "순서: ① 점핑잭 ② 벽에 기대 앉기(월싯) ③ 푸시업 ④ 복부 크런치 ⑤ 의자 스텝업 ⑥ 스쿼트 ⑦ 의자 트라이셉스 딥 ⑧ 플랭크 ⑨ 하이니(제자리 달리기) ⑩ 런지 ⑪ 푸시업 후 몸통 회전 ⑫ 사이드 플랭크",
+    "원 논문은 상체·하체·코어가 번갈아 나오게 짜서, 방금 쓴 근육이 쉬는 동안 다음 동작을 제대로 하도록 했습니다. 순서를 바꾸지 마세요.",
+    "푸시업·스쿼트·런지·플랭크·사이드 플랭크·의자 딥스·의자 스텝업 자세는 앱의 각 운동 설명을 따르세요."
+   ],
+   "intensityGuideKo": "원 논문은 짧은 시간 큰 불편감을 견딜 수 있는 사람에게 높은 강도로 하도록 권하고, 올바른 자세와 기술을 전제로 합니다. 30초 동안 자세가 무너지지 않는 가장 빠른 속도로 하세요.",
+   "cautionKo": [
+    "원 논문: 과체중·운동 공백·부상 이력·고령이거나 동반 질환이 있으면 주의하고, 시작 전 의사 확인을 권합니다.",
+    "원 논문: 고혈압·심장질환이 있으면 버티기 동작(월싯·플랭크·사이드 플랭크)은 권하지 않으며 움직이는 동작으로 바꿉니다.",
+    "숨을 참고 힘주지(발살바) 마세요 (원 논문).",
+    "어지럽거나 가슴 통증이 있으면 즉시 멈추세요."
+   ],
+   "adaptationNoteKo": "원 논문 서킷은 한 바퀴 약 7분이고 시간에 따라 2–3바퀴 반복을 권합니다. 앱은 동작 30초 + 전환 10초로 계산해 한 바퀴 8분 × 2바퀴(16분)로 넣었습니다. 원 논문은 고강도 운동을 최소 20분 하라는 ACSM 지침도 인용하므로, 시간이 되면 3바퀴까지 하세요.",
+   "sources": [
+    {
+     "name": "Klika B, Jordan C. High-intensity circuit training using body weight: Maximum results with minimal investment. ACSM's Health & Fitness Journal 2013;17(3):8–13",
+     "url": "https://journals.lww.com/acsm-healthfitness/fulltext/2013/05000/high_intensity_circuit_training_using_body_weight_.5.aspx",
+     "note": "12개 동작을 30초씩·동작 사이 10초 전환, 한 바퀴 약 7분, 2–3바퀴 반복 가능. 상체·하체·코어를 번갈아 배치. 금기·주의 사항"
+    }
+   ],
+   "verifiedAt": "2026-09-17"
+  },
+  {
+   "id": "home_hict_1round",
+   "nameKo": "맨몸 서킷 인터벌 (HICT) 1바퀴 — 짧은 버전",
+   "equipment": "bodyweight",
+   "isHighIntensity": true,
+   "steps": [
+    {
+     "labelKo": "동작",
+     "seconds": 30,
+     "repeats": 12,
+     "intensityKo": "높은 강도 — 자세가 유지되는 한 빠르게"
+    },
+    {
+     "labelKo": "다음 동작으로 전환",
+     "seconds": 10,
+     "repeats": 12,
+     "intensityKo": "숨 고르며 자세 준비"
+    }
+   ],
+   "howToKo": [
+    "12가지 동작을 순서대로 각 30초씩 하고, 다음 동작으로 넘어가는 10초 동안 자세를 준비합니다. 짧은 버전이라 한 바퀴만 합니다.",
+    "순서: ① 점핑잭 ② 벽에 기대 앉기(월싯) ③ 푸시업 ④ 복부 크런치 ⑤ 의자 스텝업 ⑥ 스쿼트 ⑦ 의자 트라이셉스 딥 ⑧ 플랭크 ⑨ 하이니(제자리 달리기) ⑩ 런지 ⑪ 푸시업 후 몸통 회전 ⑫ 사이드 플랭크",
+    "원 논문은 상체·하체·코어가 번갈아 나오게 짜서, 방금 쓴 근육이 쉬는 동안 다음 동작을 제대로 하도록 했습니다. 순서를 바꾸지 마세요.",
+    "푸시업·스쿼트·런지·플랭크·사이드 플랭크·의자 딥스·의자 스텝업 자세는 앱의 각 운동 설명을 따르세요."
+   ],
+   "intensityGuideKo": "원 논문은 짧은 시간 큰 불편감을 견딜 수 있는 사람에게 높은 강도로 하도록 권하고, 올바른 자세와 기술을 전제로 합니다. 30초 동안 자세가 무너지지 않는 가장 빠른 속도로 하세요.",
+   "cautionKo": [
+    "원 논문: 과체중·운동 공백·부상 이력·고령이거나 동반 질환이 있으면 주의하고, 시작 전 의사 확인을 권합니다.",
+    "원 논문: 고혈압·심장질환이 있으면 버티기 동작(월싯·플랭크·사이드 플랭크)은 권하지 않으며 움직이는 동작으로 바꿉니다.",
+    "숨을 참고 힘주지(발살바) 마세요 (원 논문).",
+    "어지럽거나 가슴 통증이 있으면 즉시 멈추세요."
+   ],
+   "adaptationNoteKo": "시간이 없는 날을 위한 짧은 버전으로 한 바퀴(약 8분)만 넣었습니다. 원 논문이 권하는 2–3바퀴보다 적습니다.",
+   "sources": [
+    {
+     "name": "Klika B, Jordan C. High-intensity circuit training using body weight: Maximum results with minimal investment. ACSM's Health & Fitness Journal 2013;17(3):8–13",
+     "url": "https://journals.lww.com/acsm-healthfitness/fulltext/2013/05000/high_intensity_circuit_training_using_body_weight_.5.aspx",
+     "note": "12개 동작을 30초씩·동작 사이 10초 전환, 한 바퀴 약 7분, 2–3바퀴 반복 가능. 상체·하체·코어를 번갈아 배치. 금기·주의 사항"
+    }
+   ],
+   "verifiedAt": "2026-09-17"
+  }
+ ]
+}

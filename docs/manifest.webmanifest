@@ -1,0 +1,15 @@
+{
+  "name": "핏코치",
+  "short_name": "핏코치",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#e3effe",
+  "theme_color": "#e3effe",
+  "lang": "ko",
+  "description": "운동 커리큘럼 코치 — 오늘 할 운동과 주간 세트 목표",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
